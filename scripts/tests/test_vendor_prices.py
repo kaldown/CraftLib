@@ -201,3 +201,46 @@ def test_real_db2_pins_and_gating():
     # BuyPrice>0 but not allowlisted: must be absent.
     for gated in (14047, 2770, 2318):
         assert gated not in by_id
+
+
+# --- Forever entries: recorded at Forever merchants, Classic scopes kept ---------------
+# Evidence: LazyProf's merchant memory (vendorPrices) of the 2026-12-01 Forever walk, which
+# records only gold-priced, unlimited-stock items that are profession reagents.
+
+_ORIGINAL_28 = {
+    "2320", "2321", "4291", "8343", "14341", "3371", "3372", "8925", "18256", "2880",
+    "3466", "18567", "3857", "4289", "2678", "2692", "3713", "1179", "30817", "2604",
+    "6260", "4341", "6261", "2605", "2325", "4342", "4340", "10290",
+}
+_SEEN_ON_FOREVER_26 = _ORIGINAL_28 - {"3857", "30817"}
+_FOREVER_ONLY_23 = {
+    "159", "1205", "1645", "1708", "2324", "2594", "2596", "2723", "3030", "4399", "4400",
+    "4470", "4536", "4605", "6217", "6530", "8766", "10284", "11291", "16583", "17034",
+    "17035", "247786",
+}
+
+
+def test_forever_entries_are_recorded_and_classic_scopes_kept():
+    allowlist = gr.load_vendor_reagents(ALLOWLIST)
+    for item_id in _SEEN_ON_FOREVER_26:
+        assert set(allowlist[item_id].get("flavors", [])) == {"DEFAULT", "SOD", "FOREVER"}, item_id
+    # Coal was not seen at a Forever merchant: stays unscoped (Classic clients only).
+    assert "flavors" not in allowlist["3857"]
+    # The Classic Simple Flour was not seen on Forever either.
+    assert allowlist["30817"]["flavors"] == ["DEFAULT"]
+    for item_id in _FOREVER_ONLY_23:
+        assert allowlist[item_id]["flavors"] == ["FOREVER"], item_id
+        assert allowlist[item_id]["verified"] is True, item_id
+    assert set(allowlist) == _ORIGINAL_28 | _FOREVER_ONLY_23
+
+    details = _details(*(_isparse_row(int(i), 100, 25, 1) for i in allowlist))
+    default_ids = {str(e["itemId"]) for e in gr.compute_vendor_prices(allowlist, details, "DEFAULT")}
+    sod_ids = {str(e["itemId"]) for e in gr.compute_vendor_prices(allowlist, details, "SOD")}
+    forever_ids = {str(e["itemId"]) for e in
+                   gr.compute_vendor_prices(allowlist, details, "FOREVER", explicit=True)}
+    # No Classic table changes.
+    assert default_ids == _ORIGINAL_28
+    assert sod_ids == _ORIGINAL_28 - {"30817"}
+    # Forever gets exactly the 49 recorded items.
+    assert forever_ids == _SEEN_ON_FOREVER_26 | _FOREVER_ONLY_23
+    assert len(forever_ids) == 49
