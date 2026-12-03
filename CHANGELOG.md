@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-12-03
+
+### Added
+- WoW Forever: vendor buy prices for 49 reagents recorded at Forever merchants (threads, spices, dyes, drinks and more), so they are planned at the vendor price before any merchant visit.
+
 ## [0.13.0] - 2026-11-27
 
 ### Added
