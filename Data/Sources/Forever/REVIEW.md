@@ -1758,7 +1758,7 @@ none
 
 ## Mining
 
-Orange from: AUTO 1, GUIDE 6. Sources: STARTER 1, TRAINER 6. Evidence: not recorded.
+Orange from: AUTO 1, GUIDE 6. Sources: STARTER 1, TRAINER 6. Evidence: CROSS 5, DB2 1, GUIDE 1.
 
 Excluded: 11.
 

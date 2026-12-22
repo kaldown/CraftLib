@@ -12,6 +12,11 @@
     "share": 0.7778,
     "shipped": 7
   },
+  "evidence": {
+    "CROSS": 5,
+    "DB2": 1,
+    "GUIDE": 1
+  },
   "excluded": [
     [
       3569,
@@ -116,5 +121,6 @@
     "TRAINER": 6
   },
   "specializations": [],
-  "unknownSource": []
+  "unknownSource": [],
+  "unverified": []
 }

@@ -17,6 +17,7 @@ local recipes = {
         },
         source = {
             type = C.SOURCE_TYPE.STARTER,
+            certainty = "DB2",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -34,6 +35,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "CROSS",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -50,6 +52,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "CROSS",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -66,6 +69,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "CROSS",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -82,6 +86,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "CROSS",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -98,6 +103,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "CROSS",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -114,6 +120,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Mining Trainer",
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
