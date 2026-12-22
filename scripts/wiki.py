@@ -14,7 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from pipeline_io import atomic_write_text
-from polite import Reply, ask, problem, retry_after
+from polite import Reply, ask, error_text, problem, retry_after
 
 API_URL = "https://warcraft.wiki.gg/api.php"
 # Generic client name: no project or personal names go to the wiki.
@@ -34,8 +34,7 @@ def _send(req, opener) -> Reply:
             return Reply(200, resp.read().decode("utf-8", errors="replace"))
     except urllib.error.HTTPError as e:
         # The body is kept: a proxy that refuses the host explains itself there.
-        return Reply(e.code, e.read().decode("utf-8", errors="replace"),
-                     retry_after(e.headers))
+        return Reply(e.code, error_text(e), retry_after(e.headers))
     except (urllib.error.URLError, http.client.HTTPException, OSError) as e:
         reason = str(getattr(e, "reason", e))
         return Reply(0, reason if "403" in reason else "")

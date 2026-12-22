@@ -233,6 +233,14 @@ def test_http_get_keeps_the_body_and_the_retry_after_of_an_error(monkeypatch):
     assert wowhead.http_get(GUIDE) == Reply(429, "why", 90)
 
 
+def test_http_get_an_error_page_that_breaks_off_keeps_its_status(monkeypatch):
+    error = urllib.error.HTTPError(GUIDE, 503, "busy", {"Retry-After": "90"}, io.BytesIO(b""))
+    error.read = lambda *a: (_ for _ in ()).throw(ConnectionResetError())
+    monkeypatch.setattr(urllib.request, "urlopen",
+                        lambda req, timeout: (_ for _ in ()).throw(error))
+    assert wowhead.http_get(GUIDE) == Reply(503, "", 90)
+
+
 def test_offline_with_force_still_reads_the_cached_page(tmp_path):
     cache = tmp_path / "cache"
     cache.mkdir()

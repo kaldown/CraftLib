@@ -16,7 +16,7 @@ from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 
-from polite import Reply, ask, problem, retry_after
+from polite import Reply, ask, error_text, problem, retry_after
 
 # Wowhead source type IDs (from g_spells[id].source array)
 SOURCE_TYPES = {
@@ -167,8 +167,7 @@ def http_get(url: str) -> Reply:
                          retry_after(reply.headers))
     except urllib.error.HTTPError as e:
         # The body is kept: a proxy that refuses the host explains itself there.
-        return Reply(e.code, e.read().decode("utf-8", errors="replace"),
-                     retry_after(e.headers))
+        return Reply(e.code, error_text(e), retry_after(e.headers))
     except (urllib.error.URLError, http.client.HTTPException, OSError, EOFError) as e:
         # No answer at all (no route, a timeout, a reset, half a body): status 0, so the
         # store treats it like any failed request instead of ending the run in a traceback.

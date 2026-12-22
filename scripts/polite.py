@@ -9,6 +9,7 @@ and the run goes on with the next one. The record is written after every page, s
 was stopped is continued by starting it again.
 """
 import email.utils
+import http.client
 import json
 import sys
 import time
@@ -49,6 +50,14 @@ def retry_after(headers) -> float:
         return max(0.0, email.utils.parsedate_to_datetime(value).timestamp() - time.time())
     except (TypeError, ValueError):
         return 0
+
+
+def error_text(error) -> str:
+    """The page an HTTPError came with, "" when it broke off: the status is the answer."""
+    try:
+        return error.read().decode("utf-8", errors="replace")
+    except (http.client.HTTPException, OSError):
+        return ""
 
 
 def problem(reply: Reply) -> "str | None":

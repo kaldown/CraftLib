@@ -1,3 +1,4 @@
+import http.client
 import io
 import json
 import urllib.error
@@ -196,6 +197,14 @@ def test_fetch_error_cools_down_and_asks_again(tmp_path, error):
     slept, op = [], replies(error, OK_BODY)
     assert fetch_wikitext("Page T", tmp_path, opener=op, sleep=slept.append) == "hello"
     assert slept == [60, 3.0] and len(op.asked) == 2
+
+
+def test_an_error_page_that_breaks_off_is_still_an_error_answer(tmp_path):
+    error = http_error(503)
+    error.read = lambda *a: (_ for _ in ()).throw(http.client.IncompleteRead(b"half"))
+    slept, op = [], replies(error, OK_BODY)
+    assert fetch_wikitext("Page T", tmp_path, opener=op, sleep=slept.append) == "hello"
+    assert slept == [60, 3.0]
 
 
 def test_fetch_gives_up_after_the_last_round(tmp_path):
