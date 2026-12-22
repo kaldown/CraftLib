@@ -17,6 +17,7 @@ local recipes = {
         },
         source = {
             type = C.SOURCE_TYPE.STARTER,
+            certainty = "DB2",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -33,6 +34,7 @@ local recipes = {
         },
         source = {
             type = C.SOURCE_TYPE.STARTER,
+            certainty = "DB2",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -49,6 +51,7 @@ local recipes = {
         },
         source = {
             type = C.SOURCE_TYPE.STARTER,
+            certainty = "DB2",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -60,13 +63,14 @@ local recipes = {
         skillRequired = 25,
         skillRange = { orange = 25, yellow = 25, green = 27, gray = 30 },
         reagents = {
-            { itemId = 2570, name = "Linen Cloak", count = 1 },
+            { itemId = 2589, name = "Linen Cloth", count = 1 },
             { itemId = 249409, name = "Cerulean Dye", count = 1 },
         },
         source = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264201,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -85,6 +89,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264202,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -102,6 +107,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -122,6 +128,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -140,6 +147,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -157,6 +165,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -171,7 +180,7 @@ local recipes = {
             { itemId = 2840, name = "Copper Bar", count = 1 },
             { itemId = 4359, name = "Handful of Copper Bolts", count = 1 },
             { itemId = 4357, name = "Rough Blasting Powder", count = 2 },
-            { itemId = 2570, name = "Linen Cloak", count = 1 },
+            { itemId = 2589, name = "Linen Cloth", count = 1 },
             { itemId = 260784, name = "SAF-T Tabs", count = 2 },
         },
         tools = { { categoryId = 162, name = "Blacksmith Hammer" } },
@@ -179,6 +188,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264203,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -198,6 +208,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -217,6 +228,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 277470,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -237,6 +249,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4408,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -253,6 +267,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -270,6 +285,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -289,6 +305,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -306,6 +323,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -326,6 +344,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -345,6 +364,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 285285,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -361,6 +381,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -380,6 +401,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -399,6 +421,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4409,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -417,6 +441,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -436,6 +461,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -454,6 +480,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 6716,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -472,6 +500,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264204,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -491,6 +520,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -509,6 +539,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -530,6 +561,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 13309,
             cost = 1000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -547,6 +580,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4410,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -567,6 +602,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -584,6 +620,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -602,6 +639,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -620,6 +658,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4411,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -636,6 +676,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -653,6 +694,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -670,6 +712,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -691,6 +734,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 7560,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -708,6 +753,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21724,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -725,6 +772,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21725,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -742,6 +791,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21726,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -759,6 +810,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286076,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -776,6 +828,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286077,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -793,6 +846,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286078,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -813,6 +867,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -834,6 +889,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 7192,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -855,6 +912,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264205,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -873,6 +931,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -892,6 +951,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -911,6 +971,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 210178,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -930,6 +992,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -949,6 +1012,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 14639,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -970,6 +1035,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 269903,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -988,6 +1054,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1008,6 +1075,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4412,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1026,6 +1095,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264206,
             currency = { name = "Merchant's Favor", amount = 45 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1047,6 +1117,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 264207,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1067,6 +1138,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1086,6 +1158,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1104,6 +1177,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1121,6 +1195,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1139,6 +1214,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18647,
             cost = 1800,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1157,6 +1234,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18649,
             cost = 1800,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1175,6 +1254,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18648,
             cost = 1800,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1193,6 +1274,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264208,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1212,6 +1294,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1231,6 +1314,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 13308,
             cost = 1800,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1248,6 +1333,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1268,6 +1354,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4413,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1288,6 +1376,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4414,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1309,6 +1399,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 7561,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1328,6 +1420,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 285286,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1346,6 +1439,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1365,6 +1459,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1385,6 +1480,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1401,6 +1497,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1418,6 +1515,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1436,6 +1534,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10601,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1453,6 +1553,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1470,6 +1571,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21727,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1487,6 +1590,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21728,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1504,6 +1609,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21729,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1523,6 +1630,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264209,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1544,6 +1652,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264210,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1564,6 +1673,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280321,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1584,6 +1694,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280322,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1604,6 +1715,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280323,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1623,6 +1735,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 280324,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1640,6 +1753,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286079,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1657,6 +1771,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286080,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1674,6 +1789,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286081,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1694,6 +1810,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 13310,
             cost = 2000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1714,6 +1832,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1732,6 +1851,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4415,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1750,6 +1871,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 6672,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1769,6 +1892,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1789,6 +1913,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 17720,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1808,6 +1934,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264211,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1829,6 +1956,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264212,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1849,6 +1977,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 269901,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1868,6 +1997,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4416,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1885,6 +2016,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1907,6 +2039,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 13311,
             cost = 10000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1928,6 +2062,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 7742,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1946,6 +2082,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 4417,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1965,6 +2103,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -1984,6 +2123,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2003,6 +2143,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18650,
             cost = 5000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2022,6 +2164,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 215429,
             cost = 25000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2042,6 +2186,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264213,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2055,13 +2200,14 @@ local recipes = {
         reagents = {
             { itemId = 5507, name = "Ornate Spyglass", count = 1 },
             { itemId = 4389, name = "Gyrochronatom", count = 1 },
-            { itemId = 4339, name = "Bolt of Mageweave", count = 4 },
+            { itemId = 4339, name = "Bolt of Mageweave", count = 2 },
         },
         tools = { { categoryId = 14, name = "Arclight Spanner" }, { categoryId = 15, name = "Gyromatic Micro-Adjustor" } },
         source = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280325,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2082,6 +2228,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280326,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2102,6 +2249,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280327,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2122,6 +2270,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 280328,
             currency = { name = "Merchant's Favor", amount = 180 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2142,6 +2291,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2161,6 +2311,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221336,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2181,6 +2333,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221335,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2200,6 +2353,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221338,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2222,6 +2376,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221327,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2242,6 +2397,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 11828,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2262,6 +2419,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 212230,
             cost = 20000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2280,6 +2439,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2300,6 +2460,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 10602,
             cost = 3000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2319,6 +2481,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2341,6 +2504,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221328,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2363,6 +2527,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221329,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2380,6 +2545,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2399,6 +2565,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2421,6 +2588,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221330,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2439,6 +2607,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264214,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2459,6 +2628,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264215,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2478,6 +2648,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10603,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2499,6 +2671,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10604,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2520,6 +2694,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2538,6 +2713,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10605,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2558,6 +2735,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10606,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2580,6 +2759,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221331,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2597,6 +2777,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21730,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2614,6 +2796,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21731,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2631,6 +2815,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21732,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2650,6 +2836,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 21738,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2669,6 +2857,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264216,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2690,6 +2879,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264217,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2707,6 +2897,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286082,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2724,6 +2915,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286083,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2741,6 +2933,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286084,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2763,6 +2956,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 10607,
             cost = 3600,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2781,6 +2976,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2803,6 +2999,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221340,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2826,6 +3023,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221332,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2845,6 +3043,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 285287,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2864,6 +3063,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2885,6 +3085,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221341,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2907,6 +3108,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221333,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2926,6 +3128,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 10608,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2948,6 +3152,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221334,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2970,6 +3175,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221342,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -2988,6 +3194,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264218,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3007,6 +3214,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264219,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3025,6 +3233,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3046,6 +3255,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3067,6 +3277,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 221343,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3090,6 +3301,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 10609,
             cost = 4000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3110,6 +3323,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3126,6 +3340,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3143,6 +3358,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3162,6 +3378,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 19027,
             cost = 5000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3181,6 +3399,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 239222,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3200,6 +3420,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264220,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3220,6 +3441,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264221,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3241,6 +3463,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16041,
             cost = 12000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3260,6 +3484,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16042,
             cost = 12000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3281,6 +3507,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16043,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3301,6 +3529,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18651,
             cost = 12000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3324,6 +3554,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18652,
             cost = 12000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3346,6 +3578,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18661,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3358,7 +3592,7 @@ local recipes = {
         skillRange = { orange = 260, yellow = 280, green = 290, gray = 300 },
         reagents = {
             { itemId = 18631, name = "Truesilver Transformer", count = 1 },
-            { itemId = 12655, name = "Enchanted Thorium Bar", count = 2 },
+            { itemId = 12359, name = "Thorium Bar", count = 1 },
             { itemId = 15992, name = "Dense Blasting Powder", count = 3 },
             { itemId = 14047, name = "Runecloth", count = 2 },
         },
@@ -3366,6 +3600,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 284870,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3386,6 +3621,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16044,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3407,6 +3644,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18653,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3429,6 +3668,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18654,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3449,6 +3690,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16045,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3467,6 +3710,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16047,
             cost = 16000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3489,6 +3734,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16048,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3512,6 +3759,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16046,
             cost = 16000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3530,6 +3779,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18655,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3550,6 +3801,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 18656,
             cost = 16000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3567,6 +3820,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21733,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3584,6 +3839,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21734,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3601,6 +3858,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 21735,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3620,6 +3879,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 21737,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3639,6 +3900,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 22729,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3658,6 +3921,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264222,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3676,6 +3940,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264223,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3695,6 +3960,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264224,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3712,6 +3978,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286085,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3729,6 +3996,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286086,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3746,6 +4014,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 286087,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3766,6 +4035,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16049,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3784,6 +4055,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16051,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3803,6 +4076,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16050,
             cost = 20000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3825,6 +4100,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3848,6 +4124,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any Engineering Trainer",
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3866,6 +4143,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264225,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3887,6 +4165,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264226,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3906,6 +4185,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 285288,
             currency = { name = "Merchant's Favor", amount = 270 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3926,6 +4206,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16052,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3945,6 +4227,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16053,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3966,6 +4250,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18657,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -3988,6 +4274,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16054,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4007,6 +4295,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16055,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4029,6 +4319,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 16056,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4050,6 +4342,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 18235,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4071,6 +4365,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18290,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4092,6 +4388,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18292,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4113,6 +4411,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18291,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4135,6 +4435,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 18658,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4160,6 +4462,8 @@ local recipes = {
             level = "Honored",
             itemId = 20000,
             cost = 120000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4185,6 +4489,8 @@ local recipes = {
             level = "Friendly",
             itemId = 20001,
             cost = 50000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4206,6 +4512,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264227,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4226,6 +4533,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264228,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4244,6 +4552,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264229,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4262,6 +4571,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264230,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4281,6 +4591,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264231,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4295,7 +4606,7 @@ local recipes = {
             { itemId = 249410, name = "Sulfuric Acid", count = 2 },
             { itemId = 249426, name = "Pitchblende", count = 1 },
             { itemId = 249431, name = "Viridian Dye", count = 1 },
-            { itemId = 12359, name = "Thorium Bar", count = 3 },
+            { itemId = 12359, name = "Thorium Bar", count = 2 },
             { itemId = 3860, name = "Mithril Bar", count = 1 },
             { itemId = 248822, name = "Death Lotus", count = 1 },
         },
@@ -4304,6 +4615,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264232,
             currency = { name = "Merchant's Favor", amount = 360 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4326,6 +4638,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264233,
             cost = 100000,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4347,6 +4660,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264234,
             currency = { name = "Merchant's Favor", amount = 360 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4361,13 +4675,14 @@ local recipes = {
             { itemId = 249431, name = "Viridian Dye", count = 2 },
             { itemId = 249726, name = "Azerothium Bar", count = 2 },
             { itemId = 249429, name = "Pristine Scale", count = 8 },
-            { itemId = 12359, name = "Thorium Bar", count = 8 },
+            { itemId = 12359, name = "Thorium Bar", count = 6 },
         },
         tools = { { categoryId = 14, name = "Arclight Spanner" }, { categoryId = 15, name = "Gyromatic Micro-Adjustor" } },
         source = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264235,
             currency = { name = "Merchant's Favor", amount = 360 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4389,6 +4704,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 264236,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4400,17 +4716,16 @@ local recipes = {
         skillRequired = 300,
         skillRange = { orange = 300, yellow = 320, green = 330, gray = 340 },
         reagents = {
-            { itemId = 7082, name = "Essence of Air", count = 6 },
-            { itemId = 16204, name = "Illusion Dust", count = 6 },
-            { itemId = 248820, name = "Torbernite", count = 2 },
-            { itemId = 251290, name = "Legionite Bar", count = 2 },
-            { itemId = 248823, name = "Marefoil", count = 4 },
+            { itemId = 15994, name = "Thorium Widget", count = 2 },
+            { itemId = 16204, name = "Illusion Dust", count = 2 },
+            { itemId = 15992, name = "Dense Blasting Powder", count = 2 },
         },
         tools = { { categoryId = 14, name = "Arclight Spanner" }, { categoryId = 15, name = "Gyromatic Micro-Adjustor" } },
         source = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 264237,
             currency = { name = "Merchant's Favor", amount = 360 },
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4429,6 +4744,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 274389,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4447,6 +4763,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 274390,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4465,6 +4782,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 279321,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -4485,6 +4803,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.UNKNOWN,
             itemId = 279322,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },

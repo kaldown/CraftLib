@@ -12,6 +12,13 @@
     "share": 0.9472,
     "shipped": 233
   },
+  "evidence": {
+    "DB2": 3,
+    "GUIDE": 45,
+    "INGAME": 56,
+    "WIKI": 41,
+    "WIKI (old Classic recipe)": 88
+  },
   "excluded": [
     [
       12715,
@@ -217,6 +224,11 @@
       1266943,
       "SAF-T Teleport",
       "reagent 238786 has no name in this build"
+    ],
+    [
+      1277782,
+      "Moongazer's Lens",
+      "no skill-up: yellow == gray"
     ],
     [
       1293088,
@@ -879,5 +891,6 @@
       1319165,
       "Large Yellow Rocket Cluster"
     ]
-  ]
+  ],
+  "unverified": []
 }

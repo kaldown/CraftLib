@@ -696,9 +696,9 @@ none
 
 ## Engineering
 
-Orange from: AUTO 3, CROSS 56, GUIDE 16, ITEM 157, WIKI 1. Sources: DROP 47, QUEST 5, REPUTATION 2, STARTER 3, TRAINER 59, UNKNOWN 66, VENDOR 51. Evidence: not recorded.
+Orange from: AUTO 3, CROSS 56, GUIDE 16, ITEM 157, WIKI 1. Sources: DROP 47, QUEST 5, REPUTATION 2, STARTER 3, TRAINER 59, UNKNOWN 66, VENDOR 51. Evidence: DB2 3, GUIDE 45, INGAME 56, WIKI 41, WIKI (old Classic recipe) 88.
 
-Excluded: 42.
+Excluded: 43.
 
 ### not in game (22)
 
@@ -725,7 +725,7 @@ Excluded: 42.
 - 1226209 Tinkerbox: Magnetic Displacement: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238736 not in this build
 - 1226213 Semisafe Transporter: New Avalon: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238781 not in this build
 
-### no skill-up (7)
+### no skill-up (8)
 
 - 12715 Goblin Rocket Fuel Recipe: no skill-up: yellow == gray
 - 12895 Inlaid Mithril Cylinder Plans: no skill-up: yellow == gray
@@ -734,6 +734,7 @@ Excluded: 42.
 - 1230656 Reagent Bot: no skill-up: yellow == gray
 - 1263034 Repair Bot: no skill-up: yellow == gray
 - 1263083 Anarchist's Workbench: no skill-up: yellow == gray
+- 1277782 Moongazer's Lens: no skill-up: yellow == gray
 
 ### no wiki row (4)
 

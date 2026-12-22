@@ -1,7 +1,7 @@
 {
   "profession": "engineering",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "3918": {
       "name": "Rough Blasting Powder",
@@ -62,7 +62,7 @@
       "name": "Handful of Copper Bolts",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 30,
@@ -77,7 +77,7 @@
       "name": "Rough Copper Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 30,
@@ -92,7 +92,7 @@
       "name": "Copper Tube",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 50,
@@ -107,7 +107,7 @@
       "name": "Rough Boomstick",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 80,
@@ -128,7 +128,7 @@
       "name": "Crude Scope",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 90,
@@ -149,7 +149,7 @@
       "name": "Silver Contact",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 90,
@@ -164,7 +164,7 @@
       "name": "Copper Modulator",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 65,
@@ -180,7 +180,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4408
+        "itemId": 4408,
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -195,7 +196,7 @@
       "name": "Coarse Blasting Powder",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 75,
@@ -210,7 +211,7 @@
       "name": "Crafted Heavy Shot",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 85,
@@ -231,7 +232,7 @@
       "name": "Coarse Dynamite",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 75,
@@ -246,7 +247,7 @@
       "name": "Target Dummy",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 85,
@@ -262,7 +263,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4409
+        "itemId": 4409,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -277,7 +279,7 @@
       "name": "Flying Tiger Goggles",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 100,
@@ -292,7 +294,7 @@
       "name": "Deadly Blunderbuss",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 130,
@@ -313,7 +315,7 @@
       "name": "Large Copper Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 105,
@@ -328,7 +330,7 @@
       "name": "Bronze Tube",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 105,
@@ -343,7 +345,7 @@
       "name": "Standard Scope",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 135,
@@ -366,7 +368,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13309,
-        "cost": 1000
+        "cost": 1000,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -382,7 +385,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4410
+        "itemId": 4410,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -397,7 +401,7 @@
       "name": "Small Bronze Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 120,
@@ -412,7 +416,7 @@
       "name": "Whirring Bronze Gizmo",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -428,7 +432,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4411
+        "itemId": 4411,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -443,7 +448,7 @@
       "name": "Heavy Blasting Powder",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -458,7 +463,7 @@
       "name": "Heavy Dynamite",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -473,7 +478,7 @@
       "name": "Crafted Solid Shot",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -488,7 +493,7 @@
       "name": "Silver-plated Shotgun",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 155,
@@ -509,7 +514,7 @@
       "name": "Big Bronze Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 140,
@@ -525,7 +530,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 14639
+        "itemId": 14639,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -540,7 +546,7 @@
       "name": "Bronze Framework",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 145,
@@ -556,7 +562,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4412
+        "itemId": 4412,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -571,7 +578,7 @@
       "name": "Explosive Sheep",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 150,
@@ -586,7 +593,7 @@
       "name": "Green Tinted Goggles",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 150,
@@ -603,7 +610,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13308,
-        "cost": 1800
+        "cost": 1800,
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -618,7 +626,7 @@
       "name": "Iron Strut",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 160,
@@ -634,7 +642,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4413
+        "itemId": 4413,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -650,7 +659,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4414
+        "itemId": 4414,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -665,7 +675,7 @@
       "name": "Gyrochronatom",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 170,
@@ -680,7 +690,7 @@
       "name": "Iron Grenade",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 175,
@@ -695,7 +705,7 @@
       "name": "Compact Harvest Reaper Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 175,
@@ -712,7 +722,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13310,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 180,
@@ -727,7 +738,7 @@
       "name": "Advanced Target Dummy",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 185,
@@ -743,7 +754,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4415
+        "itemId": 4415,
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -758,7 +770,7 @@
       "name": "Big Iron Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 190,
@@ -774,7 +786,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4416
+        "itemId": 4416,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -791,7 +804,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13311,
-        "cost": 10000
+        "cost": 10000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -807,7 +821,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7742
+        "itemId": 7742,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -823,7 +838,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4417
+        "itemId": 4417,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -838,7 +854,7 @@
       "name": "Ornate Spyglass",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 135,
@@ -853,7 +869,7 @@
       "name": "Arclight Spanner",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 50,
@@ -869,7 +885,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6672
+        "itemId": 6672,
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -884,7 +901,7 @@
       "name": "Practice Lock",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 100,
@@ -900,7 +917,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6716
+        "itemId": 6716,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -916,7 +934,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7192
+        "itemId": 7192,
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -937,7 +956,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7560
+        "itemId": 7560,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -952,7 +972,7 @@
       "name": "Aquadynamic Fish Attractor",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 150,
@@ -968,7 +988,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7561
+        "itemId": 7561,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -988,7 +1009,7 @@
       "name": "Gold Power Core",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 150,
@@ -1003,7 +1024,7 @@
       "name": "Solid Blasting Powder",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 175,
@@ -1018,7 +1039,7 @@
       "name": "Solid Dynamite",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 175,
@@ -1034,7 +1055,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10601
+        "itemId": 10601,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1049,7 +1071,7 @@
       "name": "Gyromatic Micro-Adjustor",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 175,
@@ -1064,7 +1086,7 @@
       "name": "Mithril Tube",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 195,
@@ -1079,7 +1101,7 @@
       "name": "Unstable Trigger",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 200,
@@ -1094,7 +1116,7 @@
       "name": "Fire Goggles",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 205,
@@ -1109,7 +1131,7 @@
       "name": "Mithril Blunderbuss",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 225,
@@ -1130,7 +1152,7 @@
       "name": "Hi-Impact Mithril Slugs",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 210,
@@ -1147,7 +1169,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 10602,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1162,7 +1185,7 @@
       "name": "Mithril Casing",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 215,
@@ -1177,7 +1200,7 @@
       "name": "Mithril Frag Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 215,
@@ -1193,7 +1216,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10603
+        "itemId": 10603,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1209,7 +1233,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10604
+        "itemId": 10604,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1225,7 +1250,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10605
+        "itemId": 10605,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1241,7 +1267,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10606
+        "itemId": 10606,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1258,7 +1285,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 10607,
-        "cost": 3600
+        "cost": 3600,
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -1273,7 +1301,7 @@
       "name": "Rose Colored Goggles",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 230,
@@ -1288,7 +1316,7 @@
       "name": "Hi-Explosive Bomb",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 235,
@@ -1304,7 +1332,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10608
+        "itemId": 10608,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -1319,7 +1348,7 @@
       "name": "Mithril Gyro-Shot",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 245,
@@ -1334,7 +1363,7 @@
       "name": "Green Lens",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 245,
@@ -1351,7 +1380,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 10609,
-        "cost": 4000
+        "cost": 4000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1394,7 +1424,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 221336
+        "itemId": 221336,
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1809,7 +1840,7 @@
       "name": "Mechanical Repair Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 200,
@@ -1838,7 +1869,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 11828
+        "itemId": 11828,
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1853,7 +1885,7 @@
       "name": "Salt Shaker",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 250,
@@ -1868,7 +1900,7 @@
       "name": "Dense Blasting Powder",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 250,
@@ -1885,7 +1917,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16041,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -1901,7 +1934,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16043
+        "itemId": 16043,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -1918,7 +1952,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16042,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -1934,7 +1969,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16044
+        "itemId": 16044,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1950,7 +1986,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16045
+        "itemId": 16045,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -1966,7 +2003,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16048
+        "itemId": 16048,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1983,7 +2021,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16046,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2000,7 +2039,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16047,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2017,7 +2057,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16050,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2033,7 +2074,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16049
+        "itemId": 16049,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2049,7 +2091,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16051
+        "itemId": 16051,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2065,7 +2108,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16052
+        "itemId": 16052,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2081,7 +2125,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16055
+        "itemId": 16055,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2097,7 +2142,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16054
+        "itemId": 16054,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2113,7 +2159,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16053
+        "itemId": 16053,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2129,7 +2176,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16056
+        "itemId": 16056,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2145,7 +2193,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 17720
+        "itemId": 17720,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -2161,7 +2210,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 18235
+        "itemId": 18235,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2177,7 +2227,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18290
+        "itemId": 18290,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2193,7 +2244,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18292
+        "itemId": 18292,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2209,7 +2261,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18291
+        "itemId": 18291,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2226,7 +2279,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18647,
-        "cost": 1800
+        "cost": 1800,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -2243,7 +2297,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18648,
-        "cost": 1800
+        "cost": 1800,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -2260,7 +2315,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18649,
-        "cost": 1800
+        "cost": 1800,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -2277,7 +2333,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18650,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -2292,7 +2349,7 @@
       "name": "Dense Dynamite",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 250,
@@ -2309,7 +2366,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18651,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2326,7 +2384,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18652,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2342,7 +2401,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18653
+        "itemId": 18653,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2358,7 +2418,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18655
+        "itemId": 18655,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2375,7 +2436,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18656,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2391,7 +2453,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18657
+        "itemId": 18657,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2407,7 +2470,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18658
+        "itemId": 18658,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2423,7 +2487,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18654
+        "itemId": 18654,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2439,7 +2504,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18661
+        "itemId": 18661,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2486,7 +2552,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 19027,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2506,7 +2573,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 120000
+        "cost": 120000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2526,7 +2594,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2557,7 +2626,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21724
+        "itemId": 21724,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -2573,7 +2643,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21725
+        "itemId": 21725,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -2589,7 +2660,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21726
+        "itemId": 21726,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -2605,7 +2677,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21727
+        "itemId": 21727,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -2621,7 +2694,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21728
+        "itemId": 21728,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -2637,7 +2711,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21729
+        "itemId": 21729,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -2653,7 +2728,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21730
+        "itemId": 21730,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2669,7 +2745,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21731
+        "itemId": 21731,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2685,7 +2762,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21732
+        "itemId": 21732,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2701,7 +2779,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21733
+        "itemId": 21733,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2717,7 +2796,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21734
+        "itemId": 21734,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2733,7 +2813,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 21735
+        "itemId": 21735,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2749,7 +2830,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 21738
+        "itemId": 21738,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2765,7 +2847,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 21737
+        "itemId": 21737,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2781,7 +2864,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 22729
+        "itemId": 22729,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2797,7 +2881,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 210178
+        "itemId": 210178,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -2814,7 +2899,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 212230,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -2831,7 +2917,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215429,
-        "cost": 25000
+        "cost": 25000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -3153,7 +3240,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 239222
+        "itemId": 239222,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -3180,7 +3268,7 @@
       "name": "Sandpaper",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 120,
@@ -3922,6 +4010,20 @@
         "reviewReason": "no skill-up: yellow == gray",
         "itemId": 273117
       },
+      "forever": {
+        "learnFrom": 300
+      }
+    },
+    "1277782": {
+      "name": "Moongazer's Lens",
+      "source": {
+        "type": "UNRESOLVED",
+        "certainty": "REVIEW",
+        "needsReview": true,
+        "reviewReason": "no skill-up: yellow == gray",
+        "itemId": 266135
+      },
+      "addedIn": "1.60.1.71542",
       "forever": {
         "learnFrom": 300
       }
