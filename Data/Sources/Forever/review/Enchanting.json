@@ -12,6 +12,12 @@
     "share": 0.958,
     "shipped": 228
   },
+  "evidence": {
+    "DB2": 5,
+    "GUIDE": 48,
+    "WIKI": 35,
+    "WIKI (old Classic recipe)": 140
+  },
   "excluded": [
     [
       7771,
@@ -176,6 +182,11 @@
     [
       1263082,
       "Arcane Forge",
+      "no skill-up: yellow == gray"
+    ],
+    [
+      1277781,
+      "Wisplight Lantern",
       "no skill-up: yellow == gray"
     ],
     [
@@ -474,5 +485,6 @@
       1306525,
       "Idol of the Ursine Twins"
     ]
-  ]
+  ],
+  "unverified": []
 }

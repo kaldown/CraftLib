@@ -1,7 +1,7 @@
 {
   "profession": "enchanting",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "7418": {
       "name": "Enchant Bracer - Inferior Stamina",
@@ -27,7 +27,8 @@
       "name": "Enchant Chest - Inferior Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 15,
@@ -62,7 +63,8 @@
       "name": "Enchant Chest - Minor Absorption",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -98,7 +100,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6342
+        "itemId": 6342,
+        "classic": true
       },
       "difficulty": {
         "orange": 20,
@@ -113,7 +116,8 @@
       "name": "Enchant Cloak - Minor Resistance",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 45,
@@ -128,7 +132,8 @@
       "name": "Enchant Bracer - Minor Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -143,7 +148,8 @@
       "name": "Enchant Chest - Lesser Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -159,7 +165,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6344
+        "itemId": 6344,
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -191,7 +198,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6346
+        "itemId": 6346,
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -206,7 +214,8 @@
       "name": "Enchant Bracer - Minor Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -222,7 +231,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6347
+        "itemId": 6347,
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -238,7 +248,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6348
+        "itemId": 6348,
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -253,7 +264,8 @@
       "name": "Enchant Weapon - Minor Striking",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -268,7 +280,8 @@
       "name": "Enchant 2H Weapon - Minor Impact",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -285,7 +298,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6349,
-        "cost": 500
+        "cost": 500,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -321,7 +335,8 @@
       "name": "Enchant Chest - Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -337,7 +352,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6375
+        "itemId": 6375,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -352,7 +368,8 @@
       "name": "Enchant Cloak - Lesser Fire Resistance",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -382,7 +399,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6377,
-        "cost": 1000
+        "cost": 1000,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -397,7 +415,8 @@
       "name": "Enchant Shield - Minor Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 105,
@@ -413,7 +432,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11038
+        "itemId": 11038,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -429,7 +449,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11039
+        "itemId": 11039,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -444,7 +465,8 @@
       "name": "Enchant Cloak - Lesser Protection",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 115,
@@ -460,7 +482,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11081
+        "itemId": 11081,
+        "classic": true
       },
       "difficulty": {
         "orange": 115,
@@ -475,7 +498,8 @@
       "name": "Enchant Shield - Lesser Spirit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -490,7 +514,8 @@
       "name": "Enchant Bracer - Lesser Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -505,7 +530,8 @@
       "name": "Enchant Weapon - Lesser Striking",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -521,7 +547,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11098
+        "itemId": 11098,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -536,7 +563,8 @@
       "name": "Enchant 2H Weapon - Lesser Impact",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -553,7 +581,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 11101,
-        "cost": 2500
+        "cost": 2500,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -568,7 +597,8 @@
       "name": "Enchant Chest - Lesser Absorption",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -583,7 +613,8 @@
       "name": "Enchant Chest - Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -599,7 +630,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11150
+        "itemId": 11150,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -615,7 +647,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11151
+        "itemId": 11151,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -631,7 +664,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11152
+        "itemId": 11152,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -646,7 +680,8 @@
       "name": "Enchant Bracer - Lesser Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -661,7 +696,8 @@
       "name": "Enchant Chest - Minor Stats",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -697,7 +733,8 @@
       "name": "Enchant Shield - Lesser Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -712,7 +749,8 @@
       "name": "Enchant Cloak - Defense",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -727,7 +765,8 @@
       "name": "Enchant Boots - Lesser Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -742,7 +781,8 @@
       "name": "Enchant Chest - Greater Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -757,7 +797,8 @@
       "name": "Enchant Bracer - Spirit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -772,7 +813,8 @@
       "name": "Enchant Boots - Lesser Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 170,
@@ -789,7 +831,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 11163,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 170,
@@ -804,7 +847,8 @@
       "name": "Enchant Bracer - Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 170,
@@ -820,7 +864,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11164
+        "itemId": 11164,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -836,7 +881,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11165
+        "itemId": 11165,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -851,7 +897,8 @@
       "name": "Enchant Cloak - Fire Resistance",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -866,7 +913,8 @@
       "name": "Enchant Shield - Spirit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 180,
@@ -881,7 +929,8 @@
       "name": "Enchant Bracer - Strength",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 180,
@@ -896,7 +945,8 @@
       "name": "Enchant Chest - Greater Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -912,7 +962,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11167
+        "itemId": 11167,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -928,7 +979,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11168
+        "itemId": 11168,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -943,7 +995,8 @@
       "name": "Enchant Weapon - Striking",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -958,7 +1011,8 @@
       "name": "Enchant 2H Weapon - Impact",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -974,7 +1028,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11166
+        "itemId": 11166,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -989,7 +1044,8 @@
       "name": "Enchant Chest - Lesser Stats",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -1025,7 +1081,8 @@
       "name": "Enchant Cloak - Greater Defense",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1040,7 +1097,8 @@
       "name": "Enchant Cloak - Resistance",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1055,7 +1113,8 @@
       "name": "Enchant Gloves - Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1071,7 +1130,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11202
+        "itemId": 11202,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1086,7 +1146,8 @@
       "name": "Enchant Bracer - Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1101,7 +1162,8 @@
       "name": "Enchant Boots - Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -1117,7 +1179,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11203
+        "itemId": 11203,
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -1133,7 +1196,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11204
+        "itemId": 11204,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1148,7 +1212,8 @@
       "name": "Enchant Chest - Superior Stamina",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1164,7 +1229,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11205
+        "itemId": 11205,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1192,7 +1258,8 @@
       "name": "Enchant Gloves - Strength",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1207,7 +1274,8 @@
       "name": "Enchant Boots - Minor Speed",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1223,7 +1291,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11207
+        "itemId": 11207,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1238,7 +1307,8 @@
       "name": "Enchant Shield - Greater Spirit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -1254,7 +1324,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11208
+        "itemId": 11208,
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -1269,7 +1340,8 @@
       "name": "Enchant Chest - Superior Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -1286,7 +1358,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 11223,
-        "cost": 5800
+        "cost": 5800,
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -1302,7 +1375,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11224
+        "itemId": 11224,
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -1317,7 +1391,8 @@
       "name": "Enchant Boots - Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -1332,7 +1407,8 @@
       "name": "Enchant 2H Weapon - Greater Impact",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -1347,7 +1423,8 @@
       "name": "Enchant Bracer - Greater Strength",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -1362,7 +1439,8 @@
       "name": "Enchant Chest - Stats",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -1377,7 +1455,8 @@
       "name": "Enchant Weapon - Greater Striking",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -1393,7 +1472,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11225
+        "itemId": 11225,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -1409,7 +1489,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11226
+        "itemId": 11226,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1424,7 +1505,8 @@
       "name": "Enchant Gloves - Minor Haste",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1518,7 +1600,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11813
+        "itemId": 11813,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1569,7 +1652,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16214
+        "itemId": 16214,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -1585,7 +1669,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16215
+        "itemId": 16215,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -1601,7 +1686,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16216
+        "itemId": 16216,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1618,7 +1704,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16217,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1634,7 +1721,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16218
+        "itemId": 16218,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -1650,7 +1738,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16219
+        "itemId": 16219,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -1666,7 +1755,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16220
+        "itemId": 16220,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1683,7 +1773,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16221,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1699,7 +1790,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16222
+        "itemId": 16222,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -1715,7 +1807,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16223
+        "itemId": 16223,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -1732,7 +1825,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16224,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -1748,7 +1842,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16242
+        "itemId": 16242,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1765,7 +1860,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16243,
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1781,7 +1877,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16244
+        "itemId": 16244,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1797,7 +1894,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16245
+        "itemId": 16245,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1813,7 +1911,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16246
+        "itemId": 16246,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1829,7 +1928,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16247
+        "itemId": 16247,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1845,7 +1945,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16248
+        "itemId": 16248,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1861,7 +1962,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16249
+        "itemId": 16249,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1877,7 +1979,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16250
+        "itemId": 16250,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1893,7 +1996,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16251
+        "itemId": 16251,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1909,7 +2013,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16252
+        "itemId": 16252,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1925,7 +2030,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16253
+        "itemId": 16253,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1941,7 +2047,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16254
+        "itemId": 16254,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1957,7 +2064,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 16255
+        "itemId": 16255,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1973,7 +2081,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 17725
+        "itemId": 17725,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1989,7 +2098,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18259
+        "itemId": 18259,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2005,7 +2115,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 18260
+        "itemId": 18260,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2025,7 +2136,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Friendly",
-        "cost": 30000
+        "cost": 30000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2045,7 +2157,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Honored",
-        "cost": 30000
+        "cost": 30000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2065,7 +2178,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Honored",
-        "cost": 30000
+        "cost": 30000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2085,7 +2199,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Revered",
-        "cost": 60000
+        "cost": 60000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2101,7 +2216,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 19448
+        "itemId": 19448,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2126,7 +2242,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 100000
+        "cost": 100000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2142,7 +2259,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20726
+        "itemId": 20726,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2158,7 +2276,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20727
+        "itemId": 20727,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2174,7 +2293,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20728
+        "itemId": 20728,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2190,7 +2310,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20729
+        "itemId": 20729,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2206,7 +2327,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 20730
+        "itemId": 20730,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2222,7 +2344,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20731
+        "itemId": 20731,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2242,7 +2365,8 @@
         "factionId": 609,
         "factionName": "Cenarion Circle",
         "level": "Friendly",
-        "cost": 100000
+        "cost": 100000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2262,7 +2386,8 @@
         "factionId": 609,
         "factionName": "Cenarion Circle",
         "level": "Honored",
-        "cost": 100000
+        "cost": 100000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2278,7 +2403,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 20734
+        "itemId": 20734,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2294,7 +2420,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20735
+        "itemId": 20735,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2327,7 +2454,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20758,
-        "cost": 500
+        "cost": 500,
+        "classic": true
       },
       "difficulty": {
         "orange": 5,
@@ -2349,7 +2477,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20752,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -2366,7 +2495,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20753,
-        "cost": 4000
+        "cost": 4000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -2383,7 +2513,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20754,
-        "cost": 10000
+        "cost": 10000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2400,7 +2531,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20755,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2420,7 +2552,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2440,7 +2573,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2460,7 +2594,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Friendly",
-        "cost": 25000
+        "cost": 25000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2489,7 +2624,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215129,
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -2511,7 +2647,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215138,
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -2545,7 +2682,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215141,
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2573,7 +2711,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 223163
+        "itemId": 223163,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -2610,7 +2749,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 228981,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -4191,6 +4331,20 @@
         "reviewReason": "no skill-up: yellow == gray",
         "itemId": 273116
       },
+      "forever": {
+        "learnFrom": 300
+      }
+    },
+    "1277781": {
+      "name": "Wisplight Lantern",
+      "source": {
+        "type": "UNRESOLVED",
+        "certainty": "REVIEW",
+        "needsReview": true,
+        "reviewReason": "no skill-up: yellow == gray",
+        "itemId": 266134
+      },
+      "addedIn": "1.60.1.71542",
       "forever": {
         "learnFrom": 300
       }

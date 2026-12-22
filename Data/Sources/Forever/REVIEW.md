@@ -567,9 +567,9 @@ Excluded: 119.
 
 ## Enchanting
 
-Orange from: AUTO 5, CROSS 50, GUIDE 9, ITEM 164. Sources: DROP 61, QUEST 2, REPUTATION 13, STARTER 5, TRAINER 59, UNKNOWN 30, VENDOR 58. Evidence: not recorded.
+Orange from: AUTO 5, CROSS 50, GUIDE 9, ITEM 164. Sources: DROP 61, QUEST 2, REPUTATION 13, STARTER 5, TRAINER 59, UNKNOWN 30, VENDOR 58. Evidence: DB2 5, GUIDE 48, WIKI 35, WIKI (old Classic recipe) 140.
 
-Excluded: 34.
+Excluded: 35.
 
 ### not in game (21)
 
@@ -595,18 +595,19 @@ Excluded: 34.
 - 1216022 Idol of Feline Ferocity: not in game: DB2 category 'SEASON OF DISCOVERY', created item 234469 not in this build
 - 1216024 Idol of Ursin Power: not in game: DB2 category 'SEASON OF DISCOVERY', created item 234468 not in this build
 
+### no skill-up (4)
+
+- 1230643 Enchanted Lute: no skill-up: yellow == gray
+- 1263056 Arcane Salvager: no skill-up: yellow == gray
+- 1263082 Arcane Forge: no skill-up: yellow == gray
+- 1277781 Wisplight Lantern: no skill-up: yellow == gray
+
 ### no wiki row (4)
 
 - 13882 Enchant Cloak - Lesser Agility: no wiki row
 - 1231128 Enchant Weapon - Grand Crusader: no wiki row
 - 1231164 Enchant Weapon - Grand Sorcerer: no wiki row
 - 1328948 Enchant Boots - Speed: no wiki row
-
-### no skill-up (3)
-
-- 1230643 Enchanted Lute: no skill-up: yellow == gray
-- 1263056 Arcane Salvager: no skill-up: yellow == gray
-- 1263082 Arcane Forge: no skill-up: yellow == gray
 
 ### ambiguous (2)
 
