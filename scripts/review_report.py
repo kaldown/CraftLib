@@ -165,6 +165,11 @@ def source_notes(sources: "dict | None") -> "list[tuple[str, str, str]]":
     return out
 
 
+def evidence_label(source: dict) -> str:
+    label = source.get("certainty") or "?"
+    return f"{label} (old Classic recipe)" if source.get("classic") else label
+
+
 def _ratio(n: int, d: int) -> float:
     # Rounded so the tracked JSON does not carry 17-digit floats.
     return round(n / d, 4) if d else 0.0
@@ -204,6 +209,11 @@ def profession_data(cov: Coverage, held_back: bool, shipped: "list[dict]",
                              r["specialization"].get("spellId", 0),
                              r["specialization"].get("name", "unknown")]
                             for r in shipped if r.get("specialization")],
+        "evidence": dict(Counter(evidence_label(r["source"]) for r in shipped)),
+        # New in a build and described by nothing but its tables: to be verified later.
+        "unverified": [[r["id"], r["name"]] for r in shipped
+                       if r["source"]["type"] == "UNKNOWN"
+                       and r["source"].get("certainty") == "DB2"],
         "orangeFrom": dict(Counter(r.get("difficultyOrigin") or "?" for r in shipped)),
         "sourceTypes": dict(Counter(r["source"]["type"] for r in shipped)),
     }
@@ -216,6 +226,8 @@ def write_profession(review_dir: Path, folder: str, data: dict) -> Path:
                               key=lambda e: (e[0], e[2]))
     data["unknownSource"] = sorted(([int(e[0]), e[1]] for e in data["unknownSource"]),
                                    key=lambda e: e[0])
+    if "unverified" in data:
+        data["unverified"] = sorted([int(e[0]), e[1]] for e in data["unverified"])
     data["notes"] = sorted(([int(e[0]), e[1], e[2]] for e in data["notes"]),
                            key=lambda e: (e[0], e[2]))
     if "specializations" in data:
@@ -230,8 +242,8 @@ def write_profession(review_dir: Path, folder: str, data: dict) -> Path:
 
 def load_profession(path: Path) -> dict:
     data = load_json(path)
-    # "notes" and "specializations" are not required: a file written before they existed
-    # stays readable, and render says they were not recorded (generating one profession re-renders
+    # "notes", "specializations", "evidence" and "unverified" are not required: a file
+    # written before they existed stays readable, and render says they were not recorded (generating one profession re-renders
     # REVIEW.md from every file, so a strict check would stop the run that updates it).
     keys = ("coverage", "heldBack", "excluded", "unknownSource", "orangeFrom", "sourceTypes")
     if not isinstance(data, dict) or any(k not in data for k in keys):
@@ -328,7 +340,8 @@ def render(review_dir: Path, bucket) -> str:
         if data["heldBack"]:
             out += [f"Held back (not shipped): {_held_back_reason(data['coverage'], bucket)}.", ""]
         out += [f"Orange from: {_counts(data['orangeFrom'])}. "
-                f"Sources: {_counts(data['sourceTypes'])}.",
+                f"Sources: {_counts(data['sourceTypes'])}. Evidence: "
+                f"{_counts(data['evidence']) if 'evidence' in data else 'not recorded'}.",
                 "", f"Excluded: {len(data['excluded'])}."]
         groups: dict[str, list] = {}
         for sid, name, reason in data["excluded"]:
@@ -340,6 +353,10 @@ def render(review_dir: Path, bucket) -> str:
         unknown = data["unknownSource"]
         out += ["", f"### UNKNOWN source ({len(unknown)})", ""]
         out += [f"- {sid} {name}" for sid, name in unknown] or ["none"]
+        fresh = data.get("unverified")
+        if fresh:
+            out += ["", f"### Shipped unverified, new in a build ({len(fresh)})", ""]
+            out += [f"- {sid} {name}" for sid, name in fresh]
         notes = data.get("notes")
         if notes is None:
             out += ["", "### Notes (not recorded)", "",

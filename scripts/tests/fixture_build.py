@@ -236,9 +236,9 @@ FOREVER_WIKITEXT = """{|class="darktable zebra sortable"
 |-
 ! Item !! Skill !! Type !! New? !! Source
 |-
-| [[Fixture Bolt Item]] || 1 ||  || Old || Trainer
+| [[Fixture Bolt Item]] || 1 ||  || NEW || Trainer
 |-
-| [[Fixture Vest Item]] || 15 ||  || Old || Vendor
+| [[Fixture Vest Item]] || 15 ||  || NEW || Vendor
 |-
 | [[Fixture Cloak Item]] || 35 ||  || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=60}}
 |}

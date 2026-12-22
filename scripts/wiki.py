@@ -128,6 +128,9 @@ class WikiRow:
     rep_level: "str | None"
     raw_source: str
     line_no: int
+    # The page's "New?" column calls it Old: a recipe Classic already had. Its source cell
+    # may be the Classic record carried over, not something seen on Forever.
+    old: bool = False
 
 
 # WHY the number is anchored (it must end at "|" or "}}"): "mfvr=1,200" would otherwise
@@ -203,6 +206,8 @@ def parse_rows(wikitext):
             # Match by header name so the 4- and 5-column layouts both work.
             if all(n in names for n in ("item", "skill", "source")):
                 cols = {n: names.index(n) for n in ("item", "skill", "source")}
+                if "new?" in names:
+                    cols["new?"] = names.index("new?")
             else:
                 cols = {}
             continue
@@ -218,7 +223,8 @@ def parse_rows(wikitext):
         source = cells[cols["source"]]
         kind, currency, rep = classify_source(source)
         rows.append(WikiRow(key, display, _int(cells[cols["skill"]]), kind,
-                            currency, rep, source, line_no))
+                            currency, rep, source, line_no,
+                            "new?" in cols and cells[cols["new?"]].lower() == "old"))
     return rows
 
 

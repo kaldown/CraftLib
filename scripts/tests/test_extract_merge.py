@@ -163,3 +163,20 @@ def test_reextract_tracked_sources_is_stable():
         assert differing == (known_tbc_diffs if key == "tbc" else set()), (key, sorted(differing))
         # TBC Cooking has one untracked spell in the build (818 Basic Campfire).
         assert added == ({"818"} if key == "tbc" else set()), (key, sorted(added))
+
+
+def test_a_spell_new_in_a_build_is_marked_once(tmp_path):
+    old = {"version": "1", "recipes": {"2": {"name": "Kept", "source": {"certainty": "DB2"}}}}
+    prof = PROFESSIONS["Tailoring"]
+    rows = [{"SkillLine": str(prof.skill_line), "Spell": s} for s in ("2", "3")]
+    indexes = {"skill_line_abilities": rows, "crafted_items": {"2": "20", "3": "30"},
+               "has_reagents": set(), "spell_names": {"2": "Kept", "3": "Added"},
+               "recipe_items": {}, "teaching_links": {}}
+    doc, _ = ex.extract_profession_sources(prof, indexes, "2", old)
+    assert "addedIn" not in doc["recipes"]["2"]
+    assert doc["recipes"]["3"]["addedIn"] == "2"
+    # A later build keeps the mark, a first extraction marks nothing.
+    later, _ = ex.extract_profession_sources(prof, indexes, "3", doc)
+    assert later["recipes"]["3"]["addedIn"] == "2"
+    first, _ = ex.extract_profession_sources(prof, indexes, "2", None)
+    assert "addedIn" not in first["recipes"]["3"]

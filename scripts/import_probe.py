@@ -322,13 +322,17 @@ def ingame_facts(capture: "dict | None", spell_id: str, spell_name: str) -> "Ing
     # An empty recipe list means "not captured", not "nothing exists" (that would exclude
     # every recipe as not in game).
     present = (spell_id in recipes) if recipes else None
+    learned = (spell_id in (capture.get("learned") or ())
+               or (recipes.get(spell_id) or {}).get("learned") is True)
+    taught = spell_id in (capture.get("taught") or {})
     key = normalize(spell_name)
     entry = (capture.get("trainer") or {}).get(key)
     if entry is None:
-        return IngameFacts(present=present, trainer_skill=None)
+        return IngameFacts(present=present, trainer_skill=None, learned=learned, taught=taught)
     # The key goes along: spells of one name reach the same entry (trainer_ambiguities).
     return IngameFacts(present=present, trainer_skill=entry["skill"],
-                       trainer_cost=entry.get("cost"), trainer_key=key)
+                       trainer_cost=entry.get("cost"), trainer_key=key,
+                       learned=learned, taught=taught)
 
 
 def main(argv: "list[str] | None" = None) -> int:

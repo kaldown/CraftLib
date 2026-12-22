@@ -128,8 +128,8 @@ def test_tool_without_a_name_exits_2(tmp_path, monkeypatch, capsys, tree, missin
 
 
 # The wiki's "Special trainer" reaches the source as npcName.
-SPECIAL_ROW = FOREVER_WIKITEXT.replace("[[Fixture Bolt Item]] || 1 ||  || Old || Trainer",
-                                       "[[Fixture Bolt Item]] || 1 ||  || Old || Special trainer")
+SPECIAL_ROW = FOREVER_WIKITEXT.replace("[[Fixture Bolt Item]] || 1 ||  || NEW || Trainer",
+                                       "[[Fixture Bolt Item]] || 1 ||  || NEW || Special trainer")
 
 
 def test_special_trainer_keeps_its_npc_name(tmp_path, monkeypatch):
@@ -183,7 +183,7 @@ def test_ingame_trainer_cost_is_emitted():
     lua = _lua({"type": "TRAINER", "certainty": "INGAME", "trainingCost": 250})
     assert ('            type = C.SOURCE_TYPE.TRAINER,\n'
             '            npcName = "Any Tailoring Trainer",\n'
-            '            trainingCost = 250,\n        },') in lua
+            '            trainingCost = 250,\n            certainty = "INGAME",\n        },') in lua
 
 
 def test_unknown_source_emits_type_and_item(tmp_path, monkeypatch):
@@ -605,3 +605,32 @@ def test_one_profession_run_keeps_the_other_review_files(tmp_path, monkeypatch):
     md = (src / "Forever" / "REVIEW.md").read_text()
     assert "| FirstAid | 0 | 1 |" in md and "| Tailoring |" in md
     assert "- 1 Elsewhere: no wiki row" in md
+
+
+# --- what proves a recipe ----------------------------------------------------------------
+
+def test_every_source_says_what_proves_it(tmp_path, monkeypatch):
+    def learned(r):
+        r["1002"]["source"].update(certainty="INGAME", typeFrom="WIKI")
+    rc, _art, src, out = _run(tmp_path, monkeypatch, wikitext=UNKNOWN_ROW, edit=learned)
+    assert rc == 0
+    lua = _lua_path(out).read_text()
+    assert 'certainty = "WIKI",' in _source_part(_block(lua, 1001))
+    assert "classic" not in _source_part(_block(lua, 1001))
+    vest = _source_part(_block(lua, 1002))
+    assert 'certainty = "INGAME",\n            typeFrom = "WIKI",' in vest
+    # The boots' row is marked Old on the page.
+    boots = _source_part(_block(lua, 1004))
+    assert 'certainty = "WIKI",\n            classic = true,' in boots
+    assert _review(src)["evidence"] == {"INGAME": 1, "WIKI": 2, "WIKI (old Classic recipe)": 1}
+
+
+@pytest.mark.parametrize("bad", [{"certainty": None}, {"certainty": "GUESS"},
+                                 {"typeFrom": "GUESS"}])
+def test_a_source_without_a_known_proof_is_an_error(bad):
+    with pytest.raises(gr.GenerateError, match="certainty|typeFrom"):
+        _lua({"type": "TRAINER", "certainty": "WIKI", **bad})
+
+
+def test_other_buckets_emit_no_proof():
+    assert "certainty" not in _lua({"type": "TRAINER", "certainty": "WOWHEAD"}, bucket="tbc")

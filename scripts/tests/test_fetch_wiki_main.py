@@ -178,7 +178,7 @@ SOD_UNVERIFIED = {"name": "Fixture Bolt",
 
 
 # Fixture Bolt (1001, no teaching item) loses its wiki row.
-NO_BOLT_ROW = FOREVER_WIKITEXT.replace("| [[Fixture Bolt Item]] || 1 ||  || Old || Trainer\n|-\n", "")
+NO_BOLT_ROW = FOREVER_WIKITEXT.replace("| [[Fixture Bolt Item]] || 1 ||  || NEW || Trainer\n|-\n", "")
 
 
 def test_cross_trainer_guard_unit():
@@ -298,7 +298,7 @@ def test_trainer_entry_goes_to_the_spell_the_recipe_capture_keeps(tmp_path):
 
 # One row reached by two spells: 1001 through its link target, 1002 through its display text.
 SHARED_ROW = FOREVER_WIKITEXT.replace("[[Fixture Bolt Item]]", "[[Fixture Bolt Item|Fixture Vest Item]]")
-SHARED_ROW = SHARED_ROW.replace("| [[Fixture Vest Item]] || 15 ||  || Old || Vendor\n|-\n", "")
+SHARED_ROW = SHARED_ROW.replace("| [[Fixture Vest Item]] || 15 ||  || NEW || Vendor\n|-\n", "")
 
 
 def test_shared_row_is_ambiguous_when_no_rank_matches_it(tmp_path):
@@ -313,8 +313,8 @@ def test_shared_row_is_ambiguous_when_no_rank_matches_it(tmp_path):
 
 def test_shared_row_goes_to_the_spell_whose_rank_it_states(tmp_path, capsys):
     # The shared row says Vendor at 15: 1002's pattern asks for rank 15, 1001 has no item.
-    text = SHARED_ROW.replace("[[Fixture Bolt Item|Fixture Vest Item]] || 1 ||  || Old || Trainer",
-                              "[[Fixture Bolt Item|Fixture Vest Item]] || 15 ||  || Old || Vendor")
+    text = SHARED_ROW.replace("[[Fixture Bolt Item|Fixture Vest Item]] || 1 ||  || NEW || Trainer",
+                              "[[Fixture Bolt Item|Fixture Vest Item]] || 15 ||  || NEW || Vendor")
     rc, _art, src = _run(tmp_path, wikitext=text)
     assert rc == 0
     r = _recipes(src)
@@ -396,7 +396,7 @@ def _aliases(src, aliases):
 
 
 def test_alias_matches_a_differently_named_row(tmp_path):
-    text = FOREVER_WIKITEXT.replace("|}\n", "|-\n| [[Fixture Footwear]] || 55 ||  || Old || Drop\n|}\n")
+    text = FOREVER_WIKITEXT.replace("|}\n", "|-\n| [[Fixture Footwear]] || 55 ||  || NEW || Drop\n|}\n")
     art, src = write_forever_tree(tmp_path, wikitext=text)
     _aliases(src, {"1004": {"key": "Fixture Footwear", "skill": 55,
                             "_doc": "renamed on the wiki"}})

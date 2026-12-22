@@ -75,6 +75,9 @@ _IGNORED_HEADERS = frozenset(tuple(h.split(" | ")) for h in (
     "level | reputation | reward",
     "quest | cost | reward",
     "quest | level | required level | side | experience",
+    "bag | no. of slots",
+    "quest | requires | objective | rewards",
+    "level | required level | reputation | reward",
 ))
 
 

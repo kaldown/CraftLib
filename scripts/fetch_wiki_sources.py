@@ -45,7 +45,8 @@ import extract_db2_sources as extract
 from buckets import ENRICH_SCRIPTS, UnknownProfessionError, add_bucket_argument, get_bucket
 from db2 import CanaryError, ColumnContractError
 from forever_resolve import (CrossTrainer, RecipeFacts, Resolution, assign_owners,
-                             build_claims, db2_absence, earliest_learn_skill, match_wiki,
+                             build_claims, db2_absence, drop_shared_taught,
+                             earliest_learn_skill, match_wiki,
                              release_trainer_entries, resolve, trainer_ambiguities)
 from import_probe import ingame_facts
 import wowhead_guide
@@ -332,7 +333,8 @@ def _item_int(item_id: str, row: dict, column: str) -> int:
 
 
 def recipe_facts(spell_id: str, name: str, ranks: "tuple[int, int]", indexes: dict,
-                 ability: "tuple[int, int, str | None]" = (0, 0, None)) -> RecipeFacts:
+                 ability: "tuple[int, int, str | None]" = (0, 0, None),
+                 added_in: "str | None" = None) -> RecipeFacts:
     """ability is the spell's ability_facts entry (the default reads nothing from it)."""
     yellow, gray = ranks
     acquire, min_rank, leftover_category = ability
@@ -364,7 +366,8 @@ def recipe_facts(spell_id: str, name: str, ranks: "tuple[int, int]", indexes: di
                        rep_level=rep_level, acquire=acquire, min_rank=min_rank,
                        created_item=crafted,
                        created_missing=bool(crafted) and crafted not in indexes["item_details"],
-                       leftover_category=leftover_category, unlisted_items=unlisted)
+                       leftover_category=leftover_category, unlisted_items=unlisted,
+                       added_in=added_in)
 
 
 # --- writing one recipe -------------------------------------------------------------
@@ -453,7 +456,7 @@ def enrich(doc: dict, bucket, profession, indexes: dict, rows, aliases: dict,
         if sid in ranks:
             name = indexes["spell_names"].get(sid) or recipe.get("name") or sid
             facts[sid] = recipe_facts(sid, name, ranks[sid], indexes,
-                                      ability.get(sid, (0, 0, None)))
+                                      ability.get(sid, (0, 0, None)), recipe.get("addedIn"))
     index = index_rows(rows)
     # Guide rows are keyed by spell id; a commerce-table row is keyed by the recipe item
     # and reaches its spell through the items DB2 links to it (chosen or without data).
@@ -465,12 +468,14 @@ def enrich(doc: dict, bucket, profession, indexes: dict, rows, aliases: dict,
             guides[sid] = found
     ingame = {sid: ingame_facts(capture, sid, f.name) for sid, f in facts.items()}
     # A trainer entry shared by name goes to the spell DB2 has, not to one it marks absent.
-    ingame = release_trainer_entries(
-        ingame, {sid for sid, f in facts.items() if db2_absence(f) is not None})
+    absent = {sid for sid, f in facts.items() if db2_absence(f) is not None}
+    ingame = drop_shared_taught(list(facts.values()),
+                                release_trainer_entries(ingame, absent), absent)
     # Over every recipe of the profession, MANUAL ones included: a row a hand-verified
     # recipe also reaches is still shared, and sharing is what makes a match ambiguous.
-    # The capture goes in too, so a spell absent in game releases the rows it reaches.
-    claims = build_claims(list(facts.values()), index, ingame=ingame)
+    # The capture and DB2's absent spells go in too: a spell not in game releases the rows
+    # it reaches.
+    claims = build_claims(list(facts.values()), index, ingame=ingame, absent=absent)
     # A shared row goes to the claimant whose teaching-item rank equals its skill.
     owners = assign_owners(list(facts.values()), index, claims, aliases)
     # A trainer entry that several spells reach by name decides none of them.
@@ -510,7 +515,8 @@ def enrich(doc: dict, bucket, profession, indexes: dict, rows, aliases: dict,
             summary.orange_from[res.difficulty.get("orangeFrom")
                                 or res.difficulty["certainty"]] += 1
             summary.source_types[res.source["type"]] += 1
-            if res.source == {"type": "TRAINER", "certainty": "CROSS"}:
+            if (res.source["type"] == "TRAINER"
+                    and "CROSS" in (res.source["certainty"], res.source.get("typeFrom"))):
                 summary.cross_trainers += 1
         else:
             summary.reviews[review_group(res.review)] += 1

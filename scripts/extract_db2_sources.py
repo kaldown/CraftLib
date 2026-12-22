@@ -285,6 +285,9 @@ def extract_profession_sources(
     that dropped a spell cannot silently delete curated data.
     """
     old_recipes = (existing or {}).get("recipes", {})
+    # A spell the previous build's document lacks came with this build. The mark is kept by
+    # later merges; the enrich step ships such a recipe on its pattern item alone.
+    newer_build = bool(old_recipes) and existing.get("version") != version
     recipes = {}
 
     for row in indexes["skill_line_abilities"]:
@@ -315,6 +318,8 @@ def extract_profession_sources(
             auto = bool(indexes.get("acquire_method")) and row.get("AcquireMethod") == "1"
             detected = detect_source(spell_id, indexes, auto_learned=auto)
         recipes[spell_id] = merge_recipe(prev, name, detected)
+        if prev is None and newer_build:
+            recipes[spell_id]["addedIn"] = version
 
     orphans = [sid for sid in old_recipes if sid not in recipes]
     for sid in orphans:

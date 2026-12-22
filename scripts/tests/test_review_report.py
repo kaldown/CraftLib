@@ -380,3 +380,23 @@ def test_review_file_from_before_specializations_says_so(tmp_path):
     del data["specializations"]
     path.write_text(__import__("json").dumps(data), encoding="utf-8")
     assert "### Specialization (not recorded)" in _section(rr.render(review, FOREVER), "Leatherworking")
+
+
+def test_render_lists_evidence_and_the_unverified(tmp_path):
+    shipped = [_r(1, 1, 300), _r(2, 1, 300, "UNKNOWN"), _r(3, 1, 300, "UNKNOWN")]
+    for r, certainty in zip(shipped, ("GUIDE", "DB2", "WIKI")):
+        r["source"]["certainty"] = certainty
+    data = _data(shipped=shipped)
+    assert data["evidence"] == {"GUIDE": 1, "DB2": 1, "WIKI": 1}
+    assert data["unverified"] == [[2, "Recipe 2"]]
+    rr.write_profession(tmp_path, "Tailoring", data)
+    md = _section(rr.render(tmp_path, FOREVER), "Tailoring")
+    assert "Evidence: DB2 1, GUIDE 1, WIKI 1." in md
+    assert "### Shipped unverified, new in a build (1)\n\n- 2 Recipe 2" in md
+
+
+def test_review_file_from_before_evidence_says_so(tmp_path):
+    data = _data()
+    del data["evidence"], data["unverified"]
+    rr.write_profession(tmp_path, "Tailoring", data)
+    assert "Evidence: not recorded." in rr.render(tmp_path, FOREVER)

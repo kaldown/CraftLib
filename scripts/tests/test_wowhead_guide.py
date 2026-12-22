@@ -342,3 +342,10 @@ def test_ordinary_rows_carry_no_extra_keys_and_several_sources_are_reported():
                                             "creates", "page"}
     assert facts.spells["1002"][0]["kind"] is None
     assert facts.report.unread_sources == {"several sources in one cell": 1}
+
+
+@pytest.mark.parametrize("header", ["bag | no. of slots",
+                                    "quest | requires | objective | rewards",
+                                    "level | required level | reputation | reward"])
+def test_tables_the_pages_gained_since_are_known_and_hold_no_recipe(header):
+    assert wg._table_kind(tuple(header.split(" | "))) == "ignored"

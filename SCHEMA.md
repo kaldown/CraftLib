@@ -196,6 +196,35 @@ The `source` field describes how to obtain a recipe. Structure varies by type:
 The source is not established. The recipe is usable only when learned, owned or bought; it is a
 marker, never a cost claim. Consumers must not price it as free or assume a trainer.
 
+#### Evidence (Forever only)
+
+Every source of the WoW Forever data also says what it rests on, because much of what is written
+about these recipes was written about another client. The other buckets carry none of these fields.
+
+```lua
+{
+    type = "vendor",
+    itemId = 4300,
+    cost = 500,
+    certainty = "INGAME",             -- What proves this entry (always present)
+    typeFrom = "WIKI",                -- Optional: what the type rests on, when that is weaker
+    classic = true,                   -- Optional: the page marks it as an old Classic recipe
+}
+```
+
+| `certainty` | What it rests on | Evidence for WoW Forever? |
+|---|---|---|
+| `INGAME` | Seen in play: a character knows the recipe, or a trainer offered it | Yes: it can be had. With `typeFrom`, *how* rests on that weaker source |
+| `DB2` | The client data of the build | The recipe and its pattern are in the game's data; not that they can be had yet |
+| `GUIDE` | Wowhead's WoW Forever guides | Yes, as written by hand there |
+| `WIKI` | The Warcraft Wiki's WoW Forever recipe page | Yes, unless `classic` is set |
+| `WIKI` with `classic = true` | A row that page marks as an old Classic recipe | No: the source may be the Classic record carried over |
+| `CROSS` | The Vanilla / Season of Discovery data | No: the Classic record only |
+| `MANUAL` | Entered by a maintainer, with the reason in the sources | As the reason says |
+
+`typeFrom` takes the same strings. A recipe whose `type` is `unknown` and whose certainty is `DB2`
+is new in a client build and not verified by anything else yet.
+
 **Currency cost (Forever only):** a vendor or reputation source bought with a non-copper currency carries
 ```lua
 currency = { name = "Merchant's Favor", amount = 20 },

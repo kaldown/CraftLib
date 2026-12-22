@@ -130,6 +130,8 @@ def test_forever_entry_values():
     assert (f.item_effect_join, f.has_tools) == ("xitem", True)
     # MANUAL: a hand-aligned value, listed in REVIEW.md like the others.
     assert f.difficulty_certainties == ("INGAME", "DB2", "GUIDE", "CROSS", "WIKI", "MANUAL")
+    assert f.source_certainties == ("INGAME", "DB2", "GUIDE", "WIKI", "CROSS", "MANUAL")
+    assert all(b.source_certainties == () for k, b in BUCKETS.items() if k != "forever")
     assert f.acquire_method and f.gap_skill_up_only
     assert f.specialization_facts == "Forever/specialization_facts.json"
     assert f.leftover_categories == ("SEASON OF DISCOVERY",)

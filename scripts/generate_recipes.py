@@ -618,6 +618,22 @@ def check_price(where: str, source: dict, bucket) -> None:
                             f"free; drop the cost key or align it")
 
 
+def evidence_lines(where: str, source: dict, bucket) -> list[str]:
+    """What proves the source, for a bucket whose data says so (SCHEMA.md, "Evidence")."""
+    if not bucket.source_certainties:
+        return []
+    for key in ("certainty", "typeFrom"):
+        if (key == "certainty" or key in source) and source.get(key) not in bucket.source_certainties:
+            raise GenerateError(f"{where} source {key} {source.get(key)!r} is not one of "
+                                f"{', '.join(bucket.source_certainties)}; align before release")
+    lines = [f'            certainty = "{source["certainty"]}",']
+    if "typeFrom" in source:
+        lines.append(f'            typeFrom = "{source["typeFrom"]}",')
+    if source.get("classic"):
+        lines.append("            classic = true,")
+    return lines
+
+
 def price_lines(where: str, source: dict, bucket) -> list[str]:
     check_price(where, source, bucket)
     lines = []
@@ -1022,6 +1038,7 @@ def generate_lua(recipes: list[dict], profession: Profession, bucket) -> str:
         else:
             raise ValueError(f"Unhandled source type {source['type']!r} for spell "
                              f"{recipe['id']} ({recipe['name']!r})")
+        source_lines += evidence_lines(where, source, bucket)
         source_str = "\n".join(source_lines)
 
         # Skill range

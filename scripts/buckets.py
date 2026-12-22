@@ -98,6 +98,9 @@ class Bucket:
     item_effect_join: str = "parent"      # "parent" (ItemEffect.ParentItemID) | "xitem" (ItemXItemEffect link table)
     has_tools: bool = False               # emit the tools field (Forever only; Classic backfill deferred)
     difficulty_certainties: tuple[str, ...] = ("WOWHEAD", "CRAFTDUMP")  # certainties that may carry a difficulty
+    # Certainties a shipped source may name; the generator writes them into the Lua. Empty =
+    # the bucket's data does not say what proves a source (the Classic buckets).
+    source_certainties: tuple[str, ...] = ()
     review_policy: str = "raise"          # "raise" = a review aborts generation; "exclude" = it drops the recipe
     allow_unknown_source: bool = False    # only Forever may emit UNKNOWN sources
     strict_difficulty: bool = False       # assert 1 <= orange <= yellow <= green <= gray
@@ -269,6 +272,7 @@ BUCKETS: dict[str, Bucket] = {
         # MANUAL: a hand-aligned value; REVIEW.md counts it like the other origins.
         # GUIDE: a learn skill from a Wowhead guide table (hand-written, below DB2).
         difficulty_certainties=("INGAME", "DB2", "GUIDE", "CROSS", "WIKI", "MANUAL"),
+        source_certainties=("INGAME", "DB2", "GUIDE", "WIKI", "CROSS", "MANUAL"),
         review_policy="exclude", allow_unknown_source=True, strict_difficulty=True,
         # Floor 0.75 (first set at 0.90): measured 2026-11-21, only Cooking and First Aid
         # reached 0.90. Each shipped recipe is established on its own, so

@@ -5,7 +5,8 @@ Wowhead guide tables, the matched Warcraft Wiki row, the owner's in-game capture
 cross buckets' oranges and trainer sources) and this module applies one order of trust.
 Strongest first, and a weaker source that disagrees with the winner only adds a note:
 
-  in game      the in-game recipe capture (absent = not in game); then DB2: AcquireMethod 3
+  in game      a recipe a character knows or a trainer offers; the client's recipe list
+               (absent = not in game; being in it proves nothing); then DB2: AcquireMethod 3
                (never learned), or a leftover trade-skill category whose created item the
                build has no data for.
   learn skill  the in-game trainer; DB2 AcquireMethod 1 (learned automatically at
@@ -28,7 +29,7 @@ coverage gate; "no learn skill" marks a recipe without a trustworthy orange; "no
 row" (alone, or ": row '<key>' taken by spell <id>") marks a recipe the wiki does not
 describe.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from typing import Sequence
 
 from wiki import UNRECOGNISED_COST, WikiRow, normalize
@@ -86,6 +87,9 @@ class RecipeFacts:
     # Items DB2 links as teaching this spell but has no data for, so none of them is
     # teaching_item; a guide row naming one may still type the recipe.
     unlisted_items: "tuple[str, ...]" = ()
+    # The build the recipe first appeared in (extract's addedIn); None for a recipe the
+    # first extracted build already had.
+    added_in: "str | None" = None
 
 
 @dataclass(frozen=True)
@@ -118,11 +122,15 @@ class IngameFacts:
     the trainer showed; None when the probe printed nil or there is no trainer entry.
     trainer_key: the (normalized) name the trainer entry is filed under, None without one;
     trainer_ambiguities groups spells by it.
+    learned: a character knows it, the one proof that a recipe can be had. taught: a
+    trainer was seen offering this spell (import_saved.py; no learn skill comes with it).
     """
     present: "bool | None"
     trainer_skill: "int | None"
     trainer_cost: "int | None" = None
     trainer_key: "str | None" = None
+    learned: bool = False
+    taught: bool = False
 
 
 @dataclass(frozen=True)
@@ -191,8 +199,8 @@ def _candidates(facts: RecipeFacts, index) -> "tuple[str | None, list[WikiRow]]"
 
 
 def build_claims(facts: "list[RecipeFacts]", index,
-                 ingame: "dict[str, IngameFacts | None] | None" = None
-                 ) -> "dict[str, list[str]]":
+                 ingame: "dict[str, IngameFacts | None] | None" = None,
+                 absent=frozenset()) -> "dict[str, list[str]]":
     """Row key -> spell ids (first-seen order) of the profession whose candidates include it.
 
     Built over every recipe of one profession, before any alias is applied: a row
@@ -205,13 +213,16 @@ def build_claims(facts: "list[RecipeFacts]", index,
     ingame maps spell id -> that spell's IngameFacts (the same values resolve gets).
     A spell the capture marks absent claims nothing: it is excluded as not in game, and its
     claim would otherwise keep the revised spell that IS in game ambiguous, which is
-    exactly the old/revised pair a capture is meant to decide.
+    exactly the old/revised pair a capture is meant to decide. The same holds for a spell in
+    `absent` (those DB2 marks as not in game) that no character knows.
     """
     ingame = ingame or {}
     claims: dict[str, list[str]] = {}
     for f in facts:
         capture = ingame.get(f.spell_id)
         if capture is not None and capture.present is False:
+            continue
+        if f.spell_id in absent and not (capture is not None and capture.learned):
             continue
         _key, rows = _candidates(f, index)
         for r in rows:
@@ -320,6 +331,13 @@ def match_wiki(facts: RecipeFacts, index, aliases, claims,
     if not kept:
         r, owner = taken
         return f"{NO_WIKI_ROW}: row '{r.key}' taken by spell {owner}"
+    if len(kept) > 1 and facts.rsr <= 0:
+        # The page lists an old and a revised recipe under one name. A row whose skill lies
+        # above this spell's yellow point is not the skill this spell is learned at, so it
+        # describes the other one. Not for a pattern: its rank names the row (above).
+        kept = [r for r in kept if r.skill is not None and r.skill <= facts.yellow] or kept
+    if len({replace(r, line_no=0) for r in kept}) == 1:
+        return kept[0]          # rows that say the same are one statement
     if len(kept) > 1:
         return f"ambiguous: {len(kept)} wiki rows named '{key}'"
     return kept[0]
@@ -370,7 +388,7 @@ def release_trainer_entries(ingame: "dict[str, IngameFacts | None]",
     WHY: trainer entries are matched by name, and an old spell and its revised one share a
     name. When DB2 says the old one is not in game, the entry is the revised spell's:
     without this the two would stay ambiguous, and the old one would count as seen at the
-    trainer. A spell the recipe list shows keeps its entry (the capture outranks DB2), and
+    trainer. A spell a character knows keeps its entry (that outranks DB2), and
     an entry only DB2-absent spells reach stays with them: the trainer teaches something.
     """
     def has_entry(c):
@@ -379,10 +397,26 @@ def release_trainer_entries(ingame: "dict[str, IngameFacts | None]",
             if has_entry(c) and c.present is not False and sid not in absent}
     out = {}
     for sid, c in ingame.items():
-        if sid in absent and has_entry(c) and c.present is not True and c.trainer_key in live:
+        if sid in absent and has_entry(c) and not c.learned and c.trainer_key in live:
             c = IngameFacts(present=c.present, trainer_skill=None)
         out[sid] = c
     return out
+
+
+def drop_shared_taught(facts: "list[RecipeFacts]", ingame: "dict[str, IngameFacts | None]",
+                       absent) -> "dict[str, IngameFacts | None]":
+    """ingame, without `taught` on a spell whose name another spell in game also has.
+
+    WHY: the addon that recorded the trainer's list knows the services by name only, so for
+    an old spell and its revised one the id it wrote down may be the wrong one of the two.
+    """
+    names: dict[str, int] = {}
+    for f in facts:
+        if f.spell_id not in absent:
+            names[normalize(f.name)] = names.get(normalize(f.name), 0) + 1
+    shared = {f.spell_id for f in facts if names.get(normalize(f.name), 0) > 1}
+    return {sid: replace(c, taught=False) if c is not None and c.taught and sid in shared
+            else c for sid, c in ingame.items()}
 
 
 # --- resolution --------------------------------------------------------------------
@@ -412,15 +446,15 @@ def resolve(facts: RecipeFacts, wiki: "WikiRow | str", ingame: "IngameFacts | No
     if ingame is not None and ingame.present is False:
         return Resolution(None, None, NOT_IN_GAME)
     notes: list[str] = []
-    # DB2's own signs that a recipe is not in game rank below the capture: a recipe the
-    # owner saw in the recipe list, or at a trainer when no recipe list was captured, is
-    # in game whatever the tables say (kept as a note). The trainer entry is this spell's
-    # own: release_trainer_entries took it away where a spell DB2 does have shares it.
+    # DB2's own signs that a recipe is not in game rank below what a player did: a recipe a
+    # character knows, or one a trainer offers, is in game whatever the tables say (kept as
+    # a note). Being in the client's recipe list is no such proof: that list is the client's
+    # own table and shows the leftovers too (all of them, measured on 1.60.1.71542). The
+    # trainer entry is this spell's own: release_trainer_entries took it away where a spell
+    # DB2 does have shares it.
     absent = db2_absence(facts)
     if absent is not None:
-        seen = ingame is not None and (
-            ingame.present is True
-            or (ingame.present is None and ingame.trainer_skill is not None))
+        seen = ingame is not None and (ingame.learned or ingame.trainer_skill is not None)
         if not seen:
             return Resolution(None, None, f"not in game: {absent}")
         notes.append(f"in-game capture has it; {absent}")
@@ -450,24 +484,24 @@ def resolve(facts: RecipeFacts, wiki: "WikiRow | str", ingame: "IngameFacts | No
     row = wiki if isinstance(wiki, WikiRow) else None
     trainer_skill = ingame.trainer_skill if ingame is not None else None
     trainer_cost = ingame.trainer_cost if ingame is not None else None
+    taught = trainer_skill is not None or (ingame is not None and ingame.taught)
 
     if manual_difficulty is not None:
         # Hand-verified state wins over any automatic value (as a MANUAL source does in the
         # enrich step); what disagrees with it is kept visible as a note.
         _manual_notes(facts, manual_difficulty, trainer_skill, notes)
-        source = _source(facts, wiki, row, trainer_skill, trainer_cost, cross_trainer,
+        source = _source(facts, wiki, row, taught, trainer_cost, cross_trainer,
                          guide, notes)
         if isinstance(source, str):
             return Resolution(None, None, source, tuple(notes))
-        return Resolution(source, manual_difficulty, None, tuple(notes))
+        return Resolution(_evidence(source, row, ingame), manual_difficulty, None, tuple(notes))
 
     orange = _orange(facts, wiki, row, trainer_skill, cross_oranges or (), guide,
                      cross_learned or (), notes)
     if isinstance(orange, str):
         return Resolution(None, None, orange, tuple(notes))
     value, origin = orange
-    source = _source(facts, wiki, row, trainer_skill, trainer_cost, cross_trainer, guide,
-                     notes)
+    source = _source(facts, wiki, row, taught, trainer_cost, cross_trainer, guide, notes)
     if isinstance(source, str):
         return Resolution(None, None, source, tuple(notes))
     difficulty = {
@@ -480,7 +514,20 @@ def resolve(facts: RecipeFacts, wiki: "WikiRow | str", ingame: "IngameFacts | No
         "certainty": _CERTAINTY[origin],
         "orangeFrom": origin,
     }
-    return Resolution(source, difficulty, None, tuple(notes))
+    return Resolution(_evidence(source, row, ingame), difficulty, None, tuple(notes))
+
+
+def _evidence(source: dict, row: "WikiRow | None", ingame: "IngameFacts | None") -> dict:
+    """source with what a consumer needs to judge it: `classic` when it rests on a wiki row
+    the page marks as an old Classic recipe, and certainty INGAME for a recipe a character
+    knows, with the weaker origin of its type kept as typeFrom."""
+    source = dict(source)
+    if source["certainty"] == "WIKI" and row is not None and row.old:
+        source["classic"] = True
+    if ingame is not None and ingame.learned and source["certainty"] != "INGAME":
+        source["typeFrom"] = source["certainty"]
+        source["certainty"] = "INGAME"
+    return source
 
 
 def earliest_learn_skill(facts: RecipeFacts, wiki: "WikiRow | str",
@@ -671,7 +718,7 @@ def _note_guide_decides(wiki, row, notes):
             notes.append(note)
 
 
-def _source(facts, wiki, row, trainer_skill, trainer_cost, cross_trainer, guide, notes):
+def _source(facts, wiki, row, taught, trainer_cost, cross_trainer, guide, notes):
     """The source dict, or a review reason. In order: the in-game trainer, DB2's
     auto-learned mark, the guide (typing the DB2 teaching item, or a trainer / automatic
     row when there is none), then the wiki row and a cross bucket's trainer."""
@@ -679,7 +726,7 @@ def _source(facts, wiki, row, trainer_skill, trainer_cost, cross_trainer, guide,
     auto = facts.acquire == ACQUIRE_AUTO
     # The in-game trainer list wins over every other source and over a DB2 teaching item:
     # the owner saw a trainer teach it. Disagreements are kept as notes (REVIEW.md).
-    if trainer_skill is not None:
+    if taught:
         if row is not None and row.kind != "TRAINER":
             notes.append(f"in-game trainer teaches it; wiki source '{row.raw_source}'")
         if item is not None:
@@ -837,6 +884,14 @@ def _wiki_source(facts, wiki, row, item, cross_trainer, notes):
         # fallback.
         if wiki == NO_WIKI_ROW and item is None and cross_trainer is not None:
             return _cross_trainer(cross_trainer, None, notes)
+        if wiki == NO_WIKI_ROW and item is not None and facts.added_in is not None:
+            # A recipe the last build did not have: no page describes it yet, but its
+            # pattern item is new with it. UNKNOWN with the item claims nothing beyond the
+            # tables; an older recipe without a row stays a review (Classic patterns that
+            # were never obtainable look the same).
+            notes.append(f"first seen in build {facts.added_in}; unverified: only the "
+                         f"build's tables describe it")
+            return {"type": "UNKNOWN", "certainty": "DB2", "itemId": item}
         # No wiki row (or an ambiguous one) -> review, never a default source.
         return wiki
     if row.kind == UNRECOGNISED_COST or (row.currency is not None and row.currency <= 0):

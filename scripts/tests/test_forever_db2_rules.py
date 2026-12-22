@@ -13,7 +13,7 @@ from tests.test_forever_resolve import ITEM, facts, row
 NEVER = "not in game: DB2 marks it never learned (AcquireMethod 3)"
 LEFTOVER = dict(created_item="238289", created_missing=True,
                 leftover_category="SEASON OF DISCOVERY")
-CAPTURED = IngameFacts(present=True, trainer_skill=None)
+CAPTURED = IngameFacts(present=True, trainer_skill=None, learned=True)
 
 
 # --- in game ----------------------------------------------------------------------------
@@ -184,8 +184,9 @@ def test_trainer_entry_only_absent_spells_reach_stays_with_them():
     assert release_trainer_entries({"3496": only}, {"3496"}) == {"3496": only}
 
 
-def test_recipe_list_keeps_the_entry_of_a_spell_db2_marks_absent():
-    listed = IngameFacts(present=True, trainer_skill=40, trainer_key="linen cloak")
+def test_a_learned_spell_db2_marks_absent_keeps_the_entry():
+    listed = IngameFacts(present=True, trainer_skill=40, trainer_key="linen cloak",
+                         learned=True)
     other = IngameFacts(present=True, trainer_skill=40, trainer_key="linen cloak")
     ingame = release_trainer_entries({"3496": listed, "439128": other}, {"3496"})
     assert ingame["3496"] == listed
