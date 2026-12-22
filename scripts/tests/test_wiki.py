@@ -1,9 +1,11 @@
 import io
 import json
+import urllib.error
 
 import pytest
 
 import wiki
+from polite import FetchRecord, HostBlockedError
 from wiki import (UNRECOGNISED_COST, WikiError, classify_source, fetch_wikitext, index_rows,
                   normalize, parse_rows)
 
@@ -167,10 +169,69 @@ def test_fetch_bad_payload_is_wiki_error(tmp_path, body):
                        sleep=lambda s: None)
 
 
-def test_fetch_transport_error_is_wiki_error(tmp_path):
-    import urllib.error
+OK_BODY = json.dumps({"parse": {"wikitext": {"*": "hello"}}}).encode()
+
+
+def replies(*outcomes):
+    """An opener giving each outcome in turn (bytes answered, exceptions raised)."""
+    left, asked = list(outcomes), []
 
     def op(req, **k):
-        raise urllib.error.URLError("boom")
-    with pytest.raises(WikiError, match="Page T"):
-        fetch_wikitext("Page T", tmp_path, opener=op, sleep=lambda s: None)
+        asked.append(req.full_url)
+        outcome = left.pop(0)
+        if isinstance(outcome, Exception):
+            raise outcome
+        return FakeResp(outcome)
+    op.asked = asked
+    return op
+
+
+def http_error(code, body=b"", **headers):
+    return urllib.error.HTTPError("https://x", code, "no", headers, io.BytesIO(body))
+
+
+@pytest.mark.parametrize("error", [http_error(403), http_error(429), http_error(502),
+                                   urllib.error.URLError("boom"), TimeoutError(), b""])
+def test_fetch_error_cools_down_and_asks_again(tmp_path, error):
+    slept, op = [], replies(error, OK_BODY)
+    assert fetch_wikitext("Page T", tmp_path, opener=op, sleep=slept.append) == "hello"
+    assert slept == [60, 3.0] and len(op.asked) == 2
+
+
+def test_fetch_gives_up_after_the_last_round(tmp_path):
+    slept, op = [], replies(*(urllib.error.URLError("boom") for _ in range(4)))
+    with pytest.raises(WikiError, match="Page T.*no answer"):
+        fetch_wikitext("Page T", tmp_path, opener=op, sleep=slept.append)
+    assert slept == [60, 120, 300, 3.0]
+
+
+def test_fetch_blocked_host_is_not_waited_for(tmp_path):
+    slept, op = [], replies(http_error(403, b"Approval required for warcraft.wiki.gg"))
+    with pytest.raises(HostBlockedError, match="Approval required"):
+        fetch_wikitext("Page T", tmp_path, opener=op, sleep=slept.append)
+    assert slept == []
+
+
+def record(tmp_path):
+    return FetchRecord(tmp_path / "r.json", now=lambda: "2026-11-22T10:00:00Z")
+
+
+def test_fetch_asks_again_for_a_new_build_and_only_once(tmp_path):
+    op = replies(OK_BODY, OK_BODY.replace(b"hello", b"newer"))
+    for build, text in (("1", "hello"), ("1", "hello"), ("2", "newer"), ("2", "newer")):
+        assert fetch_wikitext("Page T", tmp_path, opener=op, sleep=lambda s: None,
+                              build=build, record=record(tmp_path)) == text
+    assert len(op.asked) == 2
+    entry = json.loads((tmp_path / "r.json").read_text())["pages"]["wiki:Page T"]
+    assert entry["build"] == "2" and entry["failed"] == 0
+
+
+def test_fetch_keeps_the_older_copy_when_the_wiki_fails(tmp_path, capsys):
+    fetch_wikitext("Page T", tmp_path, opener=replies(OK_BODY), sleep=lambda s: None,
+                   build="1", record=record(tmp_path))
+    op = replies(*(http_error(503) for _ in range(4)))
+    assert fetch_wikitext("Page T", tmp_path, opener=op, sleep=lambda s: None,
+                          build="2", record=record(tmp_path)) == "hello"
+    assert "older copy" in capsys.readouterr().err
+    entry = json.loads((tmp_path / "r.json").read_text())["pages"]["wiki:Page T"]
+    assert (entry["build"], entry["failed"], entry["lastError"]) == ("1", 1, "HTTP 503")

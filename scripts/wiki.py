@@ -2,8 +2,10 @@
 
 Only facts (skill, source kind, cost) are extracted; no wiki prose is stored.
 """
+import http.client
 import json
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -12,6 +14,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from pipeline_io import atomic_write_text
+from polite import Reply, ask, problem, retry_after
 
 API_URL = "https://warcraft.wiki.gg/api.php"
 # Generic client name: no project or personal names go to the wiki.
@@ -24,11 +27,46 @@ class WikiError(RuntimeError):
     pass
 
 
-def fetch_wikitext(title, cache_dir, *, offline=False,
-                   opener=urllib.request.urlopen, sleep=time.sleep):
+def _send(req, opener) -> Reply:
+    """One request; an HTTP error or no answer is a Reply, not an exception."""
+    try:
+        with opener(req, timeout=60) as resp:
+            return Reply(200, resp.read().decode("utf-8", errors="replace"))
+    except urllib.error.HTTPError as e:
+        # The body is kept: a proxy that refuses the host explains itself there.
+        return Reply(e.code, e.read().decode("utf-8", errors="replace"),
+                     retry_after(e.headers))
+    except (urllib.error.URLError, http.client.HTTPException, OSError) as e:
+        reason = str(getattr(e, "reason", e))
+        return Reply(0, reason if "403" in reason else "")
+
+
+def _wikitext(title, body: str) -> str:
+    try:
+        data = json.loads(body)
+    except ValueError as exc:
+        raise WikiError(f"fetching {title!r} failed: {exc}") from exc
+    if "error" in data:
+        raise WikiError(f"wiki error for {title!r}: {data['error'].get('code')}")
+    try:
+        return data["parse"]["wikitext"]["*"]
+    except (KeyError, TypeError):
+        raise WikiError(f"unexpected wiki response for {title!r}")
+
+
+def fetch_wikitext(title, cache_dir, *, offline=False, opener=urllib.request.urlopen,
+                   sleep=time.sleep, build=None, record=None):
+    """The page's wikitext: from the cache, else one polite request (polite.ask).
+
+    With a record (polite.FetchRecord) a page read for another client build than `build` is
+    asked for once more, since the tables follow the game; when that fails the older copy
+    stands, with a warning.
+    """
     cache_dir = Path(cache_dir)
     cache = cache_dir / (title.replace(" ", "_") + ".wikitext")
-    if cache.exists():
+    name = f"wiki:{title}"
+    fresh = record is None or record.build_of(name) == build
+    if cache.exists() and (offline or fresh):
         return cache.read_text(encoding="utf-8")
     if offline:
         raise WikiError(f"offline and no cached wikitext for {title!r}")
@@ -36,22 +74,26 @@ def fetch_wikitext(title, cache_dir, *, offline=False,
         "action": "parse", "page": title, "prop": "wikitext",
         "format": "json", "redirects": 1,
     })
-    req = urllib.request.Request(f"{API_URL}?{query}", headers={"User-Agent": USER_AGENT})
+    url = f"{API_URL}?{query}"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    reply = ask(lambda: _send(req, opener), sleep, name=f"wiki page {title!r}")
+    sleep(FETCH_DELAY_S)
     try:
-        with opener(req, timeout=60) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    # URLError covers HTTPError; ValueError covers bad JSON/UTF-8; OSError timeouts.
-    except (urllib.error.URLError, OSError, ValueError) as exc:
-        raise WikiError(f"fetching {title!r} failed: {exc}") from exc
-    if "error" in data:
-        raise WikiError(f"wiki error for {title!r}: {data['error'].get('code')}")
-    try:
-        text = data["parse"]["wikitext"]["*"]
-    except (KeyError, TypeError):
-        raise WikiError(f"unexpected wiki response for {title!r}")
+        why = problem(reply)
+        if why is not None:
+            raise WikiError(f"fetching {title!r} failed: {why}")
+        text = _wikitext(title, reply.text)
+    except WikiError as exc:
+        if record is not None:
+            record.failed(name, why or str(exc))
+        if not cache.exists():
+            raise
+        print(f"WARNING: {exc}; kept the older copy", file=sys.stderr)
+        return cache.read_text(encoding="utf-8")
     cache_dir.mkdir(parents=True, exist_ok=True)
     atomic_write_text(cache, text)
-    sleep(FETCH_DELAY_S)
+    if record is not None:
+        record.fetched(name, url, build)
     return text
 
 

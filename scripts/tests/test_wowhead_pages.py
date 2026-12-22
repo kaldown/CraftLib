@@ -2,11 +2,15 @@
 
 No test opens a socket: the store takes an opener (url -> (status, text)) and a sleep.
 """
+import io
+import json
+import urllib.error
 import urllib.request
 
 import pytest
 
 import wowhead
+from polite import FetchRecord, HostBlockedError, Reply
 from wowhead import PageStore, cache_name, is_challenge, page_key, page_kind
 
 GUIDE = "https://www.wowhead.com/forever/guide/professions/mining/overview-leveling"
@@ -171,54 +175,62 @@ def test_challenge_is_not_cached_and_stops_that_kind(tmp_path, reply):
     assert len([m for m in logged if "challenge" in m]) == 1     # reported once
 
 
-def test_403_is_retried_once_after_a_long_pause(tmp_path):
-    net = Net({GUIDE: [(403, ""), (200, BODY)]})
+@pytest.mark.parametrize("error", [(403, ""), (429, ""), (503, ""), (0, ""), (200, " \n")],
+                         ids=["403", "429", "503", "no-answer", "empty"])
+def test_an_error_answer_cools_down_a_minute_and_the_page_is_asked_again(tmp_path, error):
+    net = Net({GUIDE: [error, (200, BODY)]})
     s, sleeps = store(tmp_path, net)
     assert s.get(GUIDE).origin == "network"
-    assert net.calls == [GUIDE, GUIDE]
-    assert sleeps == [30.0, 5.0]
+    assert net.calls == [GUIDE, GUIDE] and sleeps == [60, 5.0]
+    assert (tmp_path / "cache" / cache_name(page_key(GUIDE))).read_text() == BODY
+    assert s.failed == {}
 
 
-def test_two_failures_give_up_on_the_url_and_on_that_kind(tmp_path):
+def test_errors_to_the_limit_fail_the_page_and_the_run_goes_on(tmp_path):
     other = "https://www.wowhead.com/forever/guide/professions/alchemy/leveling-1-300"
-    net = Net({GUIDE: [(503, ""), (503, "")]})
+    net = Net({GUIDE: [(503, "")] * 4})
     s, sleeps = store(tmp_path, net)
     assert s.get(GUIDE) is None
-    assert net.calls == [GUIDE, GUIDE] and sleeps == [30.0, 5.0]
+    assert net.calls == [GUIDE] * 4 and sleeps == [60, 120, 300, 5.0]
     assert s.failed == {page_key(GUIDE): "HTTP 503"}
     assert not list((tmp_path / "cache").glob("*.html"))
-    # An outage or a refusal would repeat: the next guide page is not even asked for.
-    assert s.get(other) is None and net.calls == [GUIDE, GUIDE]
-    assert s.refused == {"guide"}
-    assert s.get(LISTVIEW).origin == "network"      # another kind still is
+    assert s.get(other).origin == "network"
 
 
-def test_rate_limit_is_not_retried_and_stops_that_kind(tmp_path):
-    other = "https://www.wowhead.com/forever/guide/professions/alchemy/leveling-1-300"
-    net = Net({GUIDE: [(429, "")]})
+@pytest.mark.parametrize("asked, waited", [(200, 200), (5, 60)])
+def test_retry_after_lengthens_the_wait_only(tmp_path, asked, waited):
+    net = Net({GUIDE: [Reply(429, "", asked), (200, BODY)]})
     s, sleeps = store(tmp_path, net)
-    assert s.get(GUIDE) is None and s.get(other) is None
-    assert net.calls == [GUIDE] and sleeps == [5.0]
-    assert s.failed == {page_key(GUIDE): "HTTP 429"} and s.refused == {"guide"}
+    assert s.get(GUIDE).origin == "network" and sleeps == [waited, 5.0]
 
 
-def test_no_answer_is_a_failed_request_not_a_crash(tmp_path, monkeypatch):
+def test_a_very_long_retry_after_is_not_waited_for(tmp_path):
+    net = Net({GUIDE: [Reply(429, "", 7200)]})
+    s, sleeps = store(tmp_path, net)
+    assert s.get(GUIDE) is None and net.calls == [GUIDE] and sleeps == [5.0]
+
+
+def test_a_blocked_host_stops_at_once_with_the_explanation(tmp_path):
+    net = Net({GUIDE: [(403, "Blocked by network policy: domain www.wowhead.com")]})
+    s, sleeps = store(tmp_path, net)
+    with pytest.raises(HostBlockedError, match="domain www.wowhead.com"):
+        s.get(GUIDE)
+    assert net.calls == [GUIDE] and sleeps == []
+
+
+def test_no_answer_is_a_failed_request_not_a_crash(monkeypatch):
     def unreachable(req, timeout):
         raise urllib.error.URLError("no route to host")
     monkeypatch.setattr(urllib.request, "urlopen", unreachable)
-    assert wowhead.http_get(GUIDE) == (0, "")
-    net = Net({GUIDE: [(0, ""), (0, "")]})
-    s, sleeps = store(tmp_path, net)
-    assert s.get(GUIDE) is None
-    assert s.failed == {page_key(GUIDE): "no answer"} and sleeps == [30.0, 5.0]
+    assert wowhead.http_get(GUIDE) == Reply(0, "", 0)
 
 
-def test_empty_answer_is_never_cached(tmp_path):
-    net = Net({GUIDE: [(200, "  \n")]})
-    s, _ = store(tmp_path, net)
-    assert s.get(GUIDE) is None
-    assert s.failed == {page_key(GUIDE): "an empty page"}
-    assert not list((tmp_path / "cache").glob("*.html"))
+def test_http_get_keeps_the_body_and_the_retry_after_of_an_error(monkeypatch):
+    def refused(req, timeout):
+        raise urllib.error.HTTPError(GUIDE, 429, "slow down", {"Retry-After": "90"},
+                                     io.BytesIO(b"why"))
+    monkeypatch.setattr(urllib.request, "urlopen", refused)
+    assert wowhead.http_get(GUIDE) == Reply(429, "why", 90)
 
 
 def test_offline_with_force_still_reads_the_cached_page(tmp_path):
@@ -236,7 +248,111 @@ def test_404_is_not_retried_or_cached_and_does_not_stop_the_kind(tmp_path):
     assert s.get(GUIDE) is None
     assert net.calls == [GUIDE] and sleeps == [5.0]
     assert s.failed == {page_key(GUIDE): "HTTP 404"}
-    assert s.get(other).origin == "network" and s.refused == set()
+    assert s.get(other).origin == "network"
+
+
+# --- the record of a run, and continuing after a stop -------------------------------
+
+PAGES = [f"https://www.wowhead.com/forever/guide/professions/p{n}" for n in range(5)]
+
+
+class Killed(BaseException):
+    """Stands for Ctrl-C or a killed process: nothing may catch it."""
+
+
+def recorded(tmp_path, opener, build="1.60.1.2", name="cache", **kw):
+    record = FetchRecord(tmp_path / f"{name}.json", now=lambda: "2026-11-22T10:00:00Z")
+    return PageStore(tmp_path / name, opener=opener, sleep=lambda _s: None, build=build,
+                     record=record, today="2026-11-22", log=lambda msg: None, **kw)
+
+
+def entries(tmp_path, name="cache"):
+    return json.loads((tmp_path / f"{name}.json").read_text())["pages"]
+
+
+def disk(tmp_path, name):
+    return {p.name: p.read_bytes() for p in (tmp_path / name).iterdir()} | {
+        "record": (tmp_path / f"{name}.json").read_bytes()}
+
+
+def body(url):
+    return (200, f"<html>{url}</html>")
+
+
+def test_a_killed_run_asks_for_none_of_its_pages_again(tmp_path):
+    whole = recorded(tmp_path, body, name="whole")
+    for url in PAGES:
+        whole.get(url)
+
+    def dies_at_the_fourth(url):
+        if url == PAGES[3]:
+            raise Killed
+        return body(url)
+    with pytest.raises(Killed):
+        first = recorded(tmp_path, dies_at_the_fourth)
+        for url in PAGES:
+            first.get(url)
+
+    asked = []
+    second = recorded(tmp_path, lambda url: asked.append(url) or body(url))
+    for url in PAGES:
+        second.get(url)
+    assert asked == PAGES[3:]
+    assert disk(tmp_path, "cache") == disk(tmp_path, "whole")
+
+
+def test_record_says_when_where_and_for_which_build(tmp_path):
+    recorded(tmp_path, body).get(GUIDE)
+    assert entries(tmp_path) == {"wowhead:" + page_key(GUIDE): {
+        "from": GUIDE, "fetched": "2026-11-22T10:00:00Z", "build": "1.60.1.2", "failed": 0}}
+
+
+def test_failures_are_counted_over_runs(tmp_path):
+    for _ in range(2):
+        recorded(tmp_path, lambda url: (503, "")).get(GUIDE)
+    entry = entries(tmp_path)["wowhead:" + page_key(GUIDE)]
+    assert (entry["failed"], entry["lastError"], entry["lastFailed"]) == (
+        2, "HTTP 503", "2026-11-22T10:00:00Z")
+    assert "fetched" not in entry
+
+
+def test_a_page_read_for_an_older_build_is_asked_once_more(tmp_path):
+    recorded(tmp_path, body, build="1.60.1.1").get(GUIDE)
+    asked = []
+    new = recorded(tmp_path, lambda url: asked.append(url) or (200, BODY))
+    assert new.get(GUIDE).text == BODY and new.get(GUIDE).origin == "cache"
+    assert asked == [GUIDE]
+
+
+@pytest.mark.parametrize("reply", [(503, ""), (202, CHALLENGE), (404, "")])
+def test_the_older_copy_stands_when_the_new_one_cannot_be_had(tmp_path, reply):
+    recorded(tmp_path, body, build="1.60.1.1").get(GUIDE)
+    page = recorded(tmp_path, lambda url: reply).get(GUIDE)
+    assert (page.origin, page.text) == ("cache", body(GUIDE)[1])
+    assert entries(tmp_path)["wowhead:" + page_key(GUIDE)]["build"] == "1.60.1.1"
+
+
+def test_offline_reads_an_older_builds_page_and_writes_no_record(tmp_path):
+    recorded(tmp_path, body, build="1.60.1.1").get(GUIDE)
+    before = (tmp_path / "cache.json").read_bytes()
+    assert recorded(tmp_path, no_network, offline=True).get(GUIDE).origin == "cache"
+    assert (tmp_path / "cache.json").read_bytes() == before
+
+
+def test_a_challenge_is_recorded_and_not_waited_for(tmp_path):
+    sleeps = []
+    record = FetchRecord(tmp_path / "r.json", now=lambda: "2026-11-22T10:00:00Z")
+    s = PageStore(tmp_path / "cache", opener=lambda url: (202, CHALLENGE), sleep=sleeps.append,
+                  record=record, build="1", log=lambda msg: None)
+    assert s.get(LISTVIEW) is None and sleeps == [5.0]
+    entry = json.loads((tmp_path / "r.json").read_text())["pages"]["wowhead:" + page_key(LISTVIEW)]
+    assert entry["lastError"] == "JavaScript challenge"
+
+
+def test_a_damaged_record_is_started_afresh(tmp_path):
+    (tmp_path / "cache.json").write_text("{half", encoding="utf-8")
+    recorded(tmp_path, body).get(GUIDE)
+    assert len(entries(tmp_path)) == 1
 
 
 # --- pages saved from a browser -----------------------------------------------------
@@ -283,7 +399,7 @@ def test_missing_saved_dir_fails_loud(tmp_path):
 def test_default_opener_sends_the_browser_headers(monkeypatch):
     seen = {}
 
-    class Reply:
+    class Response:
         status = 200
         headers = {"Content-Encoding": ""}
 
@@ -299,10 +415,10 @@ def test_default_opener_sends_the_browser_headers(monkeypatch):
     def fake_urlopen(req, timeout):
         seen["headers"] = dict(req.header_items())
         seen["url"] = req.full_url
-        return Reply()
+        return Response()
 
     monkeypatch.setattr(urllib.request, "urlopen", fake_urlopen)
-    assert wowhead.http_get(GUIDE) == (200, BODY)
+    assert wowhead.http_get(GUIDE) == Reply(200, BODY, 0)
     assert seen["url"] == GUIDE
     # urllib capitalises header names its own way; compare case-insensitively.
     sent = {k.lower(): v for k, v in seen["headers"].items()}

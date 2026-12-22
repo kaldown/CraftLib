@@ -50,6 +50,7 @@ from forever_resolve import (CrossTrainer, RecipeFacts, Resolution, assign_owner
 from import_probe import ingame_facts
 import wowhead_guide
 from pipeline_io import atomic_write_json, load_json
+from polite import RECORD_NAME, FetchRecord, HostBlockedError
 # The summary groups reviews exactly as REVIEW.md does, so the two counts agree.
 from review_report import reason_group as review_group
 from wiki import WikiError, fetch_wikitext, index_rows, normalize, parse_rows
@@ -595,10 +596,13 @@ def main(argv: "list[str] | None" = None) -> int:
         indexes = extract.build_indexes(data_dir, bucket)
         # Written by fetch_wowhead_guides.py; absent = no guide evidence, not an error.
         guide_doc = wowhead_guide.load_facts(folder / "guide_facts.json")
-        rows = parse_rows(fetch_wikitext(title, folder / ".wiki_cache", offline=args.offline))
+        rows = parse_rows(fetch_wikitext(title, folder / ".wiki_cache", offline=args.offline,
+                                         build=version,
+                                         record=FetchRecord(folder / RECORD_NAME)))
         summary = enrich(doc, bucket, profession, indexes, rows, aliases, capture, crosses,
                          version, guide_doc)
-    except (ValueError, FileNotFoundError, ColumnContractError, CanaryError, WikiError) as e:
+    except (ValueError, FileNotFoundError, ColumnContractError, CanaryError, WikiError,
+            HostBlockedError) as e:
         print(f"ERROR: bucket '{bucket.key}': {e}", file=sys.stderr)
         return 2
 

@@ -24,7 +24,10 @@ run it after any change of the pages or the parser, before relying on the facts.
 Exit codes follow pipeline.py: 0 ok (unavailable pages are warnings: guide facts are
 evidence, not a gate); 1 usage/config (the bucket names no guide pages, a missing
 --pages-dir); 2 input data (a page in a format this parser cannot read, a malformed
-facts file).
+facts file) or a network that blocks the host.
+
+Stopped halfway, run it again: pages already read for the registry's build are not asked for
+(Data/Sources/<Folder>/.fetch_record.json holds the record).
 """
 import argparse
 import sys
@@ -34,6 +37,8 @@ import wowhead
 import wowhead_guide
 from buckets import add_bucket_argument, get_bucket
 from pipeline_io import atomic_write_json
+from polite import RECORD_NAME, FetchRecord, HostBlockedError
+from wowhead import http_get
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 FACTS_FILE = "guide_facts.json"
@@ -66,7 +71,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--offline", action="store_true",
                         help="never request: saved and cached pages only")
     parser.add_argument("--force", action="store_true",
-                        help="request a page again even when it is cached")
+                        help="request every page again, also those read for this build")
     parser.add_argument("--delay", type=float, default=5.0,
                         help="seconds to wait after every request (default 5)")
     parser.add_argument("--inspect", action="store_true",
@@ -84,7 +89,9 @@ def main(argv: "list[str] | None" = None) -> int:
     folder = args.sources_dir / bucket.folder
     try:
         store = wowhead.PageStore(folder / ".wowhead_cache", saved_dir=args.pages_dir,
-                                  offline=args.offline, force=args.force, delay=args.delay)
+                                  offline=args.offline, force=args.force, delay=args.delay,
+                                  opener=http_get, build=bucket.build,
+                                  record=FetchRecord(folder / RECORD_NAME))
     except FileNotFoundError as e:
         print(f"ERROR: bucket '{bucket.key}': {e}", file=sys.stderr)
         return 1
@@ -106,6 +113,10 @@ def main(argv: "list[str] | None" = None) -> int:
                 # Never silent: a new table shape may hold recipes this parser misses.
                 print(f"WARNING: {path}: {n} table(s) with a header this parser does not "
                       f"know: {header}", file=sys.stderr)
+    except HostBlockedError as e:
+        print(f"ERROR: this machine's network does not allow the request; stopped:\n{e}",
+              file=sys.stderr)
+        return 2
     except (wowhead_guide.GuideError, ValueError) as e:
         print(f"ERROR: bucket '{bucket.key}': {e}", file=sys.stderr)
         return 2

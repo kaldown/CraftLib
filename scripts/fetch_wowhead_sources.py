@@ -35,6 +35,7 @@ from pathlib import Path
 import wowhead
 from buckets import UnknownProfessionError, add_bucket_argument, get_bucket
 from pipeline_io import InputFileError, atomic_write_json, load_json
+from polite import RECORD_NAME, FetchRecord, HostBlockedError
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
@@ -722,11 +723,18 @@ def main(argv: list[str] | None = None) -> int:
                 wowhead.profession_slug(profession)
                 store = wowhead.PageStore(
                     args.sources_dir / bucket.folder / ".wowhead_cache",
-                    saved_dir=args.pages_dir, offline=args.offline, force=args.refetch)
+                    saved_dir=args.pages_dir, offline=args.offline, force=args.refetch,
+                    build=bucket.build, record=FetchRecord(
+                        args.sources_dir / bucket.folder / RECORD_NAME))
             except (ValueError, FileNotFoundError) as e:
                 print(f"ERROR: bucket '{bucket.key}': {e}", file=sys.stderr)
                 return 1
-            return inspect_listview(sources_file, profession, bucket, store)
+            try:
+                return inspect_listview(sources_file, profession, bucket, store)
+            except HostBlockedError as e:
+                print(f"ERROR: this machine's network does not allow the request:\n{e}",
+                      file=sys.stderr)
+                return 2
         if bucket.enrich == "wiki":
             # Its sources are resolved by the wiki step (DB2, guides, wiki, captures); the
             # routes below would overwrite every source and difficulty with Wowhead's.

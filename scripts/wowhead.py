@@ -6,6 +6,7 @@ tables, which drifted. Everything Wowhead-specific that is not a script's own
 policy lives here.
 """
 import gzip
+import http.client
 import re
 import sys
 import time
@@ -14,6 +15,8 @@ import urllib.request
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
+
+from polite import Reply, ask, problem, retry_after
 
 # Wowhead source type IDs (from g_spells[id].source array)
 SOURCE_TYPES = {
@@ -121,7 +124,6 @@ _CANONICAL = re.compile(
     r'''|<meta[^>]+content=["']([^"']+)["'][^>]*property=["']og:url["']''',
     re.IGNORECASE)
 _HOST = re.compile(r"^(?:https?:)?//(?:www\.)?wowhead\.com/", re.IGNORECASE)
-RETRY_PAUSE = 30.0          # before the one retry of a 403 / 5xx answer
 
 
 def is_challenge(text: str) -> bool:
@@ -152,22 +154,26 @@ def cache_name(key: str) -> str:
     return re.sub(r"[^A-Za-z0-9._=-]+", "_", key) + ".html"
 
 
-def http_get(url: str) -> "tuple[int, str]":
-    """(status, text) of one GET with the browser header set; an HTTP error is a status,
-    not an exception, so the store decides what a 202, 403 or 404 means."""
+def http_get(url: str) -> Reply:
+    """One GET with the browser header set; an HTTP error is a status, not an exception, so
+    the store decides what a 202, 403 or 404 means."""
     req = urllib.request.Request(url, headers=HEADERS)
     try:
         with urllib.request.urlopen(req, timeout=40) as reply:
             body = reply.read()
             if (reply.headers.get("Content-Encoding") or "") == "gzip":
                 body = gzip.decompress(body)
-            return reply.status, body.decode("utf-8", errors="replace")
+            return Reply(reply.status, body.decode("utf-8", errors="replace"),
+                         retry_after(reply.headers))
     except urllib.error.HTTPError as e:
-        return e.code, ""
-    except (urllib.error.URLError, TimeoutError, OSError):
-        # No answer at all (no route, a timeout, a reset): status 0, so the store treats
-        # it like any failed request instead of ending the run in a traceback.
-        return 0, ""
+        # The body is kept: a proxy that refuses the host explains itself there.
+        return Reply(e.code, e.read().decode("utf-8", errors="replace"),
+                     retry_after(e.headers))
+    except (urllib.error.URLError, http.client.HTTPException, OSError, EOFError) as e:
+        # No answer at all (no route, a timeout, a reset, half a body): status 0, so the
+        # store treats it like any failed request instead of ending the run in a traceback.
+        reason = str(getattr(e, "reason", e))
+        return Reply(0, reason if "403" in reason else "")
 
 
 @dataclass(frozen=True)
@@ -185,25 +191,27 @@ class PageStore:
     saved_dir: pages saved from a browser, any file names; each is recognised by the
     address the page states about itself (canonical link / og:url). cache_dir: one file
     per page (cache_name), written only for an HTTP 200 answer that is the page itself.
-    A cached page is never requested again unless force; offline never requests.
-    Every request is followed by `delay` seconds of sleep.
+    A cached page is not requested again unless force, or unless the record says it was read
+    for another client build than `build` (guides follow the game); when that request fails
+    the older copy stands. offline never requests. Error answers cool down as polite.ask
+    says; every page asked for is followed by `delay` seconds of sleep.
 
-    After a run: requests (count), challenged (page kinds that answered with the
-    challenge), refused (page kinds no longer requested after a failure that would repeat),
-    failed (page key -> why), skipped (saved file name -> why it was unusable).
+    record: a polite.FetchRecord, written after every page, so a stopped run continues where
+    it was. After a run: requests (count), challenged (page kinds that answered with the
+    challenge), failed (page key -> why), skipped (saved file name -> why it was unusable).
     """
 
     def __init__(self, cache_dir, saved_dir=None, offline: bool = False, force: bool = False,
                  delay: float = 5.0, opener=http_get, sleep=time.sleep, today: "str | None" = None,
-                 log=None):
+                 log=None, build: "str | None" = None, record=None):
         self.cache_dir = Path(cache_dir)
         self.offline, self.force, self.delay = offline, force, delay
+        self.build, self.record = build, record
         self._opener, self._sleep = opener, sleep
         self._today = today or date.today().isoformat()
         self._log = log or (lambda msg: print(msg, file=sys.stderr))
         self.requests = 0
         self.challenged: set[str] = set()
-        self.refused: set[str] = set()
         self.failed: dict[str, str] = {}
         self.skipped: dict[str, str] = {}
         self._saved: dict[str, Path] = {}
@@ -248,48 +256,45 @@ class PageStore:
             return Page(url, saved.read_text(encoding="utf-8", errors="replace"), "saved",
                         self._file_date(saved))
         cached = self.cache_dir / cache_name(key)
+        name = f"wowhead:{key}"
+        fresh = self.record is None or self.record.build_of(name) == self.build
+        older = Page(url, cached.read_text(encoding="utf-8", errors="replace"), "cache",
+                     self._file_date(cached)) if cached.is_file() else None
         # force asks for a fresh copy; offline cannot fetch one, so the cached copy stands.
-        if cached.is_file() and (not self.force or self.offline):
-            return Page(url, cached.read_text(encoding="utf-8", errors="replace"), "cache",
-                        self._file_date(cached))
+        if older is not None and (self.offline or (fresh and not self.force)):
+            return older
         kind = page_kind(key)
-        if self.offline or kind in self.challenged or kind in self.refused:
+        if self.offline:
             return None
-        status, text = self._request(url)
-        if status in (0, 403) or status >= 500:
-            # One more try, well apart; a second refusal is an answer, not a glitch.
-            self._sleep(RETRY_PAUSE)
-            status, text = self._request(url, pause=True)
-        else:
-            self._sleep(self.delay)
-        if status == 202 or (status == 200 and is_challenge(text)):
+        if kind in self.challenged:
+            self._log(f"not requested: {url}; save it from a browser")
+            return older
+        reply = ask(lambda: self._request(url), self._sleep, self._log, url)
+        self._sleep(self.delay)
+        if reply.status == 202 or (reply.status == 200 and is_challenge(reply.text)):
             self.challenged.add(kind)
-            self._log(f"Wowhead answered {url} with a JavaScript challenge (HTTP {status}); "
-                      f"no further {kind} pages are requested in this run. Save the page "
-                      f"from a browser and pass its folder instead.")
-            return None
-        if status == 200 and not text.strip():
-            status = -1            # an empty body is not the page; never cache it
-        if status != 200:
-            why = {0: "no answer", -1: "an empty page"}.get(status, f"HTTP {status}")
-            self.failed[key] = why
-            self._log(f"WARNING: {url}: {why}; not cached")
-            if status != 404:
-                # A refusal, a rate limit or an outage would repeat on the next page of
-                # the same kind: stop asking instead of knocking again and again. A 404
-                # is about this one address only.
-                self.refused.add(kind)
-                self._log(f"no further {kind} pages are requested in this run")
-            return None
+            self._log(f"Wowhead answered {url} with a JavaScript challenge (HTTP "
+                      f"{reply.status}); no further {kind} pages are requested in this run. "
+                      f"Save the page from a browser and pass its folder instead.")
+            why = "JavaScript challenge"
+        else:
+            why = problem(reply)
+            if why is not None:
+                self.failed[key] = why
+        if why is not None:
+            if self.record is not None:
+                self.record.failed(name, why)
+            self._log(f"WARNING: {url}: {'kept the older copy' if older else 'not cached'}"
+                      + ("" if kind in self.challenged else f" ({why})"))
+            return older
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         tmp = cached.with_suffix(".html.tmp")
-        tmp.write_text(text, encoding="utf-8")
+        tmp.write_text(reply.text, encoding="utf-8")
         tmp.replace(cached)          # atomic: a killed run never leaves half a page
-        return Page(url, text, "network", self._today)
+        if self.record is not None:
+            self.record.fetched(name, url, self.build)
+        return Page(url, reply.text, "network", self._today)
 
-    def _request(self, url: str, pause: bool = False) -> "tuple[int, str]":
+    def _request(self, url: str) -> Reply:
         self.requests += 1
-        reply = self._opener(url)
-        if pause:
-            self._sleep(self.delay)
-        return reply
+        return self._opener(url)

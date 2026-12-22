@@ -135,3 +135,35 @@ def test_bucket_without_guides_is_a_usage_error(tmp_path, capsys):
 
 def test_guide_url_uses_the_bucket_subdomain(bucket):
     assert wowhead.guide_url(bucket, "guide/a") == "https://www.wowhead.com/forever/guide/a"
+
+
+def test_a_killed_run_continues_and_ends_like_an_uninterrupted_one(tmp_path, bucket, monkeypatch):
+    texts = {wowhead.guide_url(bucket, "guide/a"): A, wowhead.guide_url(bucket, "guide/b"): B}
+    asked = []
+
+    def online(src, dies_at=None):
+        def opener(url):
+            asked.append(url)
+            if url == dies_at:
+                raise KeyboardInterrupt
+            return 200, texts[url]
+        monkeypatch.setattr(fg, "http_get", opener)
+        return fg.main(["--bucket", "forever", "--sources-dir", str(src), "--delay", "0"])
+
+    assert online(tmp_path / "whole") == 0
+    asked.clear()
+    with pytest.raises(KeyboardInterrupt):
+        online(tmp_path / "cut", dies_at=wowhead.guide_url(bucket, "guide/b"))
+    asked.clear()
+    assert online(tmp_path / "cut") == 0
+    assert asked == [wowhead.guide_url(bucket, "guide/b")]
+    assert facts_path(tmp_path / "cut").read_bytes() == facts_path(tmp_path / "whole").read_bytes()
+    # And once more: nothing left to ask.
+    asked.clear()
+    assert online(tmp_path / "cut") == 0 and asked == []
+
+
+def test_a_blocked_host_ends_the_step_with_the_explanation(tmp_path, bucket, monkeypatch, capsys):
+    monkeypatch.setattr(fg, "http_get", lambda url: (403, "Approval required for www.wowhead.com"))
+    assert fg.main(["--bucket", "forever", "--sources-dir", str(tmp_path), "--delay", "0"]) == 2
+    assert "Approval required for www.wowhead.com" in capsys.readouterr().err
