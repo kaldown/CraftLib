@@ -12,6 +12,13 @@
     "share": 0.9655,
     "shipped": 28
   },
+  "evidence": {
+    "GUIDE": 8,
+    "INGAME": 8,
+    "INGAME (old Classic recipe)": 9,
+    "WIKI": 1,
+    "WIKI (old Classic recipe)": 2
+  },
   "excluded": [
     [
       30021,
@@ -97,5 +104,6 @@
     "VENDOR": 4
   },
   "specializations": [],
-  "unknownSource": []
+  "unknownSource": [],
+  "unverified": []
 }

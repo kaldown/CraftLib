@@ -1722,7 +1722,7 @@ none
 
 ## FirstAid
 
-Orange from: AUTO 1, CROSS 8, GUIDE 5, ITEM 14. Sources: DROP 8, QUEST 1, REPUTATION 1, STARTER 1, TRAINER 13, VENDOR 4. Evidence: not recorded.
+Orange from: AUTO 1, CROSS 8, GUIDE 5, ITEM 14. Sources: DROP 8, QUEST 1, REPUTATION 1, STARTER 1, TRAINER 13, VENDOR 4. Evidence: GUIDE 8, INGAME 8, INGAME (old Classic recipe) 9, WIKI 1, WIKI (old Classic recipe) 2.
 
 Excluded: 4.
 

@@ -1,13 +1,14 @@
 {
   "profession": "firstAid",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "3275": {
       "name": "Linen Bandage",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -22,7 +23,9 @@
       "name": "Heavy Linen Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 40,
@@ -37,7 +40,9 @@
       "name": "Wool Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 80,
@@ -52,7 +57,9 @@
       "name": "Heavy Wool Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 115,
@@ -67,7 +74,9 @@
       "name": "Silk Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 150,
@@ -82,9 +91,11 @@
       "name": "Heavy Silk Bandage",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 16112,
-        "cost": 2200
+        "cost": 2200,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 180,
@@ -99,7 +110,7 @@
       "name": "Anti-Venom",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 80,
@@ -115,7 +126,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6454
+        "itemId": 6454,
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -130,9 +142,11 @@
       "name": "Mageweave Bandage",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 16113,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 210,
@@ -147,7 +161,9 @@
       "name": "Heavy Mageweave Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -162,7 +178,9 @@
       "name": "Runecloth Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 260,
@@ -177,7 +195,9 @@
       "name": "Heavy Runecloth Bandage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 290,
@@ -197,7 +217,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Honored",
-        "cost": 100000
+        "cost": 100000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -250,7 +271,7 @@
       "name": "Minor Healing Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 1,
@@ -265,7 +286,7 @@
       "name": "Lesser Healing Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 55,
@@ -280,7 +301,7 @@
       "name": "Healing Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 110,
@@ -337,9 +358,10 @@
       "name": "Major Healing Potion",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 255729,
-        "cost": 80000
+        "cost": 80000,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 275,
@@ -401,7 +423,7 @@
       "name": "Woolen Tourniquet",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 120,
@@ -479,7 +501,8 @@
       "name": "Simple Poultice",
       "source": {
         "type": "TRAINER",
-        "certainty": "GUIDE"
+        "certainty": "INGAME",
+        "typeFrom": "GUIDE"
       },
       "difficulty": {
         "orange": 90,

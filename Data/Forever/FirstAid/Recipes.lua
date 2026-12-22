@@ -17,6 +17,8 @@ local recipes = {
         },
         source = {
             type = C.SOURCE_TYPE.STARTER,
+            certainty = "INGAME",
+            typeFrom = "DB2",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -35,6 +37,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -51,6 +54,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -69,6 +75,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -85,6 +92,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -101,6 +111,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -119,6 +130,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -137,6 +150,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -153,6 +167,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -170,6 +187,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -186,6 +204,8 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 6454,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -204,6 +224,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255724,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -220,6 +241,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -238,6 +262,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255723,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -255,6 +280,9 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16112,
             cost = 2200,
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -272,6 +300,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255726,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -289,6 +318,9 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 16113,
             cost = 5000,
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -307,6 +339,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255727,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -325,6 +358,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255725,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -341,6 +375,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255728,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -357,6 +392,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -373,6 +411,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -391,6 +432,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.DROP,
             itemId = 255730,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -410,6 +452,8 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 255729,
             cost = 80000,
+            certainty = "INGAME",
+            typeFrom = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -428,6 +472,7 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.QUEST,
             itemId = 255731,
+            certainty = "GUIDE",
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -444,6 +489,9 @@ local recipes = {
         source = {
             type = C.SOURCE_TYPE.TRAINER,
             npcName = "Any First Aid Trainer",
+            certainty = "INGAME",
+            typeFrom = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -464,6 +512,8 @@ local recipes = {
             level = "Honored",
             itemId = 19442,
             cost = 100000,
+            certainty = "WIKI",
+            classic = true,
         },
         expansion = C.EXPANSION.FOREVER,
     },
@@ -481,6 +531,7 @@ local recipes = {
             type = C.SOURCE_TYPE.VENDOR,
             itemId = 232434,
             cost = 110000,
+            certainty = "WIKI",
         },
         expansion = C.EXPANSION.FOREVER,
     },
