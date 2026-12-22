@@ -1,5 +1,6 @@
 import argparse
 import dataclasses
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -107,8 +108,10 @@ def test_cli_keys():
 
 def test_forever_entry_values():
     f = get_bucket("forever")
-    assert (f.key, f.profile, f.folder, f.product, f.build) == (
-        "forever", "FOREVER", "Forever", "wowf", "1.60.1.71037")
+    assert (f.key, f.profile, f.folder, f.product) == (
+        "forever", "FOREVER", "Forever", "wowf")
+    # Not the number: the pin moves with every game build and lives in the registry only.
+    assert re.fullmatch(r"1\.60\.\d+\.\d+", f.build)
     assert f.professions == get_bucket("vanilla").professions
     assert f.milestones == (75, 150, 225, 300)
     assert (f.fixed_expansion, f.enrich, f.wowhead_subdomain) == ("FOREVER", "wiki", "forever")

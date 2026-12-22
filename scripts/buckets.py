@@ -241,7 +241,7 @@ BUCKETS: dict[str, Bucket] = {
         canary_floor_reagents=0.95, canary_floor_teaching=0.03),
     "forever": Bucket(
         key="forever", profile="FOREVER", folder="Forever",
-        product="wowf", build="1.60.1.71037",
+        product="wowf", build="1.60.1.71542",
         professions=_VANILLA_PROFS,
         # Unverified until the owner's in-game probe reports maxSkillLevel (milestones_verified).
         milestones=_VANILLA_MILESTONES,
