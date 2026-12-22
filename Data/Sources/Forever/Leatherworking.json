@@ -1,13 +1,14 @@
 {
   "profession": "leatherworking",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "2149": {
       "name": "Handstitched Leather Boots",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -22,7 +23,7 @@
       "name": "Handstitched Leather Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 15,
@@ -37,7 +38,8 @@
       "name": "Light Armor Kit",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -53,7 +55,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2406
+        "itemId": 2406,
+        "classic": true
       },
       "difficulty": {
         "orange": 65,
@@ -68,7 +71,7 @@
       "name": "Fine Leather Cloak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 50,
@@ -83,7 +86,7 @@
       "name": "Embossed Leather Vest",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 35,
@@ -98,7 +101,7 @@
       "name": "Embossed Leather Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 50,
@@ -113,7 +116,7 @@
       "name": "Embossed Leather Cloak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 40,
@@ -128,8 +131,10 @@
       "name": "White Leather Jerkin",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 2407
+        "certainty": "INGAME",
+        "itemId": 2407,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 40,
@@ -145,7 +150,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2408
+        "itemId": 2408,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -160,7 +166,9 @@
       "name": "Medium Armor Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 75,
@@ -175,7 +183,7 @@
       "name": "Toughened Leather Armor",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 95,
@@ -190,7 +198,7 @@
       "name": "Gray Leather Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 75,
@@ -205,7 +213,9 @@
       "name": "Dark Leather Cloak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 85,
@@ -221,7 +231,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2409
+        "itemId": 2409,
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -236,7 +247,8 @@
       "name": "Light Leather",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -251,7 +263,7 @@
       "name": "Handstitched Leather Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 25,
@@ -266,7 +278,9 @@
       "name": "Embossed Leather Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 40,
@@ -281,7 +295,7 @@
       "name": "Embossed Leather Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 50,
@@ -296,7 +310,7 @@
       "name": "Hillman's Cloak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -311,7 +325,7 @@
       "name": "Fine Leather Tunic",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 60,
@@ -326,8 +340,10 @@
       "name": "Hillman's Leather Vest",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 4293
+        "certainty": "INGAME",
+        "itemId": 4293,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 75,
@@ -342,7 +358,9 @@
       "name": "Fine Leather Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 55,
@@ -357,7 +375,9 @@
       "name": "Hillman's Leather Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 120,
@@ -373,7 +393,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7360
+        "itemId": 7360,
+        "classic": true
       },
       "difficulty": {
         "orange": 95,
@@ -388,7 +409,9 @@
       "name": "Dark Leather Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 100,
@@ -403,8 +426,10 @@
       "name": "Hillman's Belt",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 4294
+        "certainty": "INGAME",
+        "itemId": 4294,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 95,
@@ -419,7 +444,7 @@
       "name": "Hillman's Shoulders",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 105,
@@ -435,7 +460,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4296
+        "itemId": 4296,
+        "classic": true
       },
       "difficulty": {
         "orange": 115,
@@ -450,7 +476,7 @@
       "name": "Toughened Leather Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 110,
@@ -466,7 +492,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4297
+        "itemId": 4297,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -481,9 +508,11 @@
       "name": "Green Leather Armor",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 7613,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 130,
@@ -499,7 +528,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4299
+        "itemId": 4299,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -514,7 +544,7 @@
       "name": "Green Leather Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 135,
@@ -530,7 +560,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4298
+        "itemId": 4298,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -545,7 +576,7 @@
       "name": "Green Leather Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 155,
@@ -561,7 +592,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4300
+        "itemId": 4300,
+        "classic": true
       },
       "difficulty": {
         "orange": 170,
@@ -577,7 +609,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 14635
+        "itemId": 14635,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -593,7 +626,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 4301
+        "itemId": 4301,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -608,7 +642,9 @@
       "name": "Cured Light Hide",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 30,
@@ -623,7 +659,9 @@
       "name": "Cured Medium Hide",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 75,
@@ -638,7 +676,9 @@
       "name": "Cured Heavy Hide",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 125,
@@ -653,7 +693,7 @@
       "name": "Heavy Armor Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -669,7 +709,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13288
+        "itemId": 13288,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -685,7 +726,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13287
+        "itemId": 13287,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -700,8 +742,10 @@
       "name": "Kodo Hide Bag",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 5083
+        "certainty": "INGAME",
+        "itemId": 5083,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 35,
@@ -716,7 +760,9 @@
       "name": "Barbaric Harness",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 165,
@@ -732,7 +778,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5786
+        "itemId": 5786,
+        "classic": true
       },
       "difficulty": {
         "orange": 65,
@@ -748,7 +795,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5789
+        "itemId": 5789,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -763,8 +811,10 @@
       "name": "Murloc Scale Breastplate",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 5787
+        "certainty": "INGAME",
+        "itemId": 5787,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 70,
@@ -779,8 +829,10 @@
       "name": "Thick Murloc Armor",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 5788
+        "certainty": "INGAME",
+        "itemId": 5788,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 145,
@@ -795,7 +847,8 @@
       "name": "Handstitched Leather Vest",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -811,7 +864,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5972
+        "itemId": 5972,
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -826,7 +880,7 @@
       "name": "Dark Leather Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 90,
@@ -840,19 +894,28 @@
     "7147": {
       "name": "Guardian Pants",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'guardian pants' matches spells 7147, 439114"
+        "type": "TRAINER",
+        "certainty": "WIKI",
+        "classic": true
+      },
+      "difficulty": {
+        "orange": 135,
+        "yellow": 155,
+        "green": 165,
+        "gray": 175,
+        "certainty": "WIKI",
+        "orangeFrom": "WIKI"
       }
     },
     "7149": {
       "name": "Barbaric Leggings",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 5973,
-        "cost": 650
+        "cost": 650,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 145,
@@ -867,7 +930,9 @@
       "name": "Barbaric Shoulders",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 150,
@@ -883,7 +948,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5974
+        "itemId": 5974,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -898,7 +964,9 @@
       "name": "Guardian Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 165,
@@ -913,8 +981,10 @@
       "name": "Deviate Scale Belt",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 6476
+        "certainty": "INGAME",
+        "itemId": 6476,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 90,
@@ -931,7 +1001,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6474,
-        "cost": 550
+        "cost": 550,
+        "classic": true
       },
       "difficulty": {
         "orange": 65,
@@ -948,7 +1019,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6475,
-        "cost": 1500
+        "cost": 1500,
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -964,7 +1036,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 6710
+        "itemId": 6710,
+        "classic": true
       },
       "difficulty": {
         "orange": 65,
@@ -979,7 +1052,8 @@
       "name": "Handstitched Leather Cloak",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -994,7 +1068,8 @@
       "name": "Handstitched Leather Bracers",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -1009,7 +1084,7 @@
       "name": "Light Leather Quiver",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 25,
@@ -1024,7 +1099,7 @@
       "name": "Small Leather Ammo Pouch",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 25,
@@ -1040,7 +1115,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7288
+        "itemId": 7288,
+        "classic": true
       },
       "difficulty": {
         "orange": 30,
@@ -1055,7 +1131,7 @@
       "name": "Light Leather Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 45,
@@ -1070,7 +1146,9 @@
       "name": "Light Leather Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 70,
@@ -1086,7 +1164,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7289
+        "itemId": 7289,
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -1102,7 +1181,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7290
+        "itemId": 7290,
+        "classic": true
       },
       "difficulty": {
         "orange": 95,
@@ -1117,7 +1197,7 @@
       "name": "Nimble Leather Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 95,
@@ -1132,7 +1212,7 @@
       "name": "Fletcher's Gloves",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 100,
@@ -1148,7 +1228,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7361
+        "itemId": 7361,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -1163,9 +1244,11 @@
       "name": "Earthen Leather Shoulders",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 7362,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 110,
@@ -1181,7 +1264,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7363
+        "itemId": 7363,
+        "classic": true
       },
       "difficulty": {
         "orange": 115,
@@ -1197,7 +1281,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7364
+        "itemId": 7364,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -1212,7 +1297,7 @@
       "name": "Heavy Quiver",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -1227,7 +1312,7 @@
       "name": "Heavy Leather Ammo Pouch",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 125,
@@ -1243,7 +1328,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7449
+        "itemId": 7449,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -1258,7 +1344,7 @@
       "name": "Dusky Leather Armor",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 150,
@@ -1274,7 +1360,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7450
+        "itemId": 7450,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -1289,7 +1376,7 @@
       "name": "Frost Leather Cloak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 155,
@@ -1304,7 +1391,7 @@
       "name": "Dusky Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 160,
@@ -1319,9 +1406,11 @@
       "name": "Green Whelp Bracers",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 7451,
-        "cost": 2800
+        "cost": 2800,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 165,
@@ -1336,7 +1425,7 @@
       "name": "Dusky Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 170,
@@ -1352,7 +1441,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7452
+        "itemId": 7452,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1368,7 +1458,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7453
+        "itemId": 7453,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1395,7 +1486,9 @@
       "name": "Thick Armor Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -1411,7 +1504,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8384
+        "itemId": 8384,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1426,7 +1520,9 @@
       "name": "Nightscape Tunic",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 180,
@@ -1441,7 +1537,9 @@
       "name": "Nightscape Headband",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 180,
@@ -1456,8 +1554,10 @@
       "name": "Turtle Scale Gloves",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 8385
+        "certainty": "INGAME",
+        "itemId": 8385,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 180,
@@ -1471,10 +1571,18 @@
     "10511": {
       "name": "Turtle Scale Breastplate",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'turtle scale breastplate' matches spells 10511, 439116"
+        "type": "TRAINER",
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
+      },
+      "difficulty": {
+        "orange": 185,
+        "yellow": 205,
+        "green": 215,
+        "gray": 225,
+        "certainty": "WIKI",
+        "orangeFrom": "WIKI"
       }
     },
     "10516": {
@@ -1483,7 +1591,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 8409,
-        "cost": 4000
+        "cost": 4000,
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -1498,7 +1607,9 @@
       "name": "Turtle Scale Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 185,
@@ -1514,7 +1625,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8386
+        "itemId": 8386,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1529,8 +1641,10 @@
       "name": "Tough Scorpid Breastplate",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 8395
+        "certainty": "INGAME",
+        "itemId": 8395,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 195,
@@ -1545,8 +1659,10 @@
       "name": "Wild Leather Shoulders",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8403
+        "certainty": "INGAME",
+        "itemId": 8403,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 195,
@@ -1562,7 +1678,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8387
+        "itemId": 8387,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -1578,7 +1695,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8397
+        "itemId": 8397,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -1593,8 +1711,10 @@
       "name": "Tough Scorpid Gloves",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 8398
+        "certainty": "INGAME",
+        "itemId": 8398,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -1609,8 +1729,10 @@
       "name": "Wild Leather Vest",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8404
+        "certainty": "INGAME",
+        "itemId": 8404,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -1625,8 +1747,10 @@
       "name": "Wild Leather Helmet",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8405
+        "certainty": "INGAME",
+        "itemId": 8405,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -1665,7 +1789,9 @@
       "name": "Nightscape Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 205,
@@ -1693,7 +1819,9 @@
       "name": "Turtle Scale Helm",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 205,
@@ -1721,7 +1849,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8399
+        "itemId": 8399,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1736,7 +1865,7 @@
       "name": "Turtle Scale Leggings",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 210,
@@ -1751,7 +1880,9 @@
       "name": "Nightscape Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 210,
@@ -1767,7 +1898,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8389
+        "itemId": 8389,
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -1782,8 +1914,10 @@
       "name": "Big Voodoo Cloak",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 8390
+        "certainty": "INGAME",
+        "itemId": 8390,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 215,
@@ -1799,7 +1933,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8400
+        "itemId": 8400,
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -1814,8 +1949,10 @@
       "name": "Wild Leather Boots",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8406
+        "certainty": "INGAME",
+        "itemId": 8406,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 220,
@@ -1831,7 +1968,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8401
+        "itemId": 8401,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1847,7 +1985,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8402
+        "itemId": 8402,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1862,8 +2001,10 @@
       "name": "Wild Leather Leggings",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8407
+        "certainty": "INGAME",
+        "itemId": 8407,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1878,8 +2019,10 @@
       "name": "Wild Leather Cloak",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 8408
+        "certainty": "INGAME",
+        "itemId": 8408,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1930,7 +2073,7 @@
       "name": "Quickdraw Quiver",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 200,
@@ -1945,7 +2088,9 @@
       "name": "Thick Leather Ammo Pouch",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -1960,7 +2105,9 @@
       "name": "Cured Rugged Hide",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1975,7 +2122,9 @@
       "name": "Rugged Armor Kit",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1992,7 +2141,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15724,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -2012,9 +2162,11 @@
       "name": "Wicked Leather Gauntlets",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 15725,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 235,
@@ -2029,9 +2181,11 @@
       "name": "Green Dragonscale Breastplate",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 15726,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 235,
@@ -2046,8 +2200,10 @@
       "name": "Heavy Scorpid Vest",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15727
+        "certainty": "INGAME",
+        "itemId": 15727,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -2062,8 +2218,10 @@
       "name": "Wicked Leather Bracers",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15728
+        "certainty": "INGAME",
+        "itemId": 15728,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -2080,7 +2238,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15729,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -2095,8 +2254,10 @@
       "name": "Red Dragonscale Breastplate",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15730
+        "certainty": "INGAME",
+        "itemId": 15730,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 290,
@@ -2112,7 +2273,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15731
+        "itemId": 15731,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2128,7 +2290,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15732
+        "itemId": 15732,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2144,7 +2307,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15733
+        "itemId": 15733,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2161,7 +2325,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15734,
-        "cost": 14000
+        "cost": 14000,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2178,7 +2343,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15735,
-        "cost": 14000
+        "cost": 14000,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2194,7 +2360,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15737
+        "itemId": 15737,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2210,7 +2377,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15738
+        "itemId": 15738,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2226,7 +2394,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15739
+        "itemId": 15739,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2243,7 +2412,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15740,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2260,7 +2430,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15741,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2276,7 +2447,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15742
+        "itemId": 15742,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2291,8 +2463,10 @@
       "name": "Heavy Scorpid Belt",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15743
+        "certainty": "INGAME",
+        "itemId": 15743,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 255,
@@ -2308,7 +2482,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15744
+        "itemId": 15744,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2324,7 +2499,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15745
+        "itemId": 15745,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2340,7 +2516,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15746
+        "itemId": 15746,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2356,7 +2533,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15747
+        "itemId": 15747,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2371,8 +2549,10 @@
       "name": "Heavy Scorpid Leggings",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15748
+        "certainty": "INGAME",
+        "itemId": 15748,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 260,
@@ -2388,7 +2568,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15749
+        "itemId": 15749,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2403,9 +2584,11 @@
       "name": "Blue Dragonscale Breastplate",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 15751,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 260,
@@ -2421,7 +2604,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15752
+        "itemId": 15752,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2437,7 +2621,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15753
+        "itemId": 15753,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2457,7 +2642,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Friendly",
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2473,7 +2659,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15755
+        "itemId": 15755,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2488,9 +2675,11 @@
       "name": "Black Dragonscale Breastplate",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 15759,
-        "cost": 22000
+        "cost": 22000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 265,
@@ -2507,7 +2696,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15758,
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2523,7 +2713,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15760
+        "itemId": 15760,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2538,9 +2729,11 @@
       "name": "Runic Leather Headband",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 15756,
-        "cost": 22000
+        "cost": 22000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 265,
@@ -2556,7 +2749,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15757
+        "itemId": 15757,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2571,8 +2765,10 @@
       "name": "Blue Dragonscale Shoulders",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15763
+        "certainty": "INGAME",
+        "itemId": 15763,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 270,
@@ -2588,7 +2784,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15761
+        "itemId": 15761,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2605,7 +2802,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 15762,
-        "cost": 25000
+        "cost": 25000,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2621,7 +2819,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15764
+        "itemId": 15764,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2636,8 +2835,10 @@
       "name": "Black Dragonscale Shoulders",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15770
+        "certainty": "INGAME",
+        "itemId": 15770,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 270,
@@ -2653,7 +2854,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15772
+        "itemId": 15772,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2669,7 +2871,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15771
+        "itemId": 15771,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2700,7 +2903,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15765
+        "itemId": 15765,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2716,7 +2920,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15768
+        "itemId": 15768,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2732,7 +2937,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15774
+        "itemId": 15774,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2748,7 +2954,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15776
+        "itemId": 15776,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2764,7 +2971,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15775
+        "itemId": 15775,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2780,7 +2988,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15773
+        "itemId": 15773,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2795,8 +3004,10 @@
       "name": "Black Dragonscale Leggings",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 15781
+        "certainty": "INGAME",
+        "itemId": 15781,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 290,
@@ -2812,7 +3023,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15779
+        "itemId": 15779,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2849,7 +3061,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 15777
+        "itemId": 15777,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2864,7 +3077,9 @@
       "name": "Medium Leather",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 75,
@@ -2879,7 +3094,9 @@
       "name": "Heavy Leather",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 125,
@@ -2894,7 +3111,9 @@
       "name": "Thick Leather",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME",
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -2914,7 +3133,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Friendly",
-        "cost": 150000
+        "cost": 150000,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -2934,7 +3154,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Friendly",
-        "cost": 160000
+        "cost": 160000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2954,7 +3175,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 160000
+        "cost": 160000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2969,8 +3191,10 @@
       "name": "Gloves of the Greatfather",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 17722
+        "certainty": "INGAME",
+        "itemId": 17722,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 165,
@@ -2999,7 +3223,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18239,
-        "cost": 3500
+        "cost": 3500,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -3015,7 +3240,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18252
+        "itemId": 18252,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3043,7 +3269,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18514
+        "itemId": 18514,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -3059,7 +3286,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18515
+        "itemId": 18515,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -3075,7 +3303,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18516
+        "itemId": 18516,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -3091,7 +3320,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18517
+        "itemId": 18517,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3107,7 +3337,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18518
+        "itemId": 18518,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3123,7 +3354,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18519
+        "itemId": 18519,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3138,9 +3370,11 @@
       "name": "Heavy Leather Ball",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 18731,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 125,
@@ -3162,7 +3396,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 18949,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -3182,7 +3417,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Honored",
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -3202,7 +3438,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Honored",
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -3222,7 +3459,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Revered",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -3242,7 +3480,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Revered",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -3267,7 +3506,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 60000
+        "cost": 60000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3287,7 +3527,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 90000
+        "cost": 90000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3307,7 +3548,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 90000
+        "cost": 90000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3327,7 +3569,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 90000
+        "cost": 90000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3347,7 +3590,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3367,7 +3611,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3387,7 +3632,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3407,7 +3653,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3427,7 +3674,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3454,7 +3702,7 @@
       "name": "Blue Dragonscale Leggings",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "INGAME"
       },
       "difficulty": {
         "orange": 300,
@@ -3471,7 +3719,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'spitfire bracers' matches spells 24846, 1213726"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 310
       }
     },
     "24847": {
@@ -3480,7 +3731,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'spitfire gauntlets' matches spells 24847, 1213728"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 305
       }
     },
     "24848": {
@@ -3489,7 +3743,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'spitfire breastplate' matches spells 24848, 1213731"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 310
       }
     },
     "24849": {
@@ -3498,7 +3755,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'sandstalker bracers' matches spells 24849, 1213717"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 310
       }
     },
     "24850": {
@@ -3507,7 +3767,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'sandstalker gauntlets' matches spells 24850, 1213720"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 310
       }
     },
     "24851": {
@@ -3516,7 +3779,10 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'sandstalker breastplate' matches spells 24851, 1213723"
+        "reviewReason": "unknown source and no teaching item"
+      },
+      "forever": {
+        "learnFrom": 310
       }
     },
     "24940": {
@@ -3524,7 +3790,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20576
+        "itemId": 20576,
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -3552,7 +3819,7 @@
       },
       "forever": {
         "notes": [
-          "guide decides it; wiki: ambiguous: wiki row 'dreamscale breastplate' matches spells 24703, 1213751",
+          "wiki row skill 320 differs from GUIDE orange 300",
           "teaching item 20382 named by the guide has no data in this build"
         ]
       }
@@ -3562,7 +3829,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 21548
+        "itemId": 21548,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -3579,10 +3847,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'icy scale bracers' matches spells 28224, 1223778"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28222": {
@@ -3591,10 +3862,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'icy scale breastplate' matches spells 28222, 1223774"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28223": {
@@ -3603,10 +3877,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'icy scale gauntlets' matches spells 28223, 1223776"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28221": {
@@ -3615,10 +3892,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'polar bracers' matches spells 28221, 1223784"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28220": {
@@ -3627,10 +3907,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'polar gloves' matches spells 28220, 1223782"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28219": {
@@ -3639,10 +3922,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'polar tunic' matches spells 28219, 1223780"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28474": {
@@ -3651,10 +3937,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'bramblewood belt' matches spells 28474, 1213734"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28473": {
@@ -3663,10 +3952,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'bramblewood boots' matches spells 28473, 1213736"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "28472": {
@@ -3675,10 +3967,13 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'bramblewood helm' matches spells 28472, 1213738"
+        "reviewReason": "unknown source and no teaching item"
       },
       "forever": {
-        "learnFrom": 300
+        "learnFrom": 300,
+        "notes": [
+          "wiki row skill 320 differs from CROSS orange 300"
+        ]
       }
     },
     "429354": {
@@ -3711,7 +4006,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215367,
-        "cost": 25000
+        "cost": 25000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -3855,7 +4151,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 217271
+        "itemId": 217271,
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -4762,8 +5059,9 @@
       "name": "Black Dragonscale Helm",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252939
+        "certainty": "INGAME",
+        "itemId": 252939,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 300,
@@ -4778,8 +5076,9 @@
       "name": "Blue Dragonscale Helm",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252938
+        "certainty": "INGAME",
+        "itemId": 252938,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 300,
@@ -4794,8 +5093,9 @@
       "name": "Red Dragonscale Leggings",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252937
+        "certainty": "INGAME",
+        "itemId": 252937,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 300,
@@ -4826,8 +5126,9 @@
       "name": "Supple Scorpid Sabatons",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252935
+        "certainty": "INGAME",
+        "itemId": 252935,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 280,
@@ -5187,8 +5488,9 @@
       "name": "Supple Scorpid Leggings",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252914
+        "certainty": "INGAME",
+        "itemId": 252914,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -5551,8 +5853,9 @@
       "name": "Ironfeather Leggings",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252895
+        "certainty": "INGAME",
+        "itemId": 252895,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 300,
@@ -5631,8 +5934,9 @@
       "name": "Blue Suede Hat",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252890
+        "certainty": "INGAME",
+        "itemId": 252890,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 280,
@@ -5759,8 +6063,9 @@
       "name": "Tooled Leather Crown",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252882
+        "certainty": "INGAME",
+        "itemId": 252882,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 265,
@@ -5775,8 +6080,9 @@
       "name": "Blue Suede Shoulders",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252881
+        "certainty": "INGAME",
+        "itemId": 252881,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 260,
@@ -6062,8 +6368,9 @@
       "name": "Tooled Leather Boots",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252865
+        "certainty": "INGAME",
+        "itemId": 252865,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -6178,8 +6485,9 @@
       "name": "Blue Suede Shoes",
       "source": {
         "type": "UNKNOWN",
-        "certainty": "WIKI",
-        "itemId": 252859
+        "certainty": "INGAME",
+        "itemId": 252859,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 235,
@@ -7615,9 +7923,10 @@
       "name": "Forceful Medium Armor Kit",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 252784,
-        "cost": 500
+        "cost": 500,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 80,
@@ -7632,9 +7941,10 @@
       "name": "Mystic Medium Armor Kit",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 252783,
-        "cost": 500
+        "cost": 500,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 80,
@@ -8056,7 +8366,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12691
+        "itemId": 12691,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -8081,7 +8392,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Honored",
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -8102,7 +8414,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12703
+        "itemId": 12703,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -8123,7 +8436,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12716
+        "itemId": 12716,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -8148,7 +8462,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Revered",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -8169,7 +8484,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12728
+        "itemId": 12728,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -8207,6 +8523,20 @@
         "reviewReason": "no skill-up: yellow == gray",
         "itemId": 273121
       },
+      "forever": {
+        "learnFrom": 300
+      }
+    },
+    "1277783": {
+      "name": "Drums of Glory",
+      "source": {
+        "type": "UNRESOLVED",
+        "certainty": "REVIEW",
+        "needsReview": true,
+        "reviewReason": "no skill-up: yellow == gray",
+        "itemId": 266136
+      },
+      "addedIn": "1.60.1.71542",
       "forever": {
         "learnFrom": 300
       }
@@ -9895,8 +10225,9 @@
       "name": "Light Leather Reagent Bag",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 277716
+        "certainty": "INGAME",
+        "itemId": 277716,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 30,
@@ -10030,6 +10361,28 @@
       },
       "forever": {
         "learnFrom": 285
+      }
+    },
+    "1294289": {
+      "name": "Centaur Hoofwarmers",
+      "source": {
+        "type": "UNKNOWN",
+        "certainty": "DB2",
+        "itemId": 274491
+      },
+      "addedIn": "1.60.1.71542",
+      "difficulty": {
+        "orange": 165,
+        "yellow": 170,
+        "green": 175,
+        "gray": 180,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
+      },
+      "forever": {
+        "notes": [
+          "first seen in build 1.60.1.71542; unverified: only the build's tables describe it"
+        ]
       }
     }
   }

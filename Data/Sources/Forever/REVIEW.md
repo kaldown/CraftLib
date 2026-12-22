@@ -14,7 +14,7 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 | Blacksmithing | 382 | 407 | 93.9% | 77.4% | 0 | no |
 | Enchanting | 228 | 238 | 95.8% | 83.2% | 0 | no |
 | Engineering | 233 | 246 | 94.7% | 67.9% | 0 | no |
-| Leatherworking | 434 | 461 | 94.1% | 72.9% | 0 | no |
+| Leatherworking | 437 | 462 | 94.6% | 73.2% | 0 | no |
 | Tailoring | 361 | 379 | 95.3% | 82.8% | 0 | no |
 | Cooking | 122 | 127 | 96.1% | 89.0% | 0 | no |
 | FirstAid | 28 | 29 | 96.6% | 96.6% | 0 | no |
@@ -22,7 +22,7 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 
 ## Alchemy
 
-Orange from: AUTO 3, CROSS 29, GUIDE 8, ITEM 126. Sources: DROP 52, QUEST 4, REPUTATION 7, STARTER 3, TRAINER 37, UNKNOWN 10, VENDOR 53.
+Orange from: AUTO 3, CROSS 29, GUIDE 8, ITEM 126. Sources: DROP 52, QUEST 4, REPUTATION 7, STARTER 3, TRAINER 37, UNKNOWN 10, VENDOR 53. Evidence: not recorded.
 
 Excluded: 30.
 
@@ -120,7 +120,7 @@ none
 
 ## Blacksmithing
 
-Orange from: AUTO 5, CROSS 7, GUIDE 7, ITEM 297, WIKI 66. Sources: DROP 92, QUEST 27, REPUTATION 47, STARTER 5, TRAINER 73, UNKNOWN 67, VENDOR 71.
+Orange from: AUTO 5, CROSS 7, GUIDE 7, ITEM 297, WIKI 66. Sources: DROP 92, QUEST 27, REPUTATION 47, STARTER 5, TRAINER 73, UNKNOWN 67, VENDOR 71. Evidence: not recorded.
 
 Excluded: 124.
 
@@ -572,7 +572,7 @@ Excluded: 124.
 
 ## Enchanting
 
-Orange from: AUTO 5, CROSS 50, GUIDE 9, ITEM 164. Sources: DROP 61, QUEST 2, REPUTATION 13, STARTER 5, TRAINER 59, UNKNOWN 30, VENDOR 58.
+Orange from: AUTO 5, CROSS 50, GUIDE 9, ITEM 164. Sources: DROP 61, QUEST 2, REPUTATION 13, STARTER 5, TRAINER 59, UNKNOWN 30, VENDOR 58. Evidence: not recorded.
 
 Excluded: 34.
 
@@ -700,7 +700,7 @@ none
 
 ## Engineering
 
-Orange from: AUTO 3, CROSS 56, GUIDE 16, ITEM 157, WIKI 1. Sources: DROP 47, QUEST 5, REPUTATION 2, STARTER 3, TRAINER 59, UNKNOWN 66, VENDOR 51.
+Orange from: AUTO 3, CROSS 56, GUIDE 16, ITEM 157, WIKI 1. Sources: DROP 47, QUEST 5, REPUTATION 2, STARTER 3, TRAINER 59, UNKNOWN 66, VENDOR 51. Evidence: not recorded.
 
 Excluded: 42.
 
@@ -914,9 +914,9 @@ Excluded: 42.
 
 ## Leatherworking
 
-Orange from: AUTO 6, CROSS 2, GUIDE 2, ITEM 369, WIKI 55. Sources: DROP 98, QUEST 12, REPUTATION 51, STARTER 6, TRAINER 57, UNKNOWN 98, VENDOR 112.
+Orange from: AUTO 6, CROSS 2, GUIDE 2, ITEM 370, WIKI 57. Sources: DROP 98, QUEST 12, REPUTATION 51, STARTER 6, TRAINER 59, UNKNOWN 99, VENDOR 112. Evidence: DB2 1, GUIDE 83, INGAME 51, INGAME (old Classic recipe) 63, WIKI 125, WIKI (old Classic recipe) 114.
 
-Excluded: 158.
+Excluded: 157.
 
 ### not in game (78)
 
@@ -999,7 +999,7 @@ Excluded: 158.
 - 1226689 Scarlet Quiver: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238925 not in this build
 - 1226690 Scarlet Ammo Pouch: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238926 not in this build
 
-### no skill-up (53)
+### no skill-up (54)
 
 - 10482 Cured Thick Hide: no skill-up: yellow == gray
 - 22331 Rugged Leather: no skill-up: yellow == gray
@@ -1054,26 +1054,27 @@ Excluded: 158.
 - 1255146 Black Whelp Slippers: no skill-up: yellow == gray
 - 1263031 Tanning Rack: no skill-up: yellow == gray
 - 1263079 Sewing Machine: no skill-up: yellow == gray
+- 1277783 Drums of Glory: no skill-up: yellow == gray
 
-### ambiguous (17)
+### unknown source and no teaching item (17)
 
-- 7147 Guardian Pants: ambiguous: wiki row 'guardian pants' matches spells 7147, 439114
-- 10511 Turtle Scale Breastplate: ambiguous: wiki row 'turtle scale breastplate' matches spells 10511, 439116
-- 24846 Spitfire Bracers: ambiguous: wiki row 'spitfire bracers' matches spells 24846, 1213726
-- 24847 Spitfire Gauntlets: ambiguous: wiki row 'spitfire gauntlets' matches spells 24847, 1213728
-- 24848 Spitfire Breastplate: ambiguous: wiki row 'spitfire breastplate' matches spells 24848, 1213731
-- 24849 Sandstalker Bracers: ambiguous: wiki row 'sandstalker bracers' matches spells 24849, 1213717
-- 24850 Sandstalker Gauntlets: ambiguous: wiki row 'sandstalker gauntlets' matches spells 24850, 1213720
-- 24851 Sandstalker Breastplate: ambiguous: wiki row 'sandstalker breastplate' matches spells 24851, 1213723
-- 28219 Polar Tunic: ambiguous: wiki row 'polar tunic' matches spells 28219, 1223780
-- 28220 Polar Gloves: ambiguous: wiki row 'polar gloves' matches spells 28220, 1223782
-- 28221 Polar Bracers: ambiguous: wiki row 'polar bracers' matches spells 28221, 1223784
-- 28222 Icy Scale Breastplate: ambiguous: wiki row 'icy scale breastplate' matches spells 28222, 1223774
-- 28223 Icy Scale Gauntlets: ambiguous: wiki row 'icy scale gauntlets' matches spells 28223, 1223776
-- 28224 Icy Scale Bracers: ambiguous: wiki row 'icy scale bracers' matches spells 28224, 1223778
-- 28472 Bramblewood Helm: ambiguous: wiki row 'bramblewood helm' matches spells 28472, 1213738
-- 28473 Bramblewood Boots: ambiguous: wiki row 'bramblewood boots' matches spells 28473, 1213736
-- 28474 Bramblewood Belt: ambiguous: wiki row 'bramblewood belt' matches spells 28474, 1213734
+- 19093 Onyxia Scale Cloak: unknown source and no teaching item
+- 22815 Gordok Ogre Suit: unknown source and no teaching item
+- 24846 Spitfire Bracers: unknown source and no teaching item
+- 24847 Spitfire Gauntlets: unknown source and no teaching item
+- 24848 Spitfire Breastplate: unknown source and no teaching item
+- 24849 Sandstalker Bracers: unknown source and no teaching item
+- 24850 Sandstalker Gauntlets: unknown source and no teaching item
+- 24851 Sandstalker Breastplate: unknown source and no teaching item
+- 28219 Polar Tunic: unknown source and no teaching item
+- 28220 Polar Gloves: unknown source and no teaching item
+- 28221 Polar Bracers: unknown source and no teaching item
+- 28222 Icy Scale Breastplate: unknown source and no teaching item
+- 28223 Icy Scale Gauntlets: unknown source and no teaching item
+- 28224 Icy Scale Bracers: unknown source and no teaching item
+- 28472 Bramblewood Helm: unknown source and no teaching item
+- 28473 Bramblewood Boots: unknown source and no teaching item
+- 28474 Bramblewood Belt: unknown source and no teaching item
 
 ### no learn skill (7)
 
@@ -1085,16 +1086,11 @@ Excluded: 158.
 - 10650 Dragonscale Breastplate: no learn skill: wiki skill 255 above yellow 250
 - 24655 Green Dragonscale Gauntlets: no learn skill: wiki skill 280 above yellow 275
 
-### unknown source and no teaching item (2)
-
-- 19093 Onyxia Scale Cloak: unknown source and no teaching item
-- 22815 Gordok Ogre Suit: unknown source and no teaching item
-
 ### no wiki row (1)
 
 - 10550 Nightscape Cloak: no wiki row
 
-### UNKNOWN source (98)
+### UNKNOWN source (99)
 
 - 19106 Onyxia Scale Breastplate
 - 24703 Dreamscale Breastplate
@@ -1171,6 +1167,7 @@ Excluded: 158.
 - 1292974 Spiritcaller Gauntlets
 - 1292975 Spiritcaller Epaulets
 - 1292976 Spiritcaller Greaves
+- 1294289 Centaur Hoofwarmers
 - 1297126 Bileblister Claws
 - 1297127 Bileblister Girdle
 - 1297128 Bileblister Boots
@@ -1195,7 +1192,11 @@ Excluded: 158.
 - 1306531 Mourning Handguards
 - 1306532 Wild Leather Armor Kit
 
-### Notes (169)
+### Shipped unverified, new in a build (1)
+
+- 1294289 Centaur Hoofwarmers
+
+### Notes (179)
 
 - 16650 Wildthorn Mail: wiki row skill 270 differs from ITEM orange 245
 - 16661 Storm Gauntlets: wiki row skill 295 differs from ITEM orange 270
@@ -1208,8 +1209,17 @@ Excluded: 158.
 - 23628 Heavy Timbermaw Belt: wiki row skill 290 differs from ITEM orange 265
 - 23629 Heavy Timbermaw Boots: wiki row skill 300 differs from ITEM orange 295
 - 23706 Golden Mantle of the Dawn: wiki row skill 300 differs from ITEM orange 295
-- 24703 Dreamscale Breastplate: guide decides it; wiki: ambiguous: wiki row 'dreamscale breastplate' matches spells 24703, 1213751
 - 24703 Dreamscale Breastplate: teaching item 20382 named by the guide has no data in this build
+- 24703 Dreamscale Breastplate: wiki row skill 320 differs from GUIDE orange 300
+- 28219 Polar Tunic: wiki row skill 320 differs from CROSS orange 300
+- 28220 Polar Gloves: wiki row skill 320 differs from CROSS orange 300
+- 28221 Polar Bracers: wiki row skill 320 differs from CROSS orange 300
+- 28222 Icy Scale Breastplate: wiki row skill 320 differs from CROSS orange 300
+- 28223 Icy Scale Gauntlets: wiki row skill 320 differs from CROSS orange 300
+- 28224 Icy Scale Bracers: wiki row skill 320 differs from CROSS orange 300
+- 28472 Bramblewood Helm: wiki row skill 320 differs from CROSS orange 300
+- 28473 Bramblewood Boots: wiki row skill 320 differs from CROSS orange 300
+- 28474 Bramblewood Belt: wiki row skill 320 differs from CROSS orange 300
 - 1254982 Mender's Mail Belt: guide rows disagree on skill: 225, 250
 - 1254983 Skirmisher's Mail Belt: guide rows disagree on skill: 225, 250
 - 1254984 Skycaller's Mail Belt: guide rows disagree on skill: 225, 250
@@ -1350,6 +1360,7 @@ Excluded: 158.
 - 1292975 Spiritcaller Epaulets: wiki says vendor; price not in DB2 or wiki
 - 1292976 Spiritcaller Greaves: created item 273939 has no data in this build
 - 1292976 Spiritcaller Greaves: wiki says vendor; price not in DB2 or wiki
+- 1294289 Centaur Hoofwarmers: first seen in build 1.60.1.71542; unverified: only the build's tables describe it
 - 1297126 Bileblister Claws: DB2 faction 609 Cenarion Circle Friendly on teaching item 275586; wiki source '?'
 - 1297127 Bileblister Girdle: DB2 faction 609 Cenarion Circle Honored on teaching item 275587; wiki source '?'
 - 1297128 Bileblister Boots: DB2 faction 609 Cenarion Circle Honored on teaching item 275588; wiki source '?'
@@ -1419,7 +1430,7 @@ Excluded: 158.
 
 ## Tailoring
 
-Orange from: AUTO 5, CROSS 4, ITEM 284, WIKI 68. Sources: DROP 90, QUEST 5, REPUTATION 39, STARTER 5, TRAINER 71, UNKNOWN 47, VENDOR 104.
+Orange from: AUTO 5, CROSS 4, ITEM 284, WIKI 68. Sources: DROP 90, QUEST 5, REPUTATION 39, STARTER 5, TRAINER 71, UNKNOWN 47, VENDOR 104. Evidence: not recorded.
 
 Excluded: 110.
 
@@ -1660,7 +1671,7 @@ none
 
 ## Cooking
 
-Orange from: AUTO 4, CROSS 7, ITEM 111. Sources: DROP 22, QUEST 25, STARTER 4, TRAINER 7, UNKNOWN 9, VENDOR 55.
+Orange from: AUTO 4, CROSS 7, ITEM 111. Sources: DROP 22, QUEST 25, STARTER 4, TRAINER 7, UNKNOWN 9, VENDOR 55. Evidence: not recorded.
 
 Excluded: 11.
 
@@ -1719,7 +1730,7 @@ none
 
 ## FirstAid
 
-Orange from: AUTO 1, CROSS 8, GUIDE 5, ITEM 14. Sources: DROP 8, QUEST 1, REPUTATION 1, STARTER 1, TRAINER 13, VENDOR 4.
+Orange from: AUTO 1, CROSS 8, GUIDE 5, ITEM 14. Sources: DROP 8, QUEST 1, REPUTATION 1, STARTER 1, TRAINER 13, VENDOR 4. Evidence: not recorded.
 
 Excluded: 4.
 
@@ -1755,7 +1766,7 @@ none
 
 ## Mining
 
-Orange from: AUTO 1, GUIDE 6. Sources: STARTER 1, TRAINER 6.
+Orange from: AUTO 1, GUIDE 6. Sources: STARTER 1, TRAINER 6. Evidence: not recorded.
 
 Excluded: 11.
 
