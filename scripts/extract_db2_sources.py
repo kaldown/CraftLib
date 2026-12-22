@@ -249,11 +249,13 @@ def preserve_source(source: dict | None) -> bool:
     """True when an existing source must survive a re-extract.
 
     A review marker on a DB2 source is human state DB2 cannot re-derive, so it
-    protects the source even though DB2 certainty is otherwise recomputable.
+    protects the source even though DB2 certainty is otherwise recomputable. So does
+    UNKNOWN: this step never says it, and its own guess would claim more than is known.
     """
     if not source:
         return False
     return (source.get("certainty") not in RECOMPUTABLE_CERTAINTIES
+            or source.get("type") == "UNKNOWN"
             or "needsReview" in source or "reviewReason" in source)
 
 

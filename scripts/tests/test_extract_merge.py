@@ -50,6 +50,12 @@ def test_merge_recomputes_db2_and_pending(certainty):
     assert out["source"] == DETECTED
 
 
+def test_merge_keeps_an_unknown_source():
+    # Only the enrich step says UNKNOWN; this step's guess would claim more than is known.
+    src = {"type": "UNKNOWN", "certainty": "DB2", "itemId": 1}
+    assert ex.merge_recipe({"name": "A", "source": src}, "A", DETECTED)["source"] == src
+
+
 def test_merge_updates_name():
     out = ex.merge_recipe({"name": "Old", "source": {"type": "X", "certainty": "DB2"}}, "New", DETECTED)
     assert out["name"] == "New"
