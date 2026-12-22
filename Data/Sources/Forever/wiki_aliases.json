@@ -22,6 +22,8 @@
     "1248607": {"key": "Enchant 2H Weapon - Might Spell Power", "skill": 300,
                 "_doc": "wiki typo (Might); teaching item 249525 Formula: Enchant 2H Weapon - Mighty Spell Power, RequiredSkillRank 300"},
     "21144": {"key": "Winter Veil Egg Nog", "skill": 35,
-              "_doc": "wiki article title for the Egg Nog item; teaching item 17201 Recipe: Egg Nog, RequiredSkillRank 35"}
+              "_doc": "wiki article title for the Egg Nog item; teaching item 17201 Recipe: Egg Nog, RequiredSkillRank 35"},
+    "16983": {"key": "Serenity (mace)", "skill": 285,
+              "_doc": "disambiguator: the page's link to item 12781 Serenity became 'Serenity (mace)' between two reads (2026-11 and 2026-12-22); the only row of that name"}
   }
 }

@@ -4,49 +4,25 @@
     "floor": 0.75,
     "gap": null,
     "inGame": 407,
-    "knownSource": 315,
-    "knownSourceShare": 0.774,
+    "knownSource": 321,
+    "knownSourceShare": 0.7887,
     "maxGap": 0,
     "maxGapAllowed": 10,
     "passes": true,
-    "share": 0.9386,
-    "shipped": 382
+    "share": 0.9533,
+    "shipped": 388
+  },
+  "evidence": {
+    "DB2": 5,
+    "GUIDE": 69,
+    "WIKI": 99,
+    "WIKI (old Classic recipe)": 215
   },
   "excluded": [
     [
       2671,
       "Rough Bronze Bracers",
       "no wiki row"
-    ],
-    [
-      3496,
-      "Moonsteel Broadsword",
-      "no wiki row: row 'moonsteel broadsword' taken by spell 439128"
-    ],
-    [
-      3503,
-      "Golden Scale Coif",
-      "no wiki row: row 'golden scale coif' taken by spell 439126"
-    ],
-    [
-      3505,
-      "Golden Scale Shoulders",
-      "no wiki row: row 'golden scale shoulders' taken by spell 439130"
-    ],
-    [
-      3507,
-      "Golden Scale Leggings",
-      "no wiki row: row 'golden scale leggings' taken by spell 439132"
-    ],
-    [
-      3511,
-      "Golden Scale Cuirass",
-      "no wiki row: row 'golden scale cuirass' taken by spell 439124"
-    ],
-    [
-      3515,
-      "Golden Scale Boots",
-      "no wiki row: row 'golden scale boots' taken by spell 439122"
     ],
     [
       8366,
@@ -131,7 +107,7 @@
     [
       27588,
       "Light Obsidian Belt",
-      "ambiguous: wiki row 'light obsidian belt' matches spells 27588, 1213748"
+      "ambiguous: 2 wiki rows named 'light obsidian belt'"
     ],
     [
       427061,
@@ -632,6 +608,11 @@
       1263073,
       "Master Forge",
       "no skill-up: yellow == gray"
+    ],
+    [
+      1277780,
+      "Dark Iron Brazier",
+      "no skill-up: yellow == gray"
     ]
   ],
   "heldBack": false,
@@ -707,6 +688,11 @@
       "wiki row skill 170 differs from ITEM orange 145"
     ],
     [
+      3496,
+      "Moonsteel Broadsword",
+      "wiki row skill 180 differs from ITEM orange 155"
+    ],
+    [
       3497,
       "Frost Tiger Blade",
       "wiki row skill 200 differs from ITEM orange 175"
@@ -722,14 +708,39 @@
       "wiki row skill 200 differs from ITEM orange 175"
     ],
     [
+      3503,
+      "Golden Scale Coif",
+      "wiki row skill 190 differs from ITEM orange 165"
+    ],
+    [
       3504,
       "Green Iron Shoulders",
       "wiki row skill 160 differs from ITEM orange 135"
     ],
     [
+      3505,
+      "Golden Scale Shoulders",
+      "wiki row skill 175 differs from ITEM orange 150"
+    ],
+    [
+      3507,
+      "Golden Scale Leggings",
+      "wiki row skill 170 differs from ITEM orange 145"
+    ],
+    [
+      3511,
+      "Golden Scale Cuirass",
+      "wiki row skill 195 differs from ITEM orange 170"
+    ],
+    [
       3513,
       "Polished Steel Boots",
       "wiki row skill 185 differs from ITEM orange 160"
+    ],
+    [
+      3515,
+      "Golden Scale Boots",
+      "wiki row skill 200 differs from ITEM orange 175"
     ],
     [
       6518,
@@ -1114,7 +1125,7 @@
     [
       21161,
       "Sulfuron Hammer",
-      "guide lists it without a source; wiki: ambiguous: wiki row 'sulfuron hammer' matches spells 21161, 460460"
+      "guide lists it without a source; wiki: ambiguous: 2 wiki rows named 'sulfuron hammer'"
     ],
     [
       21913,
@@ -1144,7 +1155,7 @@
     [
       27585,
       "Heavy Obsidian Belt",
-      "guide decides it; wiki: ambiguous: wiki row 'heavy obsidian belt' matches spells 27585, 1213746"
+      "guide decides it; wiki: ambiguous: 2 wiki rows named 'heavy obsidian belt'"
     ],
     [
       27585,
@@ -1174,7 +1185,7 @@
     [
       28461,
       "Ironvine Breastplate",
-      "guide decides it; wiki: ambiguous: wiki row 'ironvine breastplate' matches spells 28461, 1213715"
+      "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine breastplate'"
     ],
     [
       28461,
@@ -1189,7 +1200,7 @@
     [
       28462,
       "Ironvine Gloves",
-      "guide decides it; wiki: ambiguous: wiki row 'ironvine gloves' matches spells 28462, 1213711"
+      "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine gloves'"
     ],
     [
       28462,
@@ -1204,7 +1215,7 @@
     [
       28463,
       "Ironvine Belt",
-      "guide decides it; wiki: ambiguous: wiki row 'ironvine belt' matches spells 28463, 1213709"
+      "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine belt'"
     ],
     [
       28463,
@@ -1285,6 +1296,11 @@
       1252281,
       "Crusader's Silvered Chain Helm",
       "guide says VENDOR; wiki source 'Drop'"
+    ],
+    [
+      1252292,
+      "Shining Mithril Helm",
+      "guide skill 235 differs from ITEM orange 215"
     ],
     [
       1252292,
@@ -1511,17 +1527,17 @@
     "AUTO": 5,
     "CROSS": 7,
     "GUIDE": 7,
-    "ITEM": 297,
+    "ITEM": 303,
     "WIKI": 66
   },
   "sourceTypes": {
-    "DROP": 92,
+    "DROP": 96,
     "QUEST": 27,
     "REPUTATION": 47,
     "STARTER": 5,
     "TRAINER": 73,
     "UNKNOWN": 67,
-    "VENDOR": 71
+    "VENDOR": 73
   },
   "specializations": [
     [
@@ -2082,5 +2098,6 @@
       1317964,
       "Arcanite Blacksmith Hammer"
     ]
-  ]
+  ],
+  "unverified": []
 }

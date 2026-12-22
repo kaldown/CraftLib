@@ -1,7 +1,7 @@
 {
   "profession": "blacksmithing",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "2660": {
       "name": "Rough Sharpening Stone",
@@ -22,7 +22,8 @@
       "name": "Copper Chain Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 30,
@@ -37,7 +38,8 @@
       "name": "Copper Chain Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 1,
@@ -77,7 +79,8 @@
       "name": "Runed Copper Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 65,
@@ -92,7 +95,8 @@
       "name": "Coarse Sharpening Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -107,7 +111,8 @@
       "name": "Runed Copper Belt",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 45,
@@ -123,7 +128,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2881
+        "itemId": 2881,
+        "classic": true
       },
       "difficulty": {
         "orange": 55,
@@ -143,7 +149,8 @@
       "name": "Rough Bronze Leggings",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -158,7 +165,8 @@
       "name": "Rough Bronze Cuirass",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -173,7 +181,8 @@
       "name": "Patterned Bronze Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 95,
@@ -188,7 +197,8 @@
       "name": "Heavy Sharpening Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -203,7 +213,8 @@
       "name": "Shining Silver Breastplate",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -218,7 +229,8 @@
       "name": "Copper Mace",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 15,
@@ -233,7 +245,8 @@
       "name": "Bronze Mace",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 85,
@@ -248,7 +261,8 @@
       "name": "Bronze Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -263,7 +277,8 @@
       "name": "Copper Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 20,
@@ -278,7 +293,8 @@
       "name": "Copper Shortsword",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -293,7 +309,8 @@
       "name": "Bronze Shortsword",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 95,
@@ -328,7 +345,8 @@
       "name": "Heavy Weightstone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -343,7 +361,8 @@
       "name": "Coarse Weightstone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -358,7 +377,8 @@
       "name": "Heavy Copper Broadsword",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 70,
@@ -373,7 +393,8 @@
       "name": "Copper Battle Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 30,
@@ -388,7 +409,8 @@
       "name": "Thick War Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 45,
@@ -404,7 +426,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2883
+        "itemId": 2883,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -424,7 +447,8 @@
       "name": "Heavy Bronze Mace",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 105,
@@ -440,7 +464,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3608
+        "itemId": 3608,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -460,7 +485,8 @@
       "name": "Copper Chain Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 20,
@@ -475,7 +501,8 @@
       "name": "Rough Grinding Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -491,7 +518,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3609
+        "itemId": 3609,
+        "classic": true
       },
       "difficulty": {
         "orange": 30,
@@ -506,7 +534,8 @@
       "name": "Runed Copper Gauntlets",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 35,
@@ -521,7 +550,8 @@
       "name": "Runed Copper Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 35,
@@ -537,7 +567,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3610
+        "itemId": 3610,
+        "classic": true
       },
       "difficulty": {
         "orange": 35,
@@ -552,7 +583,8 @@
       "name": "Coarse Grinding Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -567,7 +599,8 @@
       "name": "Rough Bronze Shoulders",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 85,
@@ -583,7 +616,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2882
+        "itemId": 2882,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -603,7 +637,8 @@
       "name": "Silvered Bronze Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 105,
@@ -618,7 +653,8 @@
       "name": "Silvered Bronze Gauntlets",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -634,7 +670,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3611
+        "itemId": 3611,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -655,7 +692,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3612
+        "itemId": 3612,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -675,7 +713,8 @@
       "name": "Heavy Grinding Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -690,7 +729,8 @@
       "name": "Big Bronze Knife",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -707,7 +747,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12162,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -728,7 +769,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3866
+        "itemId": 3866,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -750,7 +792,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 10858,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -771,7 +814,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3867
+        "itemId": 3867,
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -790,14 +834,24 @@
     "3496": {
       "name": "Moonsteel Broadsword",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'moonsteel broadsword' taken by spell 439128",
-        "itemId": 12163
+        "type": "VENDOR",
+        "certainty": "WIKI",
+        "itemId": 12163,
+        "cost": 4400,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 155
+        "notes": [
+          "wiki row skill 180 differs from ITEM orange 155"
+        ]
+      },
+      "difficulty": {
+        "orange": 155,
+        "yellow": 180,
+        "green": 192,
+        "gray": 205,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "3497": {
@@ -805,7 +859,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3868
+        "itemId": 3868,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -827,7 +882,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12164,
-        "cost": 4400
+        "cost": 4400,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -848,7 +904,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3869
+        "itemId": 3869,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -868,7 +925,8 @@
       "name": "Green Iron Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -883,7 +941,8 @@
       "name": "Green Iron Helm",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 145,
@@ -897,14 +956,24 @@
     "3503": {
       "name": "Golden Scale Coif",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'golden scale coif' taken by spell 439126",
-        "itemId": 6047
+        "type": "VENDOR",
+        "certainty": "WIKI",
+        "itemId": 6047,
+        "cost": 4400,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 165
+        "notes": [
+          "wiki row skill 190 differs from ITEM orange 165"
+        ]
+      },
+      "difficulty": {
+        "orange": 165,
+        "yellow": 190,
+        "green": 202,
+        "gray": 215,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "3504": {
@@ -912,7 +981,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3870
+        "itemId": 3870,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -931,21 +1001,31 @@
     "3505": {
       "name": "Golden Scale Shoulders",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'golden scale shoulders' taken by spell 439130",
-        "itemId": 3871
+        "type": "DROP",
+        "certainty": "WIKI",
+        "itemId": 3871,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 150
+        "notes": [
+          "wiki row skill 175 differs from ITEM orange 150"
+        ]
+      },
+      "difficulty": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 187,
+        "gray": 200,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "3506": {
       "name": "Green Iron Leggings",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -959,21 +1039,31 @@
     "3507": {
       "name": "Golden Scale Leggings",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'golden scale leggings' taken by spell 439132",
-        "itemId": 3872
+        "type": "DROP",
+        "certainty": "WIKI",
+        "itemId": 3872,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 145
+        "notes": [
+          "wiki row skill 170 differs from ITEM orange 145"
+        ]
+      },
+      "difficulty": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 182,
+        "gray": 195,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "3508": {
       "name": "Green Iron Hauberk",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -987,14 +1077,23 @@
     "3511": {
       "name": "Golden Scale Cuirass",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'golden scale cuirass' taken by spell 439124",
-        "itemId": 3873
+        "type": "DROP",
+        "certainty": "WIKI",
+        "itemId": 3873,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 170
+        "notes": [
+          "wiki row skill 195 differs from ITEM orange 170"
+        ]
+      },
+      "difficulty": {
+        "orange": 170,
+        "yellow": 195,
+        "green": 207,
+        "gray": 220,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "3513": {
@@ -1002,7 +1101,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3874
+        "itemId": 3874,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -1021,14 +1121,23 @@
     "3515": {
       "name": "Golden Scale Boots",
       "source": {
-        "type": "UNRESOLVED",
-        "certainty": "REVIEW",
-        "needsReview": true,
-        "reviewReason": "no wiki row: row 'golden scale boots' taken by spell 439122",
-        "itemId": 3875
+        "type": "DROP",
+        "certainty": "WIKI",
+        "itemId": 3875,
+        "classic": true
       },
       "forever": {
-        "learnFrom": 175
+        "notes": [
+          "wiki row skill 200 differs from ITEM orange 175"
+        ]
+      },
+      "difficulty": {
+        "orange": 175,
+        "yellow": 200,
+        "green": 212,
+        "gray": 225,
+        "certainty": "DB2",
+        "orangeFrom": "ITEM"
       }
     },
     "6518": {
@@ -1036,7 +1145,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5543
+        "itemId": 5543,
+        "classic": true
       },
       "difficulty": {
         "orange": 115,
@@ -1056,7 +1166,8 @@
       "name": "Pearl-handled Dagger",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 85,
@@ -1081,7 +1192,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 5578
+        "itemId": 5578,
+        "classic": true
       },
       "difficulty": {
         "orange": 105,
@@ -1102,7 +1214,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6046
+        "itemId": 6046,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -1122,7 +1235,8 @@
       "name": "Golden Scale Bracers",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -1138,7 +1252,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6044
+        "itemId": 6044,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -1159,7 +1274,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6045
+        "itemId": 6045,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -1179,7 +1295,8 @@
       "name": "Heavy Copper Maul",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -1194,7 +1311,8 @@
       "name": "Rough Bronze Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 70,
@@ -1209,7 +1327,8 @@
       "name": "Silver Rod",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -1234,7 +1353,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 6735
+        "itemId": 6735,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -1258,7 +1378,8 @@
       "name": "Iron Buckle",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -1273,7 +1394,8 @@
       "name": "Copper Dagger",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -1289,7 +1411,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7978
+        "itemId": 7978,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -1310,7 +1433,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7979
+        "itemId": 7979,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -1331,7 +1455,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7980
+        "itemId": 7980,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -1352,7 +1477,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7981
+        "itemId": 7981,
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -1373,7 +1499,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7982
+        "itemId": 7982,
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -1393,7 +1520,8 @@
       "name": "Steel Breastplate",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1408,7 +1536,8 @@
       "name": "Solid Sharpening Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1423,7 +1552,8 @@
       "name": "Solid Weightstone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1438,7 +1568,8 @@
       "name": "Solid Grinding Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -1453,7 +1584,8 @@
       "name": "Heavy Mithril Shoulder",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 180,
@@ -1468,7 +1600,8 @@
       "name": "Heavy Mithril Gauntlet",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 180,
@@ -1483,7 +1616,8 @@
       "name": "Mithril Plate Pants",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -1499,7 +1633,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7975
+        "itemId": 7975,
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -1519,7 +1654,8 @@
       "name": "Steel Plate Helm",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1536,7 +1672,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 7995,
-        "cost": 6000
+        "cost": 6000,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1557,7 +1694,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7976
+        "itemId": 7976,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1587,7 +1725,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7983
+        "itemId": 7983,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -1603,7 +1742,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7984
+        "itemId": 7984,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -1624,7 +1764,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7985
+        "itemId": 7985,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -1644,7 +1785,8 @@
       "name": "Truesilver Gauntlets",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -1660,7 +1802,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 7994
+        "itemId": 7994,
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1680,7 +1823,8 @@
       "name": "Heavy Mithril Breastplate",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1695,7 +1839,8 @@
       "name": "Mithril Coif",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1711,7 +1856,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7989
+        "itemId": 7989,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1732,7 +1878,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7991
+        "itemId": 7991,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1752,7 +1899,8 @@
       "name": "Heavy Mithril Boots",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -1768,7 +1916,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7990
+        "itemId": 7990,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1800,7 +1949,8 @@
       "name": "Truesilver Breastplate",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -1839,7 +1989,8 @@
       "name": "Copper Claymore",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -1854,7 +2005,8 @@
       "name": "Bronze Warhammer",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -1874,7 +2026,8 @@
       "name": "Bronze Greatsword",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 105,
@@ -1889,7 +2042,8 @@
       "name": "Bronze Battle Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -1904,7 +2058,8 @@
       "name": "Heavy Mithril Axe",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -1920,7 +2075,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7992
+        "itemId": 7992,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -1941,7 +2097,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8029
+        "itemId": 8029,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -1961,7 +2118,8 @@
       "name": "Big Black Mace",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -1989,7 +2147,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 7993
+        "itemId": 7993,
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -2022,7 +2181,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 8028
+        "itemId": 8028,
+        "classic": true
       },
       "difficulty": {
         "orange": 220,
@@ -2056,7 +2216,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 8030,
-        "cost": 10000
+        "cost": 10000,
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -2117,7 +2278,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 10424
+        "itemId": 10424,
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -2150,7 +2312,8 @@
       "name": "Golden Rod",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -2165,7 +2328,8 @@
       "name": "Truesilver Rod",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -2181,7 +2345,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11612
+        "itemId": 11612,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2202,7 +2367,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11614
+        "itemId": 11614,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2223,7 +2389,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11610
+        "itemId": 11610,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -2244,7 +2411,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11611
+        "itemId": 11611,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2265,7 +2433,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 11615
+        "itemId": 11615,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2285,7 +2454,8 @@
       "name": "Glinting Steel Dagger",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 155,
@@ -2301,7 +2471,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12261
+        "itemId": 12261,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -2321,7 +2492,8 @@
       "name": "Dense Sharpening Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2336,7 +2508,8 @@
       "name": "Dense Weightstone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2351,7 +2524,8 @@
       "name": "Dense Grinding Stone",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2367,7 +2541,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12682
+        "itemId": 12682,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2388,7 +2563,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12683
+        "itemId": 12683,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -2409,7 +2585,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12684
+        "itemId": 12684,
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -2430,7 +2607,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12685
+        "itemId": 12685,
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -2451,7 +2629,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12687
+        "itemId": 12687,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -2472,7 +2651,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12688
+        "itemId": 12688,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -2493,7 +2673,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12689
+        "itemId": 12689,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2514,7 +2695,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12690
+        "itemId": 12690,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -2535,7 +2717,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12692
+        "itemId": 12692,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -2556,7 +2739,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12693
+        "itemId": 12693,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2577,7 +2761,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12694
+        "itemId": 12694,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -2598,7 +2783,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12695
+        "itemId": 12695,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2619,7 +2805,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12696
+        "itemId": 12696,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -2641,7 +2828,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12697
+        "itemId": 12697,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2666,7 +2854,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Revered",
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2687,7 +2876,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12699
+        "itemId": 12699,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -2708,7 +2898,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12700
+        "itemId": 12700,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2729,7 +2920,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12701
+        "itemId": 12701,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2750,7 +2942,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12702
+        "itemId": 12702,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -2771,7 +2964,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12704
+        "itemId": 12704,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2792,7 +2986,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12705
+        "itemId": 12705,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2813,7 +3008,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12706
+        "itemId": 12706,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2834,7 +3030,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12707
+        "itemId": 12707,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -2855,7 +3052,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12711
+        "itemId": 12711,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -2876,7 +3074,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12713
+        "itemId": 12713,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2897,7 +3096,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12714
+        "itemId": 12714,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2918,7 +3118,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12715
+        "itemId": 12715,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -2939,7 +3140,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12717
+        "itemId": 12717,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -2955,7 +3157,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12718
+        "itemId": 12718,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2976,7 +3179,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12719
+        "itemId": 12719,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -2997,7 +3201,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12720
+        "itemId": 12720,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3013,7 +3218,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12725
+        "itemId": 12725,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3029,7 +3235,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12726
+        "itemId": 12726,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3045,7 +3252,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12727
+        "itemId": 12727,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3101,7 +3309,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12819,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -3122,7 +3331,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12821
+        "itemId": 12821,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -3144,7 +3354,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12823,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -3165,7 +3376,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12824
+        "itemId": 12824,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -3186,7 +3398,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 12825
+        "itemId": 12825,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -3221,7 +3434,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12827
+        "itemId": 12827,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -3242,7 +3456,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12828
+        "itemId": 12828,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -3263,7 +3478,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12830
+        "itemId": 12830,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -3326,7 +3542,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12833
+        "itemId": 12833,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3342,7 +3559,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12834
+        "itemId": 12834,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3358,7 +3576,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12835
+        "itemId": 12835,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -3379,7 +3598,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12836
+        "itemId": 12836,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3395,7 +3615,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12837
+        "itemId": 12837,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3411,7 +3632,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12838
+        "itemId": 12838,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3427,7 +3649,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 12839
+        "itemId": 12839,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3442,7 +3665,8 @@
       "name": "Silver Skeleton Key",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -3457,7 +3681,8 @@
       "name": "Golden Skeleton Key",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -3472,7 +3697,8 @@
       "name": "Truesilver Skeleton Key",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -3487,7 +3713,8 @@
       "name": "Arcanite Skeleton Key",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -3502,7 +3729,8 @@
       "name": "Arcanite Rod",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -3522,7 +3750,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Friendly",
-        "cost": 70000
+        "cost": 70000,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -3547,7 +3776,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 90000
+        "cost": 90000,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -3572,7 +3802,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 180000
+        "cost": 180000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3592,7 +3823,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 200000
+        "cost": 200000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3612,7 +3844,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 220000
+        "cost": 220000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3632,7 +3865,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 220000
+        "cost": 220000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3660,7 +3894,7 @@
       },
       "forever": {
         "notes": [
-          "guide lists it without a source; wiki: ambiguous: wiki row 'sulfuron hammer' matches spells 21161, 460460"
+          "guide lists it without a source; wiki: ambiguous: 2 wiki rows named 'sulfuron hammer'"
         ]
       }
     },
@@ -3669,7 +3903,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 17706
+        "itemId": 17706,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -3707,7 +3942,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Honored",
-        "cost": 22000
+        "cost": 22000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -3732,7 +3968,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Revered",
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3752,7 +3989,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Honored",
-        "cost": 60000
+        "cost": 60000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3772,7 +4010,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 80000
+        "cost": 80000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3792,7 +4031,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 70000
+        "cost": 70000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3812,7 +4052,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Revered",
-        "cost": 70000
+        "cost": 70000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3832,7 +4073,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Exalted",
-        "cost": 120000
+        "cost": 120000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -3857,7 +4099,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Exalted",
-        "cost": 120000
+        "cost": 120000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -3882,7 +4125,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Exalted",
-        "cost": 120000
+        "cost": 120000,
+        "classic": true
       },
       "forever": {
         "notes": [
@@ -3907,7 +4151,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3927,7 +4172,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3947,7 +4193,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3967,7 +4214,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -3987,7 +4235,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4007,7 +4256,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4027,7 +4277,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Exalted",
-        "cost": 80000
+        "cost": 80000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4043,7 +4294,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20554
+        "itemId": 20554,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4059,7 +4311,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20553
+        "itemId": 20553,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4075,7 +4328,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 20555
+        "itemId": 20555,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4103,7 +4357,7 @@
       },
       "forever": {
         "notes": [
-          "guide decides it; wiki: ambiguous: wiki row 'heavy obsidian belt' matches spells 27585, 1213746",
+          "guide decides it; wiki: ambiguous: 2 wiki rows named 'heavy obsidian belt'",
           "teaching item 22209 named by the guide has no data in this build"
         ]
       }
@@ -4114,7 +4368,7 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "ambiguous: wiki row 'light obsidian belt' matches spells 27588, 1213748"
+        "reviewReason": "ambiguous: 2 wiki rows named 'light obsidian belt'"
       },
       "forever": {
         "learnFrom": 300
@@ -4129,7 +4383,8 @@
         "factionId": 609,
         "factionName": "Cenarion Circle",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4145,7 +4400,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 22220
+        "itemId": 22220,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4165,7 +4421,8 @@
         "factionId": 609,
         "factionName": "Cenarion Circle",
         "level": "Exalted",
-        "cost": 80000
+        "cost": 80000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4181,7 +4438,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 22222
+        "itemId": 22222,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4197,7 +4455,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 22390
+        "itemId": 22390,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4213,7 +4472,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 22388
+        "itemId": 22388,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4229,7 +4489,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 22389
+        "itemId": 22389,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4245,7 +4506,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 22705
+        "itemId": 22705,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4266,7 +4528,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 22703
+        "itemId": 22703,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4287,7 +4550,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 22704
+        "itemId": 22704,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -4321,7 +4585,7 @@
       "forever": {
         "notes": [
           "created item 22762 has no data in this build",
-          "guide decides it; wiki: ambiguous: wiki row 'ironvine breastplate' matches spells 28461, 1213715",
+          "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine breastplate'",
           "teaching item 22766 named by the guide has no data in this build"
         ]
       }
@@ -4344,7 +4608,7 @@
       "forever": {
         "notes": [
           "created item 22763 has no data in this build",
-          "guide decides it; wiki: ambiguous: wiki row 'ironvine gloves' matches spells 28462, 1213711",
+          "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine gloves'",
           "teaching item 22767 named by the guide has no data in this build"
         ]
       }
@@ -4367,7 +4631,7 @@
       "forever": {
         "notes": [
           "created item 22764 has no data in this build",
-          "guide decides it; wiki: ambiguous: wiki row 'ironvine belt' matches spells 28463, 1213709",
+          "guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine belt'",
           "teaching item 22768 named by the guide has no data in this build"
         ]
       }
@@ -4415,7 +4679,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 215384,
-        "cost": 25000
+        "cost": 25000,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -6381,7 +6646,8 @@
       },
       "forever": {
         "notes": [
-          "wiki row skill 235 differs from ITEM orange 215"
+          "wiki row skill 235 differs from ITEM orange 215",
+          "guide skill 235 differs from ITEM orange 215"
         ]
       }
     },
@@ -7719,6 +7985,20 @@
         "reviewReason": "no skill-up: yellow == gray",
         "itemId": 273113
       },
+      "forever": {
+        "learnFrom": 300
+      }
+    },
+    "1277780": {
+      "name": "Dark Iron Brazier",
+      "source": {
+        "type": "UNRESOLVED",
+        "certainty": "REVIEW",
+        "needsReview": true,
+        "reviewReason": "no skill-up: yellow == gray",
+        "itemId": 266133
+      },
+      "addedIn": "1.60.1.71542",
       "forever": {
         "learnFrom": 300
       }

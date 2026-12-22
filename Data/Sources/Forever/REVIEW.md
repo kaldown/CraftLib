@@ -11,7 +11,7 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 | Profession | Shipped | In game | Share | Known-source share | Largest gap | Held back |
 |---|---|---|---|---|---|---|
 | Alchemy | 166 | 178 | 93.3% | 87.6% | 0 | no |
-| Blacksmithing | 382 | 407 | 93.9% | 77.4% | 0 | no |
+| Blacksmithing | 388 | 407 | 95.3% | 78.9% | 0 | no |
 | Enchanting | 228 | 238 | 95.8% | 83.2% | 0 | no |
 | Engineering | 233 | 246 | 94.7% | 67.9% | 0 | no |
 | Leatherworking | 437 | 462 | 94.6% | 73.2% | 0 | no |
@@ -120,9 +120,9 @@ none
 
 ## Blacksmithing
 
-Orange from: AUTO 5, CROSS 7, GUIDE 7, ITEM 297, WIKI 66. Sources: DROP 92, QUEST 27, REPUTATION 47, STARTER 5, TRAINER 73, UNKNOWN 67, VENDOR 71. Evidence: not recorded.
+Orange from: AUTO 5, CROSS 7, GUIDE 7, ITEM 303, WIKI 66. Sources: DROP 96, QUEST 27, REPUTATION 47, STARTER 5, TRAINER 73, UNKNOWN 67, VENDOR 73. Evidence: DB2 5, GUIDE 69, WIKI 99, WIKI (old Classic recipe) 215.
 
-Excluded: 124.
+Excluded: 119.
 
 ### not in game (62)
 
@@ -189,7 +189,7 @@ Excluded: 124.
 - 1224638 Scarlet Soldier's Legplates: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238294 not in this build
 - 1224639 Scarlet Soldier's Stompers: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238295 not in this build
 
-### no skill-up (37)
+### no skill-up (38)
 
 - 22757 Elemental Sharpening Stone: no skill-up: learned at 300, gray 295
 - 1230171 Sharpening Wheel: no skill-up: yellow == gray
@@ -228,6 +228,7 @@ Excluded: 124.
 - 1252309 Justicar's Belt: no skill-up: yellow == gray
 - 1263041 Anvil: no skill-up: yellow == gray
 - 1263073 Master Forge: no skill-up: yellow == gray
+- 1277780 Dark Iron Brazier: no skill-up: yellow == gray
 
 ### no wiki row (7)
 
@@ -238,16 +239,6 @@ Excluded: 124.
 - 16960 Thorium Greatsword: no wiki row
 - 16967 Inlaid Thorium Hammer: no wiki row
 - 16980 Rune Edge: no wiki row
-
-### no wiki row (taken by another spell) (7)
-
-- 3496 Moonsteel Broadsword: no wiki row: row 'moonsteel broadsword' taken by spell 439128
-- 3503 Golden Scale Coif: no wiki row: row 'golden scale coif' taken by spell 439126
-- 3505 Golden Scale Shoulders: no wiki row: row 'golden scale shoulders' taken by spell 439130
-- 3507 Golden Scale Leggings: no wiki row: row 'golden scale leggings' taken by spell 439132
-- 3511 Golden Scale Cuirass: no wiki row: row 'golden scale cuirass' taken by spell 439124
-- 3515 Golden Scale Boots: no wiki row: row 'golden scale boots' taken by spell 439122
-- 11643 Golden Scale Gauntlets: no wiki row: row 'golden scale gauntlets' taken by spell 439120
 
 ### unknown source and no teaching item (5)
 
@@ -265,8 +256,12 @@ Excluded: 124.
 
 ### ambiguous (2)
 
-- 27588 Light Obsidian Belt: ambiguous: wiki row 'light obsidian belt' matches spells 27588, 1213748
+- 27588 Light Obsidian Belt: ambiguous: 2 wiki rows named 'light obsidian belt'
 - 439120 Golden Scale Gauntlets: ambiguous: 2 wiki rows named 'golden scale gauntlets'
+
+### no wiki row (taken by another spell) (1)
+
+- 11643 Golden Scale Gauntlets: no wiki row: row 'golden scale gauntlets' taken by spell 439120
 
 ### unsupported wiki source (1)
 
@@ -342,7 +337,7 @@ Excluded: 124.
 - 1317963 Mithril Blacksmith Hammer
 - 1317964 Arcanite Blacksmith Hammer
 
-### Notes (174)
+### Notes (181)
 
 - 2662 Copper Chain Pants: wiki row skill 15 differs from CROSS orange 1
 - 2663 Copper Bracers: wiki row skill 20 differs from AUTO orange 1
@@ -358,11 +353,17 @@ Excluded: 124.
 - 3493 Jade Serpentblade: wiki row skill 175 differs from ITEM orange 150
 - 3494 Solid Iron Maul: wiki row skill 155 differs from ITEM orange 130
 - 3495 Golden Iron Destroyer: wiki row skill 170 differs from ITEM orange 145
+- 3496 Moonsteel Broadsword: wiki row skill 180 differs from ITEM orange 155
 - 3497 Frost Tiger Blade: wiki row skill 200 differs from ITEM orange 175
 - 3498 Massive Iron Axe: wiki row skill 185 differs from ITEM orange 160
 - 3500 Shadow Crescent Axe: wiki row skill 200 differs from ITEM orange 175
+- 3503 Golden Scale Coif: wiki row skill 190 differs from ITEM orange 165
 - 3504 Green Iron Shoulders: wiki row skill 160 differs from ITEM orange 135
+- 3505 Golden Scale Shoulders: wiki row skill 175 differs from ITEM orange 150
+- 3507 Golden Scale Leggings: wiki row skill 170 differs from ITEM orange 145
+- 3511 Golden Scale Cuirass: wiki row skill 195 differs from ITEM orange 170
 - 3513 Polished Steel Boots: wiki row skill 185 differs from ITEM orange 160
+- 3515 Golden Scale Boots: wiki row skill 200 differs from ITEM orange 175
 - 6518 Iridescent Hammer: wiki row skill 140 differs from ITEM orange 115
 - 7221 Iron Shield Spike: wiki row skill 150 differs from ITEM orange 125
 - 7222 Iron Counterweight: wiki row skill 165 differs from ITEM orange 140
@@ -439,25 +440,25 @@ Excluded: 124.
 - 16991 Annihilator: learn skill 300 above yellow 295: teaching item 12835 RequiredSkillRank
 - 20872 Fiery Chain Girdle: wiki row skill 295 differs from ITEM orange 270
 - 20874 Dark Iron Bracers: wiki row skill 295 differs from ITEM orange 270
-- 21161 Sulfuron Hammer: guide lists it without a source; wiki: ambiguous: wiki row 'sulfuron hammer' matches spells 21161, 460460
+- 21161 Sulfuron Hammer: guide lists it without a source; wiki: ambiguous: 2 wiki rows named 'sulfuron hammer'
 - 21913 Edge of Winter: wiki row skill 190 differs from ITEM orange 165
 - 23632 Girdle of the Dawn: wiki row skill 290 differs from ITEM orange 265
 - 23650 Ebon Hand: learn skill 300 above yellow 295: teaching item 19210 RequiredSkillRank
 - 23652 Blackguard: learn skill 300 above yellow 295: teaching item 19211 RequiredSkillRank
 - 23653 Nightfall: learn skill 300 above yellow 295: teaching item 19212 RequiredSkillRank
-- 27585 Heavy Obsidian Belt: guide decides it; wiki: ambiguous: wiki row 'heavy obsidian belt' matches spells 27585, 1213746
+- 27585 Heavy Obsidian Belt: guide decides it; wiki: ambiguous: 2 wiki rows named 'heavy obsidian belt'
 - 27585 Heavy Obsidian Belt: teaching item 22209 named by the guide has no data in this build
 - 28242 Icebane Breastplate: DB2 faction 529 Argent Dawn Exalted on teaching item 22703; wiki source '?'
 - 28243 Icebane Gauntlets: DB2 faction 529 Argent Dawn Revered on teaching item 22704; wiki source '?'
 - 28244 Icebane Bracers: DB2 faction 749 Hydraxian Waterlords Revered on teaching item 22705; wiki source '?'
 - 28461 Ironvine Breastplate: created item 22762 has no data in this build
-- 28461 Ironvine Breastplate: guide decides it; wiki: ambiguous: wiki row 'ironvine breastplate' matches spells 28461, 1213715
+- 28461 Ironvine Breastplate: guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine breastplate'
 - 28461 Ironvine Breastplate: teaching item 22766 named by the guide has no data in this build
 - 28462 Ironvine Gloves: created item 22763 has no data in this build
-- 28462 Ironvine Gloves: guide decides it; wiki: ambiguous: wiki row 'ironvine gloves' matches spells 28462, 1213711
+- 28462 Ironvine Gloves: guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine gloves'
 - 28462 Ironvine Gloves: teaching item 22767 named by the guide has no data in this build
 - 28463 Ironvine Belt: created item 22764 has no data in this build
-- 28463 Ironvine Belt: guide decides it; wiki: ambiguous: wiki row 'ironvine belt' matches spells 28463, 1213709
+- 28463 Ironvine Belt: guide decides it; wiki: ambiguous: 2 wiki rows named 'ironvine belt'
 - 28463 Ironvine Belt: teaching item 22768 named by the guide has no data in this build
 - 1252257 Veteran's Gloves: guide says VENDOR; wiki source 'Drop'
 - 1252258 Guard's Gloves: guide says VENDOR; wiki source 'Drop'
@@ -474,6 +475,7 @@ Excluded: 124.
 - 1252279 Protector's Silvered Chain Helm: guide says VENDOR; wiki source 'Drop'
 - 1252280 Acolyte's Silvered Chain Helm: guide says VENDOR; wiki source 'Drop'
 - 1252281 Crusader's Silvered Chain Helm: guide says VENDOR; wiki source 'Drop'
+- 1252292 Shining Mithril Helm: guide skill 235 differs from ITEM orange 215
 - 1252292 Shining Mithril Helm: wiki row skill 235 differs from ITEM orange 215
 - 1252323 Prefect's Waistguard: wiki row skill 270 differs from ITEM orange 250
 - 1252366 Stormcarver: DB2 faction 576 Timbermaw Hold Revered on teaching item 251469; wiki source '?'
