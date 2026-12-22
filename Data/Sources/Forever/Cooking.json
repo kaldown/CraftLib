@@ -1,13 +1,14 @@
 {
   "profession": "cooking",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "2538": {
       "name": "Charred Wolf Meat",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -22,7 +23,8 @@
       "name": "Spiced Wolf Meat",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 10,
@@ -37,7 +39,8 @@
       "name": "Roasted Boar Meat",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -52,7 +55,8 @@
       "name": "Coyote Steak",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -68,7 +72,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 2697
+        "itemId": 2697,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -84,7 +89,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 728
+        "itemId": 728,
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -99,7 +105,8 @@
       "name": "Crab Cake",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 75,
@@ -116,7 +123,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 2698,
-        "cost": 400
+        "cost": 400,
+        "classic": true
       },
       "difficulty": {
         "orange": 85,
@@ -131,7 +139,8 @@
       "name": "Dry Pork Ribs",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -147,7 +156,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 2699
+        "itemId": 2699,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -163,7 +173,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2700
+        "itemId": 2700,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -179,7 +190,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 2701
+        "itemId": 2701,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -195,7 +207,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 2889
+        "itemId": 2889,
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -211,7 +224,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3678
+        "itemId": 3678,
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -227,7 +241,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3679
+        "itemId": 3679,
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -243,7 +258,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3680
+        "itemId": 3680,
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -259,7 +275,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3681
+        "itemId": 3681,
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -274,8 +291,10 @@
       "name": "Curiously Tasty Omelet",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 3682
+        "certainty": "INGAME",
+        "itemId": 3682,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 130,
@@ -291,7 +310,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3683
+        "itemId": 3683,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -306,8 +326,10 @@
       "name": "Big Bear Steak",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 3734
+        "certainty": "INGAME",
+        "itemId": 3734,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 110,
@@ -323,7 +345,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3735
+        "itemId": 3735,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -339,7 +362,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 3736
+        "itemId": 3736,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -354,8 +378,10 @@
       "name": "Soothing Turtle Bisque",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 3737
+        "certainty": "INGAME",
+        "itemId": 3737,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -370,8 +396,10 @@
       "name": "Barbecued Buzzard Wing",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 4609
+        "certainty": "INGAME",
+        "itemId": 4609,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -387,7 +415,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 5482
+        "itemId": 5482,
+        "classic": true
       },
       "difficulty": {
         "orange": 10,
@@ -404,7 +433,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5483,
-        "cost": 140
+        "cost": 140,
+        "classic": true
       },
       "difficulty": {
         "orange": 20,
@@ -421,7 +451,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5484,
-        "cost": 240
+        "cost": 240,
+        "classic": true
       },
       "difficulty": {
         "orange": 35,
@@ -443,7 +474,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5485,
-        "cost": 400
+        "cost": 400,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -459,7 +491,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 5486
+        "itemId": 5486,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -474,8 +507,10 @@
       "name": "Dig Rat Stew",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 5487
+        "certainty": "INGAME",
+        "itemId": 5487,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 90,
@@ -492,7 +527,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5488,
-        "cost": 400
+        "cost": 400,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -509,7 +545,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5489,
-        "cost": 1200
+        "cost": 1200,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -526,7 +563,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5528,
-        "cost": 800
+        "cost": 800,
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -541,7 +579,8 @@
       "name": "Goblin Deviled Clams",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -561,7 +600,8 @@
       "name": "Boiled Clams",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -578,7 +618,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6039,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -593,9 +634,11 @@
       "name": "Brilliant Smallfish",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6325,
-        "cost": 40
+        "cost": 40,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 1,
@@ -610,9 +653,11 @@
       "name": "Slitherskin Mackerel",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6326,
-        "cost": 40
+        "cost": 40,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 1,
@@ -627,9 +672,11 @@
       "name": "Longjaw Mud Snapper",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6328,
-        "cost": 400
+        "cost": 400,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 50,
@@ -646,7 +693,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6329,
-        "cost": 400
+        "cost": 400,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -661,9 +709,11 @@
       "name": "Bristle Whisker Catfish",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6330,
-        "cost": 1200
+        "cost": 1200,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 100,
@@ -678,9 +728,11 @@
       "name": "Rainbow Fin Albacore",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6368,
-        "cost": 400
+        "cost": 400,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 50,
@@ -695,9 +747,11 @@
       "name": "Rockscale Cod",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 6369,
-        "cost": 2200
+        "cost": 2200,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -713,7 +767,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6661
+        "itemId": 6661,
+        "classic": true
       },
       "difficulty": {
         "orange": 85,
@@ -728,7 +783,8 @@
       "name": "Herb Baked Egg",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -745,7 +801,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6892,
-        "cost": 250
+        "cost": 250,
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -761,7 +818,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 7678
+        "itemId": 7678,
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -793,7 +851,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12226,
-        "cost": 25
+        "cost": 25,
+        "classic": true
       },
       "difficulty": {
         "orange": 1,
@@ -810,7 +869,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12227,
-        "cost": 1600
+        "cost": 1600,
+        "classic": true
       },
       "difficulty": {
         "orange": 125,
@@ -825,9 +885,11 @@
       "name": "Roast Raptor",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 12228,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -842,9 +904,11 @@
       "name": "Hot Wolf Ribs",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 12229,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -859,9 +923,11 @@
       "name": "Jungle Stew",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 12231,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -878,7 +944,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12232,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -895,7 +962,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12233,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -910,9 +978,11 @@
       "name": "Dragonbreath Chili",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 12239,
-        "cost": 7000
+        "cost": 7000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -927,9 +997,11 @@
       "name": "Heavy Kodo Stew",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 12240,
-        "cost": 7000
+        "cost": 7000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 200,
@@ -946,7 +1018,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16111,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -963,7 +1036,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 16110,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -980,7 +1054,7 @@
         "type": "UNRESOLVED",
         "certainty": "REVIEW",
         "needsReview": true,
-        "reviewReason": "not in game: DB2 marks it never learned (AcquireMethod 3)"
+        "reviewReason": "not in game: absent from the in-game recipe list"
       },
       "forever": {
         "learnFrom": 25
@@ -992,7 +1066,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13940,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1009,7 +1084,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13939,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1026,7 +1102,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13941,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1043,7 +1120,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13942,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -1058,9 +1136,11 @@
       "name": "Hot Smoked Bass",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 13943,
-        "cost": 16000
+        "cost": 16000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 240,
@@ -1077,7 +1157,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13945,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1094,7 +1175,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13946,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1111,7 +1193,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13947,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1128,7 +1211,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13948,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1145,7 +1229,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13949,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1160,9 +1245,11 @@
       "name": "Undermine Clam Chowder",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 16767,
-        "cost": 3000
+        "cost": 3000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1177,9 +1264,11 @@
       "name": "Mithril Headed Trout",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 17062,
-        "cost": 2200
+        "cost": 2200,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -1196,7 +1285,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 17201,
-        "cost": 240
+        "cost": 240,
+        "classic": true
       },
       "difficulty": {
         "orange": 35,
@@ -1213,7 +1303,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 17200,
-        "cost": 25
+        "cost": 25,
+        "classic": true
       },
       "difficulty": {
         "orange": 1,
@@ -1228,7 +1319,8 @@
       "name": "Spider Sausage",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -1243,9 +1335,11 @@
       "name": "Tender Wolf Steak",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 18046,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 225,
@@ -1260,8 +1354,10 @@
       "name": "Runn Tum Tuber Surprise",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
-        "itemId": 18267
+        "certainty": "INGAME",
+        "itemId": 18267,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 275,
@@ -1278,7 +1374,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 20075,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -1309,7 +1406,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 21025
+        "itemId": 21025,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1324,9 +1422,11 @@
       "name": "Smoked Sagefish",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 21099,
-        "cost": 500
+        "cost": 500,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 80,
@@ -1341,9 +1441,11 @@
       "name": "Sagefish Delight",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 21219,
-        "cost": 5000
+        "cost": 5000,
+        "classic": true,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 175,
@@ -1393,7 +1495,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 238645
+        "itemId": 238645,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1409,7 +1512,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 238646
+        "itemId": 238646,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1425,7 +1529,8 @@
       "source": {
         "type": "UNKNOWN",
         "certainty": "WIKI",
-        "itemId": 238647
+        "itemId": 238647,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1472,7 +1577,8 @@
       "name": "Basic Campfire",
       "source": {
         "type": "STARTER",
-        "certainty": "DB2"
+        "certainty": "INGAME",
+        "typeFrom": "DB2"
       },
       "difficulty": {
         "orange": 1,
@@ -1924,8 +2030,9 @@
       "name": "Twice-Spiced Raptor Slice",
       "source": {
         "type": "QUEST",
-        "certainty": "WIKI",
-        "itemId": 250185
+        "certainty": "INGAME",
+        "itemId": 250185,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 75,
@@ -1956,8 +2063,9 @@
       "name": "Tasty Raptor Bites",
       "source": {
         "type": "DROP",
-        "certainty": "GUIDE",
-        "itemId": 250187
+        "certainty": "INGAME",
+        "itemId": 250187,
+        "typeFrom": "GUIDE"
       },
       "difficulty": {
         "orange": 25,
@@ -2155,9 +2263,10 @@
       "name": "Plain Ol' Paletusk",
       "source": {
         "type": "VENDOR",
-        "certainty": "WIKI",
+        "certainty": "INGAME",
         "itemId": 274977,
-        "cost": 2000
+        "cost": 2000,
+        "typeFrom": "WIKI"
       },
       "difficulty": {
         "orange": 185,

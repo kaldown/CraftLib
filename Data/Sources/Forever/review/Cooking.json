@@ -12,11 +12,18 @@
     "share": 0.9606,
     "shipped": 122
   },
+  "evidence": {
+    "GUIDE": 27,
+    "INGAME": 7,
+    "INGAME (old Classic recipe)": 23,
+    "WIKI": 9,
+    "WIKI (old Classic recipe)": 56
+  },
   "excluded": [
     [
       818,
       "Basic Campfire",
-      "not in game: DB2 marks it never learned (AcquireMethod 3)"
+      "not in game: absent from the in-game recipe list"
     ],
     [
       13028,
@@ -178,5 +185,6 @@
       1319313,
       "Plated Armorfish"
     ]
-  ]
+  ],
+  "unverified": []
 }

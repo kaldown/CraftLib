@@ -1671,7 +1671,7 @@ none
 
 ## Cooking
 
-Orange from: AUTO 4, CROSS 7, ITEM 111. Sources: DROP 22, QUEST 25, STARTER 4, TRAINER 7, UNKNOWN 9, VENDOR 55. Evidence: not recorded.
+Orange from: AUTO 4, CROSS 7, ITEM 111. Sources: DROP 22, QUEST 25, STARTER 4, TRAINER 7, UNKNOWN 9, VENDOR 55. Evidence: GUIDE 27, INGAME 7, INGAME (old Classic recipe) 23, WIKI 9, WIKI (old Classic recipe) 56.
 
 Excluded: 11.
 
@@ -1692,7 +1692,7 @@ Excluded: 11.
 
 ### not in game (1)
 
-- 818 Basic Campfire: not in game: DB2 marks it never learned (AcquireMethod 3)
+- 818 Basic Campfire: not in game: absent from the in-game recipe list
 
 ### reagent N has no name in this build (1)
 
