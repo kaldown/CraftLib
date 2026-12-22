@@ -32,6 +32,7 @@ from pathlib import Path
 
 from buckets import PROFESSIONS, add_bucket_argument, get_bucket
 from compare_builds import load_build
+from import_probe import build_order
 from lua_data import LuaDataError, read_globals
 from pipeline_io import InputFileError, atomic_write_json, load_json
 
@@ -99,7 +100,9 @@ def _load_capture(path: Path) -> dict:
 
 def _merge(cap: dict, book: "dict | None", learned: "set[str]", taught: dict) -> None:
     captured = _day((book or {}).get("savedAt"))
-    if book and (captured or "") >= (cap["recipesCaptured"] or ""):
+    # The build first: two saves of one day can come from two builds.
+    if book and ((build_order(book.get("build")), captured or "")
+                 >= (build_order(cap["build"]), cap["recipesCaptured"] or "")):
         # The newest list is the whole truth for the profession: replaced, never merged.
         cap["recipes"] = {str(s): {"name": r.get("name")} for s, r in book["recipes"].items()}
         cap["recipesCaptured"], cap["build"] = captured, book.get("build")

@@ -80,6 +80,15 @@ def test_an_older_save_adds_what_it_saw_and_keeps_the_newer_list(run):
     assert sorted(cap["taught"]) == ["2385", "3915", "9999"]
 
 
+def test_an_older_build_of_the_same_day_does_not_replace_the_list(run):
+    run()
+    older = SAVED.replace(BUILD, "1.60.1.71139").replace('["count"] = 3', '["count"] = 2') \
+        .replace('   [9999] = { ["id"] = 9999, ["name"] = "Unlearned Robe", ["reagents"] = {} },\n', "")
+    assert run(older) == 0
+    cap = json.loads(run.capture.read_text())
+    assert (cap["build"], len(cap["recipes"])) == (BUILD, 3)
+
+
 def test_a_save_without_a_recipe_list_still_says_what_is_learned(run):
     start = SAVED.index(' ["profitBooks"]')
     end = SAVED.index(' ["trainers"]')

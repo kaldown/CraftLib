@@ -314,14 +314,29 @@ def merge_into(sources_dir: Path, bucket, report: ProbeReport) -> "list[Path]":
     return written
 
 
-def ingame_facts(capture: "dict | None", spell_id: str, spell_name: str) -> "IngameFacts | None":
-    """The capture's facts for one recipe; None when the profession has no capture."""
+def build_order(build: "str | None") -> "tuple[int, ...]":
+    """A build as numbers, for comparing; () (before every build) for none or a bad one."""
+    try:
+        return tuple(int(part) for part in (build or "").split("."))
+    except ValueError:
+        return ()
+
+
+def ingame_facts(capture: "dict | None", spell_id: str, spell_name: str,
+                 added_in: "str | None" = None) -> "IngameFacts | None":
+    """The capture's facts for one recipe; None when the profession has no capture.
+
+    added_in is the build the recipe first appeared in, None when it was always there."""
     if not capture:
         return None
     recipes = capture.get("recipes") or {}
     # An empty recipe list means "not captured", not "nothing exists" (that would exclude
     # every recipe as not in game).
     present = (spell_id in recipes) if recipes else None
+    # A list taken before the recipe existed cannot say that it is missing.
+    if (present is False and added_in is not None
+            and build_order(capture.get("build")) < build_order(added_in)):
+        present = None
     learned = (spell_id in (capture.get("learned") or ())
                or (recipes.get(spell_id) or {}).get("learned") is True)
     taught = spell_id in (capture.get("taught") or {})

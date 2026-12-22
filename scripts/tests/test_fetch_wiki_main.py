@@ -268,6 +268,18 @@ def test_ingame_capture_decides_trainer_skill_and_absence(tmp_path):
     assert "forever" not in _recipes(src)["1001"]
 
 
+def test_a_recipe_newer_than_the_captured_list_is_not_out_because_of_it(tmp_path):
+    # 1004's pattern has no rank in the fixture: its learn skill comes from the twin.
+    art, src = write_forever_tree(tmp_path, vanilla_recipes={"1004": _vanilla(55, 60, 100)})
+    _capture(src, ["1001", "1002", "1003"])
+    path = src / "Forever" / "ingame" / "Tailoring.json"
+    path.write_text(json.dumps({**load_json(path), "build": "9.9.9.99998"}), encoding="utf-8")
+    _edit(src, lambda recipes: recipes["1004"].update(addedIn=FIXTURE_VERSION))
+    assert fw.main(forever_enrich_argv(art, src)) == 0
+    assert _recipes(src)["1004"]["source"] == {"type": "UNKNOWN", "certainty": "DB2",
+                                               "itemId": 6004}
+
+
 # --- an in-game trainer entry two spells share by name -------------------------------
 
 # 1002 renamed to 1001's name, like an old Classic spell next to its revised Forever one.

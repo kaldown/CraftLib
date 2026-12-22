@@ -282,3 +282,17 @@ def test_skipped_trainer_skills_are_reported(tmp_path, bucket, capsys):
 def test_nil_merchant_name_is_null():
     r = parse_report("== merchant ==\nnpc V guid x filter 1\n1 | 5 | nil | 1 | 1 | -1 | false | nil | \n")
     assert r.merchants["V"]["items"]["5"]["name"] is None
+
+
+@pytest.mark.parametrize("captured, added_in, present", [
+    ("1.60.1.71542", "1.60.1.71600", None),    # newer than the list: it proves nothing
+    ("1.60.1.99999", "1.60.1.100001", None),   # compared as numbers, not as text
+    (None, "1.60.1.71600", None),              # a list of an unknown build
+    ("1.60.1.71600", "1.60.1.71600", False),
+    ("1.60.1.71700", "1.60.1.71600", False),
+    ("1.60.1.71542", None, False),
+])
+def test_a_list_says_nothing_about_a_recipe_newer_than_itself(captured, added_in, present):
+    cap = {"build": captured, "recipes": {"3915": {}}, "trainer": {}}
+    assert ingame_facts(cap, "999", "New Thing", added_in).present is present
+    assert ingame_facts(cap, "3915", "Linen Cloak", added_in).present is True
