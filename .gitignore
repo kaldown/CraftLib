@@ -27,6 +27,7 @@ Data/Sources/**/*.tmp
 Data/Sources/**/.wiki_cache/
 Data/Sources/**/.wowhead_cache/
 Data/Sources/**/.fetch_record.json
+Data/Sources/**/.leads/
 Data/**/*.tmp
 
 # DB2 artifacts (downloaded from wago.tools)

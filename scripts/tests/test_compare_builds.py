@@ -68,3 +68,10 @@ def test_a_changed_threshold_is_reported(builds):
 def test_no_change_says_so(builds):
     text = cb.render("Leatherworking", "165", builds[0], builds[0], "1", "1")
     assert text.count("none") == 3
+
+
+def test_a_yield_of_zero_in_the_tables_is_one_item(tmp_path):
+    for n, amount in (("1", 0), ("2", 1)):
+        build(tmp_path / n, {"100": ("Boots", "10", amount, {"1": 1}, 40, 70, 0)}, {"1": "Leather"})
+    a, b = (cb.load_build(tmp_path / n).recipes("165") for n in "12")
+    assert a["100"].makes == 1 and cb.compare(a, b).changed == {}

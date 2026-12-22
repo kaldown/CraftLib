@@ -74,7 +74,9 @@ def load_build(folder: Path) -> Build:
                 used[item] = used.get(item, 0) + count
         if used:
             reagents[row["SpellID"]] = used
-    outputs = {row["SpellID"]: (int(row["EffectItemType"]), float(row["EffectBasePointsF"]))
+    # Newer spells write 0 where older ones write 1: a craft always makes at least one.
+    outputs = {row["SpellID"]: (int(row["EffectItemType"]),
+                                max(1.0, float(row["EffectBasePointsF"])))
                for row in rows("SpellEffect") if row["Effect"] == CREATE_ITEM}
     abilities = defaultdict(dict)
     for row in rows("SkillLineAbility"):
