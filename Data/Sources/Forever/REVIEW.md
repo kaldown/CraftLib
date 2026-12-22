@@ -10,7 +10,7 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 
 | Profession | Shipped | In game | Share | Known-source share | Largest gap | Held back |
 |---|---|---|---|---|---|---|
-| Alchemy | 166 | 178 | 93.3% | 87.6% | 0 | no |
+| Alchemy | 166 | 178 | 93.3% | 92.1% | 0 | no |
 | Blacksmithing | 388 | 407 | 95.3% | 78.9% | 0 | no |
 | Enchanting | 228 | 238 | 95.8% | 83.2% | 0 | no |
 | Engineering | 233 | 246 | 94.7% | 67.9% | 0 | no |
@@ -22,9 +22,9 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 
 ## Alchemy
 
-Orange from: AUTO 3, CROSS 29, GUIDE 8, ITEM 126. Sources: DROP 52, QUEST 4, REPUTATION 7, STARTER 3, TRAINER 37, UNKNOWN 10, VENDOR 53. Evidence: not recorded.
+Orange from: AUTO 3, CROSS 29, GUIDE 8, ITEM 126. Sources: DROP 56, QUEST 8, REPUTATION 7, STARTER 3, TRAINER 37, UNKNOWN 2, VENDOR 53. Evidence: CROSS 9, DB2 3, GUIDE 59, WIKI 6, WIKI (old Classic recipe) 89.
 
-Excluded: 30.
+Excluded: 31.
 
 ### not in game (15)
 
@@ -53,11 +53,12 @@ Excluded: 30.
 - 17579 Greater Holy Protection Potion: no wiki row
 - 22430 Refined Scale of Onyxia: no wiki row
 
-### no skill-up (3)
+### no skill-up (4)
 
 - 1230564 Mana Well: no skill-up: yellow == gray
 - 1263005 Fermenter: no skill-up: yellow == gray
 - 1263078 Alchemy Laboratory: no skill-up: yellow == gray
+- 1277779 Blessed Moonwell Water: no skill-up: yellow == gray
 
 ### unknown source and no teaching item (3)
 
@@ -74,18 +75,10 @@ Excluded: 30.
 
 - 11456 Goblin Rocket Fuel: unsupported wiki source: 'Crafted'
 
-### UNKNOWN source (10)
+### UNKNOWN source (2)
 
 - 1244421 Distilled Firewater
-- 1250776 Potion of Predatory Senses
-- 1251733 Superior Spellblasting Potion
-- 1251739 Superior Frenzy Potion
-- 1251745 Superior Mender's Potion
 - 1251753 Potion of Beast Slaying
-- 1293559 Flask of Natural Accuracy
-- 1293560 Flask of Natural Aggression
-- 1293561 Flask of Natural Precision
-- 1293562 Flask of Natural Swiftness
 
 ### Notes (24)
 

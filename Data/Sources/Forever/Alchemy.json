@@ -1,13 +1,14 @@
 {
   "profession": "alchemy",
-  "version": "1.60.1.71037",
-  "generated": "2026-11-22",
+  "version": "1.60.1.71542",
+  "generated": "2026-12-22",
   "recipes": {
     "2329": {
       "name": "Elixir of Minor Strength",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 1,
@@ -27,7 +28,8 @@
       "name": "Minor Mana Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 25,
@@ -42,7 +44,8 @@
       "name": "Minor Rejuvenation Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 40,
@@ -57,7 +60,8 @@
       "name": "Elixir of Minor Fortitude",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -73,7 +77,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2555
+        "itemId": 2555,
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -102,7 +107,8 @@
       "name": "Elixir of Wisdom",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -118,7 +124,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3393
+        "itemId": 3393,
+        "classic": true
       },
       "difficulty": {
         "orange": 110,
@@ -133,7 +140,8 @@
       "name": "Lesser Mana Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 120,
@@ -202,7 +210,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3396
+        "itemId": 3396,
+        "classic": true
       },
       "difficulty": {
         "orange": 140,
@@ -218,7 +227,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6211
+        "itemId": 6211,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -254,7 +264,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 2553
+        "itemId": 2553,
+        "classic": true
       },
       "difficulty": {
         "orange": 50,
@@ -269,7 +280,8 @@
       "name": "Lesser Invisibility Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -286,7 +298,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6068,
-        "cost": 1500
+        "cost": 1500,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -327,7 +340,8 @@
       "name": "Mana Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 160,
@@ -343,7 +357,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3832
+        "itemId": 3832,
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -360,7 +375,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 14634,
-        "cost": 2500
+        "cost": 2500,
+        "classic": true
       },
       "difficulty": {
         "orange": 200,
@@ -392,7 +408,8 @@
       "source": {
         "type": "QUEST",
         "certainty": "WIKI",
-        "itemId": 4624
+        "itemId": 4624,
+        "classic": true
       },
       "difficulty": {
         "orange": 215,
@@ -409,7 +426,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5642,
-        "cost": 1800
+        "cost": 1800,
+        "classic": true
       },
       "difficulty": {
         "orange": 150,
@@ -426,7 +444,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5643,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 175,
@@ -443,7 +462,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 5640,
-        "cost": 100
+        "cost": 100,
+        "classic": true
       },
       "difficulty": {
         "orange": 60,
@@ -495,7 +515,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6055,
-        "cost": 1500
+        "cost": 1500,
+        "classic": true
       },
       "difficulty": {
         "orange": 165,
@@ -512,7 +533,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6056,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -529,7 +551,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6053,
-        "cost": 800
+        "cost": 800,
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -546,7 +569,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6057,
-        "cost": 2000
+        "cost": 2000,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -563,7 +587,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 6054,
-        "cost": 900
+        "cost": 900,
+        "classic": true
       },
       "difficulty": {
         "orange": 135,
@@ -578,7 +603,8 @@
       "name": "Blackmouth Oil",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 80,
@@ -593,7 +619,8 @@
       "name": "Fire Oil",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 130,
@@ -608,7 +635,8 @@
       "name": "Swim Speed Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 100,
@@ -644,7 +672,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 6663
+        "itemId": 6663,
+        "classic": true
       },
       "difficulty": {
         "orange": 90,
@@ -668,7 +697,8 @@
       "name": "Elixir of Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 185,
@@ -683,7 +713,8 @@
       "name": "Elixir of Defense",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 195,
@@ -703,7 +734,8 @@
       "name": "Oil of Immolation",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -718,7 +750,8 @@
       "name": "Greater Mana Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 205,
@@ -749,7 +782,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9293
+        "itemId": 9293,
+        "classic": true
       },
       "difficulty": {
         "orange": 210,
@@ -778,7 +812,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9294
+        "itemId": 9294,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -795,7 +830,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9303,
-        "cost": 8000
+        "cost": 8000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -830,7 +866,8 @@
       "name": "Arcane Elixir",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -846,7 +883,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9295
+        "itemId": 9295,
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -861,7 +899,8 @@
       "name": "Elixir of Greater Intellect",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 235,
@@ -877,7 +916,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9296
+        "itemId": 9296,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -892,7 +932,8 @@
       "name": "Elixir of Greater Agility",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -908,7 +949,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9297
+        "itemId": 9297,
+        "classic": true
       },
       "difficulty": {
         "orange": 240,
@@ -924,7 +966,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 9298
+        "itemId": 9298,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -941,7 +984,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9302,
-        "cost": 9000
+        "cost": 9000,
+        "classic": true
       },
       "difficulty": {
         "orange": 245,
@@ -958,7 +1002,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9301,
-        "cost": 10000
+        "cost": 10000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -975,7 +1020,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9300,
-        "cost": 10000
+        "cost": 10000,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1012,7 +1058,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9304,
-        "cost": 8000
+        "cost": 8000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1029,7 +1076,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 9305,
-        "cost": 8000
+        "cost": 8000,
+        "classic": true
       },
       "difficulty": {
         "orange": 225,
@@ -1064,7 +1112,8 @@
       "name": "Dreamless Sleep Potion",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 230,
@@ -1081,7 +1130,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 12958,
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1096,7 +1146,8 @@
       "name": "Stonescale Oil",
       "source": {
         "type": "TRAINER",
-        "certainty": "WIKI"
+        "certainty": "WIKI",
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1112,7 +1163,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13476
+        "itemId": 13476,
+        "classic": true
       },
       "difficulty": {
         "orange": 255,
@@ -1129,7 +1181,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13477,
-        "cost": 12000
+        "cost": 12000,
+        "classic": true
       },
       "difficulty": {
         "orange": 260,
@@ -1146,7 +1199,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13478,
-        "cost": 13000
+        "cost": 13000,
+        "classic": true
       },
       "difficulty": {
         "orange": 265,
@@ -1163,7 +1217,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13479,
-        "cost": 14000
+        "cost": 14000,
+        "classic": true
       },
       "difficulty": {
         "orange": 270,
@@ -1179,7 +1234,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13481
+        "itemId": 13481,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1199,7 +1255,8 @@
         "factionId": 529,
         "factionName": "Argent Dawn",
         "level": "Honored",
-        "cost": 15000
+        "cost": 15000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1219,7 +1276,8 @@
         "factionId": 576,
         "factionName": "Timbermaw Hold",
         "level": "Friendly",
-        "cost": 15000
+        "cost": 15000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1235,7 +1293,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13489
+        "itemId": 13489,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1252,7 +1311,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13483,
-        "cost": 15000
+        "cost": 15000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1268,7 +1328,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13486
+        "itemId": 13486,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1285,7 +1346,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13485,
-        "cost": 15000
+        "cost": 15000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1301,7 +1363,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13487
+        "itemId": 13487,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1317,7 +1380,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13488
+        "itemId": 13488,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1333,7 +1397,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13490
+        "itemId": 13490,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -1349,7 +1414,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13491
+        "itemId": 13491,
+        "classic": true
       },
       "difficulty": {
         "orange": 280,
@@ -1378,7 +1444,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13493
+        "itemId": 13493,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -1394,7 +1461,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13494
+        "itemId": 13494,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1410,7 +1478,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13495
+        "itemId": 13495,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1426,7 +1495,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13496
+        "itemId": 13496,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1442,7 +1512,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13497
+        "itemId": 13497,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1458,7 +1529,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13499
+        "itemId": 13499,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1487,7 +1559,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13501
+        "itemId": 13501,
+        "classic": true
       },
       "difficulty": {
         "orange": 295,
@@ -1504,7 +1577,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 13517,
-        "cost": 40000
+        "cost": 40000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1525,7 +1599,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13518
+        "itemId": 13518,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1541,7 +1616,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13519
+        "itemId": 13519,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1557,7 +1633,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13520
+        "itemId": 13520,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1573,7 +1650,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13521
+        "itemId": 13521,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1589,7 +1667,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 13522
+        "itemId": 13522,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1605,7 +1684,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 3395
+        "itemId": 3395,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1621,7 +1701,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 17709
+        "itemId": 17709,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -1646,7 +1727,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 18257
+        "itemId": 18257,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1698,7 +1780,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Revered",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1718,7 +1801,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Friendly",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 275,
@@ -1738,7 +1822,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Exalted",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 285,
@@ -1758,7 +1843,8 @@
         "factionId": 270,
         "factionName": "Zandalar Tribe",
         "level": "Honored",
-        "cost": 50000
+        "cost": 50000,
+        "classic": true
       },
       "difficulty": {
         "orange": 290,
@@ -1778,7 +1864,8 @@
         "factionId": 59,
         "factionName": "Thorium Brotherhood",
         "level": "Friendly",
-        "cost": 120000
+        "cost": 120000,
+        "classic": true
       },
       "difficulty": {
         "orange": 300,
@@ -1794,7 +1881,8 @@
       "source": {
         "type": "DROP",
         "certainty": "WIKI",
-        "itemId": 21547
+        "itemId": 21547,
+        "classic": true
       },
       "difficulty": {
         "orange": 250,
@@ -1854,7 +1942,8 @@
         "type": "VENDOR",
         "certainty": "WIKI",
         "itemId": 217399,
-        "cost": 20000
+        "cost": 20000,
+        "classic": true
       },
       "difficulty": {
         "orange": 190,
@@ -2245,8 +2334,8 @@
     "1250776": {
       "name": "Potion of Predatory Senses",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "DROP",
+        "certainty": "GUIDE",
         "itemId": 250363
       },
       "difficulty": {
@@ -2374,7 +2463,7 @@
       "name": "Elixir of Fortitude",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
+        "certainty": "GUIDE",
         "itemId": 250370
       },
       "difficulty": {
@@ -2658,7 +2747,7 @@
       "name": "Elixir of Strength",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
+        "certainty": "GUIDE",
         "itemId": 250385
       },
       "difficulty": {
@@ -2817,8 +2906,8 @@
     "1251733": {
       "name": "Superior Spellblasting Potion",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "DROP",
+        "certainty": "GUIDE",
         "itemId": 250980
       },
       "difficulty": {
@@ -2921,8 +3010,8 @@
     "1251739": {
       "name": "Superior Frenzy Potion",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "DROP",
+        "certainty": "GUIDE",
         "itemId": 250986
       },
       "difficulty": {
@@ -3030,8 +3119,8 @@
     "1251745": {
       "name": "Superior Mender's Potion",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "DROP",
+        "certainty": "GUIDE",
         "itemId": 250992
       },
       "difficulty": {
@@ -3185,11 +3274,25 @@
         "learnFrom": 300
       }
     },
+    "1277779": {
+      "name": "Blessed Moonwell Water",
+      "source": {
+        "type": "UNRESOLVED",
+        "certainty": "REVIEW",
+        "needsReview": true,
+        "reviewReason": "no skill-up: yellow == gray",
+        "itemId": 266132
+      },
+      "addedIn": "1.60.1.71542",
+      "forever": {
+        "learnFrom": 300
+      }
+    },
     "1293559": {
       "name": "Flask of Natural Accuracy",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "QUEST",
+        "certainty": "GUIDE",
         "itemId": 274277
       },
       "difficulty": {
@@ -3204,8 +3307,8 @@
     "1293560": {
       "name": "Flask of Natural Aggression",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "QUEST",
+        "certainty": "GUIDE",
         "itemId": 274278
       },
       "difficulty": {
@@ -3220,8 +3323,8 @@
     "1293561": {
       "name": "Flask of Natural Precision",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "QUEST",
+        "certainty": "GUIDE",
         "itemId": 274279
       },
       "difficulty": {
@@ -3236,8 +3339,8 @@
     "1293562": {
       "name": "Flask of Natural Swiftness",
       "source": {
-        "type": "UNKNOWN",
-        "certainty": "WIKI",
+        "type": "QUEST",
+        "certainty": "GUIDE",
         "itemId": 274280
       },
       "difficulty": {
@@ -3253,7 +3356,7 @@
       "name": "Transmute: Legionite",
       "source": {
         "type": "DROP",
-        "certainty": "WIKI",
+        "certainty": "GUIDE",
         "itemId": 284871
       },
       "difficulty": {

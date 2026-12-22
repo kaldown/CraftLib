@@ -4,13 +4,20 @@
     "floor": 0.75,
     "gap": null,
     "inGame": 178,
-    "knownSource": 156,
-    "knownSourceShare": 0.8764,
+    "knownSource": 164,
+    "knownSourceShare": 0.9213,
     "maxGap": 0,
     "maxGapAllowed": 10,
     "passes": true,
     "share": 0.9326,
     "shipped": 166
+  },
+  "evidence": {
+    "CROSS": 9,
+    "DB2": 3,
+    "GUIDE": 59,
+    "WIKI": 6,
+    "WIKI (old Classic recipe)": 89
   },
   "excluded": [
     [
@@ -162,6 +169,11 @@
       1263078,
       "Alchemy Laboratory",
       "no skill-up: yellow == gray"
+    ],
+    [
+      1277779,
+      "Blessed Moonwell Water",
+      "no skill-up: yellow == gray"
     ]
   ],
   "heldBack": false,
@@ -294,12 +306,12 @@
     "ITEM": 126
   },
   "sourceTypes": {
-    "DROP": 52,
-    "QUEST": 4,
+    "DROP": 56,
+    "QUEST": 8,
     "REPUTATION": 7,
     "STARTER": 3,
     "TRAINER": 37,
-    "UNKNOWN": 10,
+    "UNKNOWN": 2,
     "VENDOR": 53
   },
   "specializations": [],
@@ -309,40 +321,9 @@
       "Distilled Firewater"
     ],
     [
-      1250776,
-      "Potion of Predatory Senses"
-    ],
-    [
-      1251733,
-      "Superior Spellblasting Potion"
-    ],
-    [
-      1251739,
-      "Superior Frenzy Potion"
-    ],
-    [
-      1251745,
-      "Superior Mender's Potion"
-    ],
-    [
       1251753,
       "Potion of Beast Slaying"
-    ],
-    [
-      1293559,
-      "Flask of Natural Accuracy"
-    ],
-    [
-      1293560,
-      "Flask of Natural Aggression"
-    ],
-    [
-      1293561,
-      "Flask of Natural Precision"
-    ],
-    [
-      1293562,
-      "Flask of Natural Swiftness"
     ]
-  ]
+  ],
+  "unverified": []
 }
