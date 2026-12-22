@@ -15,7 +15,7 @@ Milestones (75, 150, 225, 300) not yet confirmed in game.
 | Enchanting | 228 | 238 | 95.8% | 83.2% | 0 | no |
 | Engineering | 233 | 246 | 94.7% | 67.9% | 0 | no |
 | Leatherworking | 437 | 462 | 94.6% | 73.2% | 0 | no |
-| Tailoring | 361 | 379 | 95.3% | 82.8% | 0 | no |
+| Tailoring | 366 | 379 | 96.6% | 84.2% | 0 | no |
 | Cooking | 122 | 127 | 96.1% | 89.0% | 0 | no |
 | FirstAid | 28 | 29 | 96.6% | 96.6% | 0 | no |
 | Mining | 7 | 9 | 77.8% | 77.8% | 0 | no |
@@ -1430,9 +1430,9 @@ Excluded: 157.
 
 ## Tailoring
 
-Orange from: AUTO 5, CROSS 4, ITEM 284, WIKI 68. Sources: DROP 90, QUEST 5, REPUTATION 39, STARTER 5, TRAINER 71, UNKNOWN 47, VENDOR 104. Evidence: not recorded.
+Orange from: AUTO 5, CROSS 4, ITEM 284, WIKI 73. Sources: DROP 90, QUEST 5, REPUTATION 39, STARTER 5, TRAINER 76, UNKNOWN 47, VENDOR 104. Evidence: DB2 5, GUIDE 129, WIKI 71, WIKI (old Classic recipe) 161.
 
-Excluded: 110.
+Excluded: 106.
 
 ### not in game (50)
 
@@ -1487,7 +1487,7 @@ Excluded: 110.
 - 1224613 Scarlet Augur's Leggings: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238270 not in this build
 - 1224614 Scarlet Augur's Soles: not in game: DB2 category 'SEASON OF DISCOVERY', created item 238271 not in this build
 
-### no skill-up (42)
+### no skill-up (43)
 
 - 1229504 Faction Banner: no skill-up: yellow == gray
 - 1257368 Novice Arcanist's Sash: no skill-up: yellow == gray
@@ -1531,18 +1531,7 @@ Excluded: 110.
 - 1263032 Spinning Wheel: no skill-up: yellow == gray
 - 1263080 Loom: no skill-up: yellow == gray
 - 1263425 Faction Banner: no skill-up: yellow == gray
-
-### ambiguous (9)
-
-- 3861 Long Silken Cloak: ambiguous: wiki row 'long silken cloak' matches spells 3861, 439094
-- 8764 Earthen Vest: ambiguous: wiki row 'earthen vest' matches spells 8764, 439100
-- 8772 Crimson Silk Belt: ambiguous: wiki row 'crimson silk belt' matches spells 8772, 439098
-- 12048 Black Mageweave Vest: ambiguous: wiki row 'black mageweave vest' matches spells 12048, 439086
-- 12049 Black Mageweave Leggings: ambiguous: wiki row 'black mageweave leggings' matches spells 12049, 439088
-- 28205 Glacial Gloves: ambiguous: wiki row 'glacial gloves' matches spells 28205, 1223764
-- 28207 Glacial Vest: ambiguous: wiki row 'glacial vest' matches spells 28207, 1223760
-- 28208 Glacial Cloak: ambiguous: wiki row 'glacial cloak' matches spells 28208, 1223762
-- 28209 Glacial Wrists: ambiguous: wiki row 'glacial wrists' matches spells 28209, 1223766
+- 1277784 Shroud of Stars: no skill-up: yellow == gray
 
 ### no wiki row (7)
 
@@ -1553,6 +1542,13 @@ Excluded: 110.
 - 12083 Stormcloth Headband: no wiki row
 - 12087 Stormcloth Shoulders: no wiki row
 - 12090 Stormcloth Boots: no wiki row
+
+### ambiguous (4)
+
+- 28205 Glacial Gloves: ambiguous: 2 wiki rows named 'glacial gloves'
+- 28207 Glacial Vest: ambiguous: 2 wiki rows named 'glacial vest'
+- 28208 Glacial Cloak: ambiguous: 2 wiki rows named 'glacial cloak'
+- 28209 Glacial Wrists: ambiguous: 2 wiki rows named 'glacial wrists'
 
 ### no learn skill (1)
 
@@ -1612,7 +1608,7 @@ Excluded: 110.
 - 1306544 Cloak of Earth and Sky
 - 1306545 Felblood Soul Bag
 
-### Notes (50)
+### Notes (49)
 
 - 2387 Linen Cloak: wiki row skill 35 differs from AUTO orange 1
 - 2963 Bolt of Linen Cloth: wiki row skill 25 differs from AUTO orange 1
@@ -1624,7 +1620,6 @@ Excluded: 110.
 - 12081 Admiral's Hat: wiki row skill 240 differs from ITEM orange 200
 - 12086 Shadoweave Mask: wiki row skill 245 differs from ITEM orange 200
 - 18422 Cloak of Fire: wiki row skill 275 differs from ITEM orange 235
-- 18455 Bottomless Bag: guide decides it; wiki: ambiguous: wiki row 'bottomless bag' matches spells 18455, 463972
 - 23664 Argent Boots: wiki row skill 290 differs from ITEM orange 255
 - 23665 Argent Shoulders: wiki row skill 300 differs from ITEM orange 290
 - 26403 Festival Dress: wiki row skill 250 differs from ITEM orange 205
