@@ -2,55 +2,55 @@
   "_doc": "Recipe facts read from Wowhead guide tables by scripts/fetch_wowhead_guides.py: per spell (and per recipe item) the skill, a source keyword, ids and a Merchant's Favor amount. Hand-written pages: the resolver ranks them below DB2. Do not edit by hand.",
   "pages": {
     "guide/professions/alchemy-overview-trainer-locations-recipes": {
-      "fetched": "2026-11-22",
-      "rows": 71
+      "fetched": "2026-12-22",
+      "rows": 70
     },
     "guide/professions/alchemy/leveling-1-300": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 0
     },
     "guide/professions/blacksmithing/overview": {
-      "fetched": "2026-11-22",
-      "rows": 194
+      "fetched": "2026-12-22",
+      "rows": 259
     },
     "guide/professions/enchanting/overview": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 95
     },
     "guide/professions/engineering-overview-trainer-locations-recipes": {
-      "fetched": "2026-11-22",
-      "rows": 95
+      "fetched": "2026-12-22",
+      "rows": 93
     },
     "guide/professions/leatherworking-overview-trainer-locations-recipes": {
-      "fetched": "2026-11-22",
-      "rows": 130
+      "fetched": "2026-12-22",
+      "rows": 211
     },
     "guide/professions/tailoring-overview-trainer-locations-recipes": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 389
     },
     "guide/professions/cooking/overview-leveling": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 49
     },
     "guide/professions/first-aid/overview": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 17
     },
     "guide/professions/mining/overview-leveling": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 16
     },
     "guide/azeroth-commerce-authority-reputation-professions": {
-      "fetched": "2026-11-22",
-      "rows": 317
+      "fetched": "2026-12-22",
+      "rows": 315
     },
     "guide/durotar-supply-and-logistics-reputation-professions": {
-      "fetched": "2026-11-22",
-      "rows": 95
+      "fetched": "2026-12-22",
+      "rows": 316
     },
     "guide/professions/craftsmans-writs-overview-recipes-rewards": {
-      "fetched": "2026-11-22",
+      "fetched": "2026-12-22",
       "rows": 0
     }
   },
@@ -1290,9 +1290,7 @@
       {
         "skill": 205,
         "kind": null,
-        "items": [
-          221337
-        ],
+        "items": [],
         "npcs": [],
         "currency": null,
         "creates": 10577,
@@ -4598,7 +4596,9 @@
         "skill": 250,
         "kind": null,
         "items": [],
-        "npcs": [],
+        "npcs": [
+          11555
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -5938,23 +5938,14 @@
         "page": "guide/professions/cooking/overview-leveling"
       }
     ],
-    "1250775": [
-      {
-        "skill": 205,
-        "kind": null,
-        "items": [],
-        "npcs": [],
-        "currency": null,
-        "creates": null,
-        "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
-      }
-    ],
     "1250776": [
       {
         "skill": 195,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          4684
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6035,9 +6026,11 @@
     "1250783": [
       {
         "skill": 150,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          4632
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6208,9 +6201,11 @@
     "1250798": [
       {
         "skill": 150,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          3931
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6320,9 +6315,11 @@
     "1251733": [
       {
         "skill": 235,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          6193
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6397,9 +6394,11 @@
     "1251739": [
       {
         "skill": 240,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          5363
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6469,9 +6468,11 @@
     "1251745": [
       {
         "skill": 230,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          2640
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -6548,10 +6549,114 @@
         "skill": 280,
         "kind": null,
         "items": [],
-        "npcs": [],
+        "npcs": [
+          1313,
+          4610
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
+      }
+    ],
+    "1252237": [
+      {
+        "skill": 85,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250488,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252238": [
+      {
+        "skill": 80,
+        "kind": null,
+        "items": [
+          251341
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250489,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252241": [
+      {
+        "skill": 85,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250492,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252242": [
+      {
+        "skill": 100,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250493,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252243": [
+      {
+        "skill": 100,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250494,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252246": [
+      {
+        "skill": 100,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250497,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252247": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250498,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252248": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250499,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252251": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250502,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252252": [
@@ -6565,9 +6670,31 @@
         "currency": 30,
         "creates": 250503,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251355
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250503,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252253": [
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251356
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250504,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 85,
         "kind": "VENDOR",
@@ -6617,6 +6744,17 @@
         "currency": 30,
         "creates": 250507,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251359
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250507,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252257": [
@@ -6630,9 +6768,31 @@
         "currency": 30,
         "creates": 250508,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251360
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250508,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252258": [
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251361
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250509,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 80,
         "kind": "VENDOR",
@@ -6682,6 +6842,17 @@
         "currency": 30,
         "creates": 250512,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251364
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250512,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252262": [
@@ -6695,9 +6866,31 @@
         "currency": 30,
         "creates": 250513,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251365
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250513,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252263": [
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251366
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250514,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 45,
         "kind": "VENDOR",
@@ -6747,6 +6940,17 @@
         "currency": 30,
         "creates": 250517,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251369
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250517,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252267": [
@@ -6760,9 +6964,31 @@
         "currency": 30,
         "creates": 250518,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251370
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250518,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252268": [
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251371
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250519,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 110,
         "kind": "VENDOR",
@@ -6812,6 +7038,17 @@
         "currency": 30,
         "creates": 250522,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251374
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250522,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252272": [
@@ -6825,9 +7062,31 @@
         "currency": 30,
         "creates": 250523,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251375
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250523,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252273": [
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251376
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250524,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 125,
         "kind": "VENDOR",
@@ -6877,6 +7136,17 @@
         "currency": 30,
         "creates": 250527,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251379
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250527,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252277": [
@@ -6890,9 +7160,31 @@
         "currency": 30,
         "creates": 250528,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251380
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250528,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252278": [
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251381
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250529,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 95,
         "kind": "VENDOR",
@@ -6942,6 +7234,210 @@
         "currency": 30,
         "creates": 250532,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251384
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 250532,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252289": [
+      {
+        "skill": 195,
+        "kind": null,
+        "items": [
+          251392
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250540,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252290": [
+      {
+        "skill": 195,
+        "kind": null,
+        "items": [
+          251393
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250541,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252291": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          251394
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250542,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252292": [
+      {
+        "skill": 235,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 250543,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252293": [
+      {
+        "skill": 220,
+        "kind": null,
+        "items": [
+          251396
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250544,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252294": [
+      {
+        "skill": 220,
+        "kind": null,
+        "items": [
+          251397
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250545,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252296": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          251399
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250547,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252297": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          251400
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250548,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252299": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          251402
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250550,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252301": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          251404
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250552,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252302": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          251405
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250553,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252304": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          251407
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250555,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252306": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          251409
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250557,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252307": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          251410
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250558,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252309": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          251412
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250560,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252310": [
@@ -6968,9 +7464,31 @@
         "currency": 90,
         "creates": 250562,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251414
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250562,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252312": [
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251415
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250563,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 240,
         "kind": "VENDOR",
@@ -7007,6 +7525,17 @@
         "currency": 90,
         "creates": 250565,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251417
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250565,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252315": [
@@ -7033,9 +7562,31 @@
         "currency": 60,
         "creates": 250567,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251419
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250567,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252317": [
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251420
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250568,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 175,
         "kind": "VENDOR",
@@ -7072,6 +7623,17 @@
         "currency": 60,
         "creates": 250570,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251422
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250570,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252320": [
@@ -7098,9 +7660,31 @@
         "currency": 90,
         "creates": 250572,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251424
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250572,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252322": [
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251425
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250573,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 250,
         "kind": "VENDOR",
@@ -7137,6 +7721,17 @@
         "currency": 90,
         "creates": 250575,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251427
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250575,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252325": [
@@ -7163,9 +7758,31 @@
         "currency": 60,
         "creates": 250577,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251429
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250577,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252327": [
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251430
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250578,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 210,
         "kind": "VENDOR",
@@ -7202,6 +7819,17 @@
         "currency": 60,
         "creates": 250580,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251432
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 250580,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252330": [
@@ -7228,9 +7856,31 @@
         "currency": 90,
         "creates": 250582,
         "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251434
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250582,
+        "page": "guide/professions/blacksmithing/overview"
       }
     ],
     "1252332": [
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251435
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250583,
+        "page": "guide/professions/blacksmithing/overview"
+      },
       {
         "skill": 225,
         "kind": "VENDOR",
@@ -7266,6 +7916,121 @@
         "npcs": [],
         "currency": 90,
         "creates": 250585,
+        "page": "guide/professions/blacksmithing/overview"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251437
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 250585,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252335": [
+      {
+        "skill": 240,
+        "kind": null,
+        "items": [
+          251438
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250586,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252336": [
+      {
+        "skill": 240,
+        "kind": null,
+        "items": [
+          251439
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250587,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252337": [
+      {
+        "skill": 245,
+        "kind": null,
+        "items": [
+          251440
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250588,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252339": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          251442
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250590,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252340": [
+      {
+        "skill": 270,
+        "kind": null,
+        "items": [
+          251443
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250591,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252341": [
+      {
+        "skill": 270,
+        "kind": null,
+        "items": [
+          251444
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250592,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252342": [
+      {
+        "skill": 275,
+        "kind": null,
+        "items": [
+          251445
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250593,
+        "page": "guide/professions/blacksmithing/overview"
+      }
+    ],
+    "1252343": [
+      {
+        "skill": 280,
+        "kind": null,
+        "items": [
+          251446
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 250594,
         "page": "guide/professions/blacksmithing/overview"
       }
     ],
@@ -7493,7 +8258,148 @@
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
+    "1254971": [
+      {
+        "skill": 280,
+        "kind": null,
+        "items": [
+          252936
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252602,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254972": [
+      {
+        "skill": 280,
+        "kind": null,
+        "items": [
+          252935
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252601,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254973": [
+      {
+        "skill": 270,
+        "kind": null,
+        "items": [
+          252934
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252600,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254974": [
+      {
+        "skill": 270,
+        "kind": null,
+        "items": [
+          252933
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252599,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254975": [
+      {
+        "skill": 260,
+        "kind": null,
+        "items": [
+          252932
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252598,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254976": [
+      {
+        "skill": 260,
+        "kind": null,
+        "items": [
+          252931
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252597,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254977": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          252930
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252596,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254978": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          252929
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252595,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254980": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          252927
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252593,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254981": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          252926
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252592,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
     "1254982": [
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          252925
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252591,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 250,
         "kind": "VENDOR",
@@ -7543,9 +8449,109 @@
         "currency": 90,
         "creates": 252588,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          252922
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252588,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254986": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252921
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252587,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254989": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252918
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252584,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254990": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252917
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252583,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254991": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252916
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252582,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254992": [
+      {
+        "skill": 240,
+        "kind": null,
+        "items": [
+          252915
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252581,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254993": [
+      {
+        "skill": 240,
+        "kind": null,
+        "items": [
+          252914
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252580,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1254994": [
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252913
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252579,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 235,
         "kind": "VENDOR",
@@ -7595,9 +8601,57 @@
         "currency": 90,
         "creates": 252576,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252910
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252576,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254998": [
+      {
+        "skill": 230,
+        "kind": null,
+        "items": [
+          252909
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252575,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1254999": [
+      {
+        "skill": 230,
+        "kind": null,
+        "items": [
+          252908
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252574,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255000": [
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252907
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252573,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 225,
         "kind": "VENDOR",
@@ -7647,9 +8701,31 @@
         "currency": 90,
         "creates": 252570,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252904
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252570,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255004": [
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252903
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252569,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 210,
         "kind": "VENDOR",
@@ -7699,9 +8775,135 @@
         "currency": 60,
         "creates": 252566,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252900
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252566,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255008": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          252899
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252565,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255011": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          252896
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252562,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255018": [
+      {
+        "skill": 280,
+        "kind": null,
+        "items": [
+          252889
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252560,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255020": [
+      {
+        "skill": 275,
+        "kind": null,
+        "items": [
+          252887
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252558,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255022": [
+      {
+        "skill": 270,
+        "kind": null,
+        "items": [
+          252885
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252557,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255025": [
+      {
+        "skill": 265,
+        "kind": null,
+        "items": [
+          252882
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252555,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255027": [
+      {
+        "skill": 260,
+        "kind": null,
+        "items": [
+          252880
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252553,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255030": [
+      {
+        "skill": 255,
+        "kind": null,
+        "items": [
+          252877
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252552,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255031": [
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          252876
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252477,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 250,
         "kind": "VENDOR",
@@ -7764,9 +8966,70 @@
         "currency": 90,
         "creates": 252473,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          252872
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252473,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255036": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252871
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252551,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255040": [
+      {
+        "skill": 250,
+        "kind": null,
+        "items": [
+          252867
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252547,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255042": [
+      {
+        "skill": 240,
+        "kind": null,
+        "items": [
+          252865
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252545,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255043": [
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252864
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252472,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 235,
         "kind": "VENDOR",
@@ -7829,9 +9092,44 @@
         "currency": 90,
         "creates": 252468,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252860
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252468,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255049": [
+      {
+        "skill": 235,
+        "kind": null,
+        "items": [
+          252858
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252544,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255050": [
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252857
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252543,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 225,
         "kind": "VENDOR",
@@ -7894,9 +9192,31 @@
         "currency": 90,
         "creates": 252539,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252853
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": 252539,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255055": [
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252852
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252538,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 210,
         "kind": "VENDOR",
@@ -7959,9 +9279,57 @@
         "currency": 60,
         "creates": 252534,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252848
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252534,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255060": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          252847
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252533,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255064": [
+      {
+        "skill": 200,
+        "kind": null,
+        "items": [
+          252843
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252465,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255065": [
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          252842
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252530,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 175,
         "kind": "VENDOR",
@@ -8011,6 +9379,17 @@
         "currency": 60,
         "creates": 252526,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          252838
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252526,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255070": [
@@ -8037,6 +9416,17 @@
         "currency": 60,
         "creates": 252524,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          252836
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": 252524,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255073": [
@@ -8052,7 +9442,57 @@
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
+    "1255075": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          252832
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252523,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255079": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          252828
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252521,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255081": [
+      {
+        "skill": 150,
+        "kind": null,
+        "items": [
+          252826
+        ],
+        "npcs": [],
+        "currency": null,
+        "creates": 252459,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
     "1255082": [
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          252825
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252519,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 125,
         "kind": "VENDOR",
@@ -8115,6 +9555,17 @@
         "currency": 30,
         "creates": 252517,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          252821
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252517,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255087": [
@@ -8128,9 +9579,64 @@
         "currency": 30,
         "creates": 252516,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          252820
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252516,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255088": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252515,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255092": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252513,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255093": [
+      {
+        "skill": 130,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252512,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255097": [
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252810
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252511,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 110,
         "kind": "VENDOR",
@@ -8193,6 +9699,17 @@
         "currency": 30,
         "creates": 252509,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252806
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252509,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255102": [
@@ -8206,9 +9723,31 @@
         "currency": 30,
         "creates": 252508,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252805
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252508,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255104": [
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252803
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252507,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 100,
         "kind": "VENDOR",
@@ -8271,6 +9810,17 @@
         "currency": 30,
         "creates": 252505,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252799
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252505,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255109": [
@@ -8284,9 +9834,64 @@
         "currency": 30,
         "creates": 252504,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252798
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252504,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255110": [
+      {
+        "skill": 105,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252503,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255114": [
+      {
+        "skill": 105,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252501,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255115": [
+      {
+        "skill": 105,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252500,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255116": [
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          252791
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252444,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 85,
         "kind": "VENDOR",
@@ -8349,6 +9954,17 @@
         "currency": 30,
         "creates": 252440,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          252787
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252440,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255121": [
@@ -8362,9 +9978,31 @@
         "currency": 30,
         "creates": 252439,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          252786
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252439,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255125": [
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          252782
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252499,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 75,
         "kind": "VENDOR",
@@ -8427,6 +10065,17 @@
         "currency": 30,
         "creates": 252495,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          252778
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252495,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255130": [
@@ -8440,9 +10089,64 @@
         "currency": 30,
         "creates": 252494,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          252777
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252494,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255131": [
+      {
+        "skill": 80,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252493,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255135": [
+      {
+        "skill": 80,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252491,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      }
+    ],
+    "1255136": [
+      {
+        "skill": 80,
+        "kind": null,
+        "items": [],
+        "npcs": [],
+        "currency": null,
+        "creates": 252490,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255137": [
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252770
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252433,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 60,
         "kind": "VENDOR",
@@ -8505,9 +10209,31 @@
         "currency": 30,
         "creates": 252429,
         "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252766
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252429,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
       }
     ],
     "1255142": [
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252765
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": 252428,
+        "page": "guide/professions/leatherworking-overview-trainer-locations-recipes"
+      },
       {
         "skill": 60,
         "kind": "VENDOR",
@@ -11026,7 +12752,7 @@
     ],
     "1263031": [
       {
-        "skill": 140,
+        "skill": 125,
         "kind": null,
         "items": [
           273096
@@ -11131,9 +12857,11 @@
     "1263078": [
       {
         "skill": 300,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          10508
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -11342,32 +13070,6 @@
         "npcs": [],
         "currency": 270,
         "creates": 260810,
-        "page": "guide/professions/engineering-overview-trainer-locations-recipes"
-      }
-    ],
-    "1266924": [
-      {
-        "skill": 250,
-        "kind": "VENDOR",
-        "items": [
-          264221
-        ],
-        "npcs": [],
-        "currency": 270,
-        "creates": 260811,
-        "page": "guide/professions/engineering-overview-trainer-locations-recipes"
-      }
-    ],
-    "1266925": [
-      {
-        "skill": 275,
-        "kind": "VENDOR",
-        "items": [
-          264222
-        ],
-        "npcs": [],
-        "currency": 270,
-        "creates": 260812,
         "page": "guide/professions/engineering-overview-trainer-locations-recipes"
       }
     ],
@@ -11953,7 +13655,7 @@
     "1293559": [
       {
         "skill": 300,
-        "kind": null,
+        "kind": "QUEST",
         "items": [],
         "npcs": [],
         "currency": null,
@@ -11964,7 +13666,7 @@
     "1293560": [
       {
         "skill": 300,
-        "kind": null,
+        "kind": "QUEST",
         "items": [],
         "npcs": [],
         "currency": null,
@@ -11975,7 +13677,7 @@
     "1293561": [
       {
         "skill": 300,
-        "kind": null,
+        "kind": "QUEST",
         "items": [],
         "npcs": [],
         "currency": null,
@@ -11986,7 +13688,7 @@
     "1293562": [
       {
         "skill": 300,
-        "kind": null,
+        "kind": "QUEST",
         "items": [],
         "npcs": [],
         "currency": null,
@@ -12993,9 +14695,12 @@
     "1317279": [
       {
         "skill": 275,
-        "kind": null,
+        "kind": "DROP",
         "items": [],
-        "npcs": [],
+        "npcs": [
+          252457,
+          249229
+        ],
         "currency": null,
         "creates": null,
         "page": "guide/professions/alchemy-overview-trainer-locations-recipes"
@@ -14039,6 +15744,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 25,
+        "kind": "VENDOR",
+        "items": [
+          249885
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "249886": [
@@ -14054,6 +15770,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          249886
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "249887": [
@@ -14069,6 +15796,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          249887
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "249888": [
@@ -14084,6 +15822,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 180,
+        "kind": "VENDOR",
+        "items": [
+          249888
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "249889": [
@@ -14099,6 +15848,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          249889
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "249890": [
@@ -14114,6 +15874,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          249890
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "250364": [
@@ -14883,6 +16654,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251355
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251356": [
@@ -14898,6 +16680,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251356
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251357": [
@@ -14913,6 +16706,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251357
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251358": [
@@ -14928,6 +16732,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251358
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251359": [
@@ -14943,6 +16758,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          251359
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251360": [
@@ -14958,6 +16784,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251360
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251361": [
@@ -14973,6 +16810,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251361
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251362": [
@@ -14988,6 +16836,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251362
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251363": [
@@ -15003,6 +16862,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251363
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251364": [
@@ -15018,6 +16888,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          251364
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251365": [
@@ -15033,6 +16914,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251365
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251366": [
@@ -15048,6 +16940,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251366
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251367": [
@@ -15063,6 +16966,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251367
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251368": [
@@ -15078,6 +16992,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251368
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251369": [
@@ -15093,6 +17018,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 45,
+        "kind": "VENDOR",
+        "items": [
+          251369
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251370": [
@@ -15108,6 +17044,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251370
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251371": [
@@ -15123,6 +17070,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251371
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251372": [
@@ -15138,6 +17096,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251372
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251373": [
@@ -15153,6 +17122,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251373
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251374": [
@@ -15168,6 +17148,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          251374
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251375": [
@@ -15183,6 +17174,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251375
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251376": [
@@ -15198,6 +17200,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251376
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251377": [
@@ -15213,6 +17226,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251377
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251378": [
@@ -15228,6 +17252,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251378
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251379": [
@@ -15243,6 +17278,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          251379
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251380": [
@@ -15258,6 +17304,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251380
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251381": [
@@ -15273,6 +17330,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251381
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251382": [
@@ -15288,6 +17356,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251382
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251383": [
@@ -15303,6 +17382,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251383
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251384": [
@@ -15318,6 +17408,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 95,
+        "kind": "VENDOR",
+        "items": [
+          251384
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251413": [
@@ -15333,6 +17434,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251413
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251414": [
@@ -15348,6 +17460,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251414
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251415": [
@@ -15363,6 +17486,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251415
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251416": [
@@ -15378,6 +17512,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251416
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251417": [
@@ -15393,6 +17538,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 240,
+        "kind": "VENDOR",
+        "items": [
+          251417
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251418": [
@@ -15408,6 +17564,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251418
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251419": [
@@ -15423,6 +17590,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251419
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251420": [
@@ -15438,6 +17616,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251420
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251421": [
@@ -15453,6 +17642,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251421
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251422": [
@@ -15468,6 +17668,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 175,
+        "kind": "VENDOR",
+        "items": [
+          251422
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251423": [
@@ -15483,6 +17694,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251423
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251424": [
@@ -15498,6 +17720,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251424
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251425": [
@@ -15513,6 +17746,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251425
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251426": [
@@ -15528,6 +17772,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251426
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251427": [
@@ -15543,6 +17798,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251427
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251428": [
@@ -15558,6 +17824,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251428
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251429": [
@@ -15573,6 +17850,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251429
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251430": [
@@ -15588,6 +17876,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251430
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251431": [
@@ -15603,6 +17902,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251431
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251432": [
@@ -15618,6 +17928,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          251432
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251433": [
@@ -15633,6 +17954,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251433
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251434": [
@@ -15648,6 +17980,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251434
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251435": [
@@ -15663,6 +18006,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251435
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251436": [
@@ -15678,6 +18032,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251436
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251437": [
@@ -15693,6 +18058,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          251437
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251447": [
@@ -15708,6 +18084,17 @@
         "currency": 120,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          251447
+        ],
+        "npcs": [],
+        "currency": 120,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251448": [
@@ -15723,6 +18110,17 @@
         "currency": 120,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          251448
+        ],
+        "npcs": [],
+        "currency": 120,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251449": [
@@ -15738,6 +18136,17 @@
         "currency": 120,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          251449
+        ],
+        "npcs": [],
+        "currency": 120,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251465": [
@@ -15753,6 +18162,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251465
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251466": [
@@ -15768,6 +18188,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 250,
+        "kind": "VENDOR",
+        "items": [
+          251466
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "251471": [
@@ -15783,6 +18214,17 @@
         "currency": 120,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          251471
+        ],
+        "npcs": [],
+        "currency": 120,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252765": [
@@ -15798,6 +18240,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252765
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252766": [
@@ -15813,6 +18266,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252766
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252767": [
@@ -15828,6 +18292,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252767
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252768": [
@@ -15843,6 +18318,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252768
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252769": [
@@ -15858,6 +18344,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252769
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252770": [
@@ -15873,6 +18370,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          252770
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252777": [
@@ -15888,6 +18396,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252777
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252778": [
@@ -15903,6 +18422,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252778
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252779": [
@@ -15918,6 +18448,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252779
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252780": [
@@ -15933,6 +18474,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252780
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252781": [
@@ -15948,6 +18500,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252781
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252782": [
@@ -15963,6 +18526,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 90,
+        "kind": "VENDOR",
+        "items": [
+          252782
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252786": [
@@ -15978,6 +18552,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252786
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252787": [
@@ -15993,6 +18578,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252787
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252788": [
@@ -16008,6 +18604,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252788
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252789": [
@@ -16023,6 +18630,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252789
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252790": [
@@ -16038,6 +18656,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252790
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252791": [
@@ -16053,6 +18682,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 70,
+        "kind": "VENDOR",
+        "items": [
+          252791
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252798": [
@@ -16068,6 +18708,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252798
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252799": [
@@ -16083,6 +18734,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252799
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252800": [
@@ -16098,6 +18760,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252800
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252801": [
@@ -16113,6 +18786,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252801
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252802": [
@@ -16128,6 +18812,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252802
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252803": [
@@ -16143,6 +18838,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          252803
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252805": [
@@ -16158,6 +18864,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252805
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252806": [
@@ -16173,6 +18890,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252806
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252807": [
@@ -16188,6 +18916,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252807
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252808": [
@@ -16203,6 +18942,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252808
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252809": [
@@ -16218,6 +18968,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252809
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252810": [
@@ -16233,6 +18994,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 80,
+        "kind": "VENDOR",
+        "items": [
+          252810
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252820": [
@@ -16248,6 +19020,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252820
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252821": [
@@ -16263,6 +19046,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252821
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252822": [
@@ -16278,6 +19072,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252822
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252823": [
@@ -16293,6 +19098,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252823
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252824": [
@@ -16308,6 +19124,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252824
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252825": [
@@ -16323,6 +19150,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          252825
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252834": [
@@ -16338,6 +19176,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 185,
+        "kind": "VENDOR",
+        "items": [
+          252834
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252836": [
@@ -16353,6 +19202,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252836
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252837": [
@@ -16368,6 +19228,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252837
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252838": [
@@ -16383,6 +19254,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252838
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252839": [
@@ -16398,6 +19280,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252839
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252840": [
@@ -16428,6 +19321,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252841
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252842": [
@@ -16443,6 +19347,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 200,
+        "kind": "VENDOR",
+        "items": [
+          252842
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252848": [
@@ -16458,6 +19373,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252848
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252849": [
@@ -16473,6 +19399,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252849
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252850": [
@@ -16488,6 +19425,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252850
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252851": [
@@ -16503,6 +19451,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252851
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252852": [
@@ -16518,6 +19477,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252852
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252853": [
@@ -16533,6 +19503,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252853
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252854": [
@@ -16548,6 +19529,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252854
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252855": [
@@ -16563,6 +19555,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252855
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252856": [
@@ -16578,6 +19581,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252856
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252857": [
@@ -16593,6 +19607,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252857
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252860": [
@@ -16608,6 +19633,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252860
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252861": [
@@ -16623,6 +19659,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252861
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252862": [
@@ -16638,6 +19685,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252862
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252863": [
@@ -16653,6 +19711,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252863
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252864": [
@@ -16668,6 +19737,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252864
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252872": [
@@ -16683,6 +19763,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252872
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252873": [
@@ -16698,6 +19789,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252873
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252874": [
@@ -16713,6 +19815,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252874
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252875": [
@@ -16728,6 +19841,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252875
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252876": [
@@ -16743,6 +19867,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252876
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252900": [
@@ -16758,6 +19893,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252900
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252901": [
@@ -16773,6 +19919,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252901
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252902": [
@@ -16788,6 +19945,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252902
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252903": [
@@ -16803,6 +19971,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 210,
+        "kind": "VENDOR",
+        "items": [
+          252903
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252904": [
@@ -16818,6 +19997,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252904
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252905": [
@@ -16833,6 +20023,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252905
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252906": [
@@ -16848,6 +20049,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252906
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252907": [
@@ -16863,6 +20075,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 220,
+        "kind": "VENDOR",
+        "items": [
+          252907
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252910": [
@@ -16878,6 +20101,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252910
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252911": [
@@ -16893,6 +20127,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252911
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252912": [
@@ -16908,6 +20153,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252912
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252913": [
@@ -16923,6 +20179,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252913
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252922": [
@@ -16938,6 +20205,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252922
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252923": [
@@ -16953,6 +20231,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252923
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252924": [
@@ -16968,6 +20257,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252924
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252925": [
@@ -16983,6 +20283,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 225,
+        "kind": "VENDOR",
+        "items": [
+          252925
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "252941": [
@@ -16998,6 +20309,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          252941
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253890": [
@@ -17013,6 +20335,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253890
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253892": [
@@ -17028,6 +20361,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253892
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253894": [
@@ -17043,6 +20387,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253894
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253896": [
@@ -17058,6 +20413,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253896
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253898": [
@@ -17073,6 +20439,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253898
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253900": [
@@ -17088,6 +20465,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 60,
+        "kind": "VENDOR",
+        "items": [
+          253900
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253914": [
@@ -17103,6 +20491,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253914
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253916": [
@@ -17118,6 +20517,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253916
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253918": [
@@ -17133,6 +20543,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253918
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253920": [
@@ -17148,6 +20569,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253920
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253922": [
@@ -17163,6 +20595,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253922
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253924": [
@@ -17178,6 +20621,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 75,
+        "kind": "VENDOR",
+        "items": [
+          253924
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253926": [
@@ -17193,6 +20647,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253926
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253928": [
@@ -17208,6 +20673,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253928
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253930": [
@@ -17223,6 +20699,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253930
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253932": [
@@ -17238,6 +20725,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253932
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253934": [
@@ -17253,6 +20751,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253934
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253936": [
@@ -17268,6 +20777,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 85,
+        "kind": "VENDOR",
+        "items": [
+          253936
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253950": [
@@ -17283,6 +20803,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253950
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253952": [
@@ -17298,6 +20829,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253952
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253954": [
@@ -17313,6 +20855,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253954
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253956": [
@@ -17328,6 +20881,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253956
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253958": [
@@ -17343,6 +20907,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253958
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253960": [
@@ -17358,6 +20933,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 100,
+        "kind": "VENDOR",
+        "items": [
+          253960
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253962": [
@@ -17373,6 +20959,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253962
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253964": [
@@ -17388,6 +20985,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253964
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253966": [
@@ -17403,6 +21011,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253966
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253968": [
@@ -17418,6 +21037,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253968
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253970": [
@@ -17433,6 +21063,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253970
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253972": [
@@ -17448,6 +21089,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 110,
+        "kind": "VENDOR",
+        "items": [
+          253972
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253988": [
@@ -17463,6 +21115,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253988
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253990": [
@@ -17478,6 +21141,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253990
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253992": [
@@ -17493,6 +21167,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253992
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253994": [
@@ -17508,6 +21193,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253994
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253996": [
@@ -17523,6 +21219,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253996
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "253998": [
@@ -17538,6 +21245,17 @@
         "currency": 30,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 125,
+        "kind": "VENDOR",
+        "items": [
+          253998
+        ],
+        "npcs": [],
+        "currency": 30,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254024": [
@@ -17553,6 +21271,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 165,
+        "kind": "VENDOR",
+        "items": [
+          254024
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254026": [
@@ -17568,6 +21297,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 165,
+        "kind": "VENDOR",
+        "items": [
+          254026
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254028": [
@@ -17583,6 +21323,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 165,
+        "kind": "VENDOR",
+        "items": [
+          254028
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254030": [
@@ -17598,6 +21349,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 165,
+        "kind": "VENDOR",
+        "items": [
+          254030
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254032": [
@@ -17613,6 +21375,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 165,
+        "kind": "VENDOR",
+        "items": [
+          254032
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254036": [
@@ -17628,6 +21401,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 190,
+        "kind": "VENDOR",
+        "items": [
+          254036
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254050": [
@@ -17643,6 +21427,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254050
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254052": [
@@ -17658,6 +21453,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254052
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254054": [
@@ -17673,6 +21479,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254054
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254056": [
@@ -17688,6 +21505,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254056
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254058": [
@@ -17703,6 +21531,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254058
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254060": [
@@ -17718,6 +21557,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 195,
+        "kind": "VENDOR",
+        "items": [
+          254060
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254062": [
@@ -17733,6 +21583,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254062
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254064": [
@@ -17748,6 +21609,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254064
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254066": [
@@ -17763,6 +21635,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254066
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254068": [
@@ -17778,6 +21661,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254068
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254070": [
@@ -17793,6 +21687,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254070
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254072": [
@@ -17808,6 +21713,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 205,
+        "kind": "VENDOR",
+        "items": [
+          254072
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254080": [
@@ -17823,6 +21739,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254080
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254082": [
@@ -17838,6 +21765,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254082
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254084": [
@@ -17853,6 +21791,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254084
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254086": [
@@ -17868,6 +21817,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254086
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254088": [
@@ -17883,6 +21843,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254088
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254090": [
@@ -17898,6 +21869,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254090
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254092": [
@@ -17913,6 +21895,17 @@
         "currency": 60,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 215,
+        "kind": "VENDOR",
+        "items": [
+          254092
+        ],
+        "npcs": [],
+        "currency": 60,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254108": [
@@ -17928,6 +21921,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254108
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254110": [
@@ -17943,6 +21947,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254110
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254112": [
@@ -17958,6 +21973,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254112
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254114": [
@@ -17973,6 +21999,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254114
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254116": [
@@ -17988,6 +22025,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254116
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "254118": [
@@ -18003,6 +22051,17 @@
         "currency": 90,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 235,
+        "kind": "VENDOR",
+        "items": [
+          254118
+        ],
+        "npcs": [],
+        "currency": 90,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "264201": [
@@ -18298,19 +22357,6 @@
         "items": [
           264221
         ],
-        "npcs": [
-          256733
-        ],
-        "currency": 270,
-        "creates": null,
-        "page": "guide/azeroth-commerce-authority-reputation-professions"
-      },
-      {
-        "skill": 250,
-        "kind": "VENDOR",
-        "items": [
-          264221
-        ],
         "npcs": [],
         "currency": 270,
         "creates": null,
@@ -18318,19 +22364,6 @@
       }
     ],
     "264222": [
-      {
-        "skill": 275,
-        "kind": "VENDOR",
-        "items": [
-          264222
-        ],
-        "npcs": [
-          256733
-        ],
-        "currency": 270,
-        "creates": null,
-        "page": "guide/azeroth-commerce-authority-reputation-professions"
-      },
       {
         "skill": 275,
         "kind": "VENDOR",
@@ -18460,6 +22493,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271621
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "271622": [
@@ -18486,6 +22530,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271622
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "271624": [
@@ -18512,6 +22567,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271624
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "271625": [
@@ -18538,6 +22604,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271625
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "271626": [
@@ -18564,6 +22641,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271626
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "271627": [
@@ -18590,6 +22678,17 @@
         "currency": 1000,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          271627
+        ],
+        "npcs": [],
+        "currency": 1000,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "274393": [
@@ -18631,6 +22730,17 @@
         "currency": 240,
         "creates": null,
         "page": "guide/azeroth-commerce-authority-reputation-professions"
+      },
+      {
+        "skill": 300,
+        "kind": "VENDOR",
+        "items": [
+          274394
+        ],
+        "npcs": [],
+        "currency": 240,
+        "creates": null,
+        "page": "guide/durotar-supply-and-logistics-reputation-professions"
       }
     ],
     "274398": [

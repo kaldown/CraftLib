@@ -1,0 +1,55 @@
+{
+  "build": null,
+  "profession": null,
+  "recipes": {},
+  "trainer": {},
+  "recipesCaptured": null,
+  "trainerCaptured": null,
+  "learned": [
+    "3275",
+    "3276",
+    "3277",
+    "3278",
+    "7928",
+    "7929",
+    "10840",
+    "10841",
+    "18629",
+    "18630",
+    "1230117",
+    "1244436",
+    "1259342"
+  ],
+  "taught": {
+    "7934": {
+      "trainers": [
+        "2798 Pand Stonebinder"
+      ],
+      "seenCost": 225
+    },
+    "1244431": {
+      "trainers": [
+        "2798 Pand Stonebinder"
+      ],
+      "seenCost": 90
+    },
+    "1244432": {
+      "trainers": [
+        "2798 Pand Stonebinder"
+      ],
+      "seenCost": 135
+    },
+    "1244433": {
+      "trainers": [
+        "2798 Pand Stonebinder"
+      ],
+      "seenCost": 720
+    },
+    "1259347": {
+      "trainers": [
+        "2798 Pand Stonebinder"
+      ],
+      "seenCost": 1080
+    }
+  }
+}

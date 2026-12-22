@@ -1,0 +1,347 @@
+{
+  "build": null,
+  "profession": null,
+  "recipes": {},
+  "trainer": {},
+  "recipesCaptured": null,
+  "trainerCaptured": null,
+  "learned": [],
+  "taught": {
+    "3922": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 115
+    },
+    "3923": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 130
+    },
+    "3924": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 150
+    },
+    "3925": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 150
+    },
+    "3926": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 225
+    },
+    "3929": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 250
+    },
+    "3930": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 250
+    },
+    "3931": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 250
+    },
+    "3932": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 300
+    },
+    "3934": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 400
+    },
+    "3936": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 420
+    },
+    "3937": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 450
+    },
+    "3938": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 450
+    },
+    "3941": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    },
+    "3942": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    },
+    "3945": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    },
+    "3946": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    },
+    "3947": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 300
+    },
+    "3949": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 550
+    },
+    "3950": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 600
+    },
+    "3953": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 600
+    },
+    "3955": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 750
+    },
+    "3956": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 750
+    },
+    "3958": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 800
+    },
+    "3961": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 900
+    },
+    "3962": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "3963": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "3965": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1200
+    },
+    "3967": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1400
+    },
+    "3973": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 300
+    },
+    "3977": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 200
+    },
+    "3978": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 475
+    },
+    "6458": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 400
+    },
+    "7430": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 150
+    },
+    "8334": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 300
+    },
+    "9271": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    },
+    "12584": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "12585": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "12586": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "12589": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1300
+    },
+    "12590": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1000
+    },
+    "12591": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1500
+    },
+    "12594": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1600
+    },
+    "12595": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1600
+    },
+    "12596": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1700
+    },
+    "12599": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1800
+    },
+    "12603": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1800
+    },
+    "12618": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 2200
+    },
+    "12619": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 2400
+    },
+    "12621": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 2800
+    },
+    "12622": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 2800
+    },
+    "15255": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 1500
+    },
+    "19567": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 4000
+    },
+    "19788": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 4000
+    },
+    "23070": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 5000
+    },
+    "1249634": {
+      "trainers": [
+        "249235 Kaylaena Springwhisper"
+      ],
+      "seenCost": 500
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "build": "1.60.1.71542",
+  "profession": null,
+  "recipes": {
+    "2538": {
+      "name": "Charred Wolf Meat",
+      "learned": true
+    },
+    "2539": {
+      "name": "Spiced Wolf Meat",
+      "learned": false
+    },
+    "2540": {
+      "name": "Roasted Boar Meat",
+      "learned": true
+    },
+    "2541": {
+      "name": "Coyote Steak",
+      "learned": false
+    },
+    "2542": {
+      "name": "Goretusk Liver Pie",
+      "learned": false
+    },
+    "2543": {
+      "name": "Westfall Stew",
+      "learned": false
+    },
+    "2544": {
+      "name": "Crab Cake",
+      "learned": false
+    },
+    "2545": {
+      "name": "Cooked Crab Claw",
+      "learned": false
+    },
+    "2546": {
+      "name": "Dry Pork Ribs",
+      "learned": false
+    },
+    "2547": {
+      "name": "Redridge Goulash",
+      "learned": false
+    },
+    "2548": {
+      "name": "Succulent Pork Ribs",
+      "learned": false
+    },
+    "2549": {
+      "name": "Seasoned Wolf Kabob",
+      "learned": false
+    },
+    "2795": {
+      "name": "Beer Basted Boar Ribs",
+      "learned": false
+    },
+    "3370": {
+      "name": "Crocolisk Steak",
+      "learned": false
+    },
+    "3371": {
+      "name": "Blood Sausage",
+      "learned": false
+    },
+    "3372": {
+      "name": "Murloc Fin Soup",
+      "learned": false
+    },
+    "3373": {
+      "name": "Crocolisk Gumbo",
+      "learned": false
+    },
+    "3376": {
+      "name": "Curiously Tasty Omelet",
+      "learned": true
+    },
+    "3377": {
+      "name": "Gooey Spider Cake",
+      "learned": false
+    },
+    "3397": {
+      "name": "Big Bear Steak",
+      "learned": true
+    },
+    "3398": {
+      "name": "Hot Lion Chops",
+      "learned": false
+    },
+    "3399": {
+      "name": "Tasty Lion Steak",
+      "learned": false
+    },
+    "3400": {
+      "name": "Soothing Turtle Bisque",
+      "learned": true
+    },
+    "4094": {
+      "name": "Barbecued Buzzard Wing",
+      "learned": true
+    },
+    "6412": {
+      "name": "Kaldorei Spider Kabob",
+      "learned": false
+    },
+    "6413": {
+      "name": "Scorpid Surprise",
+      "learned": false
+    },
+    "6414": {
+      "name": "Roasted Kodo Meat",
+      "learned": false
+    },
+    "6415": {
+      "name": "Fillet of Frenzy",
+      "learned": false
+    },
+    "6416": {
+      "name": "Strider Stew",
+      "learned": false
+    },
+    "6417": {
+      "name": "Dig Rat Stew",
+      "learned": true
+    },
+    "6418": {
+      "name": "Crispy Lizard Tail",
+      "learned": false
+    },
+    "6419": {
+      "name": "Lean Venison",
+      "learned": false
+    },
+    "6499": {
+      "name": "Boiled Clams",
+      "learned": false
+    },
+    "6500": {
+      "name": "Goblin Deviled Clams",
+      "learned": false
+    },
+    "6501": {
+      "name": "Clam Chowder",
+      "learned": false
+    },
+    "7213": {
+      "name": "Giant Clam Scorcho",
+      "learned": false
+    },
+    "7751": {
+      "name": "Brilliant Smallfish",
+      "learned": true
+    },
+    "7752": {
+      "name": "Slitherskin Mackerel",
+      "learned": true
+    },
+    "7753": {
+      "name": "Longjaw Mud Snapper",
+      "learned": true
+    },
+    "7754": {
+      "name": "Loch Frenzy Delight",
+      "learned": false
+    },
+    "7755": {
+      "name": "Bristle Whisker Catfish",
+      "learned": true
+    },
+    "7827": {
+      "name": "Rainbow Fin Albacore",
+      "learned": true
+    },
+    "7828": {
+      "name": "Rockscale Cod",
+      "learned": true
+    },
+    "8238": {
+      "name": "Savory Deviate Delight",
+      "learned": false
+    },
+    "8604": {
+      "name": "Herb Baked Egg",
+      "learned": true
+    },
+    "8607": {
+      "name": "Smoked Bear Meat",
+      "learned": false
+    },
+    "9513": {
+      "name": "Thistle Tea",
+      "learned": false
+    },
+    "13028": {
+      "name": "Goldthorn Tea",
+      "learned": true
+    },
+    "15853": {
+      "name": "Lean Wolf Steak",
+      "learned": false
+    },
+    "15855": {
+      "name": "Roast Raptor",
+      "learned": true
+    },
+    "15856": {
+      "name": "Hot Wolf Ribs",
+      "learned": true
+    },
+    "15861": {
+      "name": "Jungle Stew",
+      "learned": true
+    },
+    "15863": {
+      "name": "Carrion Surprise",
+      "learned": false
+    },
+    "15865": {
+      "name": "Mystery Stew",
+      "learned": false
+    },
+    "15906": {
+      "name": "Dragonbreath Chili",
+      "learned": true
+    },
+    "15910": {
+      "name": "Heavy Kodo Stew",
+      "learned": true
+    },
+    "15915": {
+      "name": "Spiced Chili Crab",
+      "learned": false
+    },
+    "15933": {
+      "name": "Monster Omelet",
+      "learned": false
+    },
+    "15935": {
+      "name": "Crispy Bat Wing",
+      "learned": false
+    },
+    "18238": {
+      "name": "Spotted Yellowtail",
+      "learned": false
+    },
+    "18239": {
+      "name": "Cooked Glossy Mightfish",
+      "learned": false
+    },
+    "18240": {
+      "name": "Grilled Squid",
+      "learned": false
+    },
+    "18241": {
+      "name": "Filet of Redgill",
+      "learned": false
+    },
+    "18242": {
+      "name": "Hot Smoked Bass",
+      "learned": true
+    },
+    "18243": {
+      "name": "Nightfin Soup",
+      "learned": false
+    },
+    "18244": {
+      "name": "Poached Sunscale Salmon",
+      "learned": false
+    },
+    "18245": {
+      "name": "Lobster Stew",
+      "learned": false
+    },
+    "18246": {
+      "name": "Mightfish Steak",
+      "learned": false
+    },
+    "18247": {
+      "name": "Baked Salmon",
+      "learned": false
+    },
+    "20626": {
+      "name": "Undermine Clam Chowder",
+      "learned": true
+    },
+    "20916": {
+      "name": "Mithril Headed Trout",
+      "learned": true
+    },
+    "21143": {
+      "name": "Gingerbread Cookie",
+      "learned": false
+    },
+    "21144": {
+      "name": "Egg Nog",
+      "learned": false
+    },
+    "21175": {
+      "name": "Spider Sausage",
+      "learned": false
+    },
+    "22480": {
+      "name": "Tender Wolf Steak",
+      "learned": true
+    },
+    "22761": {
+      "name": "Runn Tum Tuber Surprise",
+      "learned": true
+    },
+    "24418": {
+      "name": "Heavy Crocolisk Stew",
+      "learned": false
+    },
+    "24801": {
+      "name": "Smoked Desert Dumplings",
+      "learned": true
+    },
+    "25659": {
+      "name": "Dirge's Kickin' Chimaerok Chops",
+      "learned": false
+    },
+    "25704": {
+      "name": "Smoked Sagefish",
+      "learned": true
+    },
+    "25954": {
+      "name": "Sagefish Delight",
+      "learned": true
+    },
+    "470359": {
+      "name": "Darkclaw Bisque",
+      "learned": false
+    },
+    "470370": {
+      "name": "Smoked Redgill",
+      "learned": false
+    },
+    "1225758": {
+      "name": "Prowler Steak",
+      "learned": false
+    },
+    "1225759": {
+      "name": "Filet o' Flank",
+      "learned": false
+    },
+    "1225760": {
+      "name": "Sunrise Omelette",
+      "learned": false
+    },
+    "1225762": {
+      "name": "Specklefin Feast",
+      "learned": false
+    },
+    "1225763": {
+      "name": "Grand Lobster Banquet",
+      "learned": false
+    },
+    "1229737": {
+      "name": "Basic Campfire",
+      "learned": true
+    },
+    "1247741": {
+      "name": "Spinefin Halibut",
+      "learned": false
+    },
+    "1249957": {
+      "name": "Peace Tea",
+      "learned": false
+    },
+    "1249958": {
+      "name": "Royal Tea",
+      "learned": false
+    },
+    "1249959": {
+      "name": "Root Tea",
+      "learned": false
+    },
+    "1249960": {
+      "name": "Triage Tea",
+      "learned": false
+    },
+    "1249961": {
+      "name": "Sunny Tea",
+      "learned": false
+    },
+    "1249962": {
+      "name": "Sage's Tea",
+      "learned": false
+    },
+    "1249963": {
+      "name": "Venomous Smoothie",
+      "learned": false
+    },
+    "1249964": {
+      "name": "Slimy Smoothie",
+      "learned": false
+    },
+    "1249965": {
+      "name": "Mrrggl Smrrthle",
+      "learned": false
+    },
+    "1249966": {
+      "name": "Calcified Smoothie",
+      "learned": false
+    },
+    "1249967": {
+      "name": "Spicy Smoothie",
+      "learned": false
+    },
+    "1249968": {
+      "name": "Wicked Smoothie",
+      "learned": false
+    },
+    "1250142": {
+      "name": "Savory Stag Sliders",
+      "learned": false
+    },
+    "1250143": {
+      "name": "Soaring Pamplona",
+      "learned": false
+    },
+    "1250144": {
+      "name": "Bat Hachee",
+      "learned": false
+    },
+    "1250145": {
+      "name": "Savory Turtle Stew",
+      "learned": false
+    },
+    "1250146": {
+      "name": "Flank au Poivre",
+      "learned": false
+    },
+    "1250147": {
+      "name": "Bear Bruscitti",
+      "learned": false
+    },
+    "1250148": {
+      "name": "Steaming Stag Steak",
+      "learned": false
+    },
+    "1250149": {
+      "name": "Swiftstrike Steak",
+      "learned": false
+    },
+    "1250150": {
+      "name": "Raging Raptor Ribs",
+      "learned": false
+    },
+    "1250151": {
+      "name": "Bear Brisket",
+      "learned": false
+    },
+    "1250152": {
+      "name": "Prehistoric Pulled Raptor",
+      "learned": false
+    },
+    "1250153": {
+      "name": "Raptor Rouladen",
+      "learned": false
+    },
+    "1250154": {
+      "name": "Twice-Spiced Raptor Slice",
+      "learned": true
+    },
+    "1250155": {
+      "name": "Giant Scrambled Eggs",
+      "learned": false
+    },
+    "1250156": {
+      "name": "Tasty Raptor Bites",
+      "learned": true
+    },
+    "1250157": {
+      "name": "Breakfast Omelette",
+      "learned": false
+    },
+    "1250158": {
+      "name": "Clam Linguine",
+      "learned": false
+    },
+    "1252566": {
+      "name": "Savory Whimsyfin Delight",
+      "learned": false
+    },
+    "1255241": {
+      "name": "Cleansing Stew",
+      "learned": false
+    },
+    "1262978": {
+      "name": "Cookie's Feast",
+      "learned": false
+    },
+    "1263067": {
+      "name": "Iron Oven",
+      "learned": false
+    },
+    "1270632": {
+      "name": "Critter Cookie",
+      "learned": false
+    },
+    "1270633": {
+      "name": "Skywall Souffle",
+      "learned": false
+    },
+    "1270635": {
+      "name": "Pincer Bites",
+      "learned": false
+    },
+    "1283400": {
+      "name": "Journeyman Campfire",
+      "learned": false
+    },
+    "1291341": {
+      "name": "Expert Campfire",
+      "learned": false
+    },
+    "1294014": {
+      "name": "Sweetpaw Jam",
+      "learned": false
+    },
+    "1295805": {
+      "name": "Briny Seafood Stew",
+      "learned": false
+    },
+    "1295834": {
+      "name": "Plain Ol' Paletusk",
+      "learned": true
+    },
+    "1319313": {
+      "name": "Plated Armorfish",
+      "learned": false
+    }
+  },
+  "trainer": {},
+  "recipesCaptured": "2026-12-22",
+  "trainerCaptured": null,
+  "learned": [
+    "2538",
+    "2540",
+    "3376",
+    "3397",
+    "3400",
+    "4094",
+    "6417",
+    "7751",
+    "7752",
+    "7753",
+    "7755",
+    "7827",
+    "7828",
+    "8604",
+    "13028",
+    "15855",
+    "15856",
+    "15861",
+    "15906",
+    "15910",
+    "18242",
+    "20626",
+    "20916",
+    "22480",
+    "22761",
+    "24801",
+    "25704",
+    "25954",
+    "1229737",
+    "1250154",
+    "1250156",
+    "1295834"
+  ],
+  "taught": {}
+}

@@ -1,0 +1,2710 @@
+{
+  "build": "1.60.1.71542",
+  "profession": null,
+  "recipes": {
+    "2149": {
+      "name": "Handstitched Leather Boots",
+      "learned": true
+    },
+    "2152": {
+      "name": "Light Armor Kit",
+      "learned": true
+    },
+    "2153": {
+      "name": "Handstitched Leather Pants",
+      "learned": false
+    },
+    "2158": {
+      "name": "Fine Leather Boots",
+      "learned": false
+    },
+    "2159": {
+      "name": "Fine Leather Cloak",
+      "learned": false
+    },
+    "2160": {
+      "name": "Embossed Leather Vest",
+      "learned": false
+    },
+    "2161": {
+      "name": "Embossed Leather Boots",
+      "learned": false
+    },
+    "2162": {
+      "name": "Embossed Leather Cloak",
+      "learned": false
+    },
+    "2163": {
+      "name": "White Leather Jerkin",
+      "learned": true
+    },
+    "2164": {
+      "name": "Fine Leather Gloves",
+      "learned": false
+    },
+    "2165": {
+      "name": "Medium Armor Kit",
+      "learned": true
+    },
+    "2166": {
+      "name": "Toughened Leather Armor",
+      "learned": false
+    },
+    "2167": {
+      "name": "Gray Leather Boots",
+      "learned": false
+    },
+    "2168": {
+      "name": "Dark Leather Cloak",
+      "learned": true
+    },
+    "2169": {
+      "name": "Dark Leather Tunic",
+      "learned": false
+    },
+    "2881": {
+      "name": "Light Leather",
+      "learned": true
+    },
+    "3753": {
+      "name": "Handstitched Leather Belt",
+      "learned": false
+    },
+    "3756": {
+      "name": "Embossed Leather Gloves",
+      "learned": true
+    },
+    "3759": {
+      "name": "Embossed Leather Pants",
+      "learned": false
+    },
+    "3760": {
+      "name": "Hillman's Cloak",
+      "learned": false
+    },
+    "3761": {
+      "name": "Fine Leather Tunic",
+      "learned": false
+    },
+    "3762": {
+      "name": "Hillman's Leather Vest",
+      "learned": true
+    },
+    "3763": {
+      "name": "Fine Leather Belt",
+      "learned": true
+    },
+    "3764": {
+      "name": "Hillman's Leather Gloves",
+      "learned": true
+    },
+    "3765": {
+      "name": "Dark Leather Gloves",
+      "learned": false
+    },
+    "3766": {
+      "name": "Dark Leather Belt",
+      "learned": true
+    },
+    "3767": {
+      "name": "Hillman's Belt",
+      "learned": true
+    },
+    "3768": {
+      "name": "Hillman's Shoulders",
+      "learned": false
+    },
+    "3769": {
+      "name": "Dark Leather Shoulders",
+      "learned": false
+    },
+    "3770": {
+      "name": "Toughened Leather Gloves",
+      "learned": false
+    },
+    "3771": {
+      "name": "Barbaric Gloves",
+      "learned": false
+    },
+    "3772": {
+      "name": "Green Leather Armor",
+      "learned": true
+    },
+    "3773": {
+      "name": "Guardian Armor",
+      "learned": false
+    },
+    "3774": {
+      "name": "Green Leather Belt",
+      "learned": false
+    },
+    "3775": {
+      "name": "Guardian Belt",
+      "learned": false
+    },
+    "3776": {
+      "name": "Green Leather Bracers",
+      "learned": false
+    },
+    "3777": {
+      "name": "Guardian Leather Bracers",
+      "learned": false
+    },
+    "3778": {
+      "name": "Gem-studded Leather Belt",
+      "learned": false
+    },
+    "3779": {
+      "name": "Barbaric Belt",
+      "learned": false
+    },
+    "3780": {
+      "name": "Heavy Armor Kit",
+      "learned": false
+    },
+    "3816": {
+      "name": "Cured Light Hide",
+      "learned": true
+    },
+    "3817": {
+      "name": "Cured Medium Hide",
+      "learned": true
+    },
+    "3818": {
+      "name": "Cured Heavy Hide",
+      "learned": true
+    },
+    "4096": {
+      "name": "Raptor Hide Harness",
+      "learned": false
+    },
+    "4097": {
+      "name": "Raptor Hide Belt",
+      "learned": false
+    },
+    "5244": {
+      "name": "Kodo Hide Bag",
+      "learned": true
+    },
+    "6661": {
+      "name": "Barbaric Harness",
+      "learned": true
+    },
+    "6702": {
+      "name": "Murloc Scale Belt",
+      "learned": false
+    },
+    "6703": {
+      "name": "Murloc Scale Breastplate",
+      "learned": true
+    },
+    "6704": {
+      "name": "Thick Murloc Armor",
+      "learned": true
+    },
+    "6705": {
+      "name": "Murloc Scale Bracers",
+      "learned": false
+    },
+    "7126": {
+      "name": "Handstitched Leather Vest",
+      "learned": true
+    },
+    "7133": {
+      "name": "Fine Leather Pants",
+      "learned": false
+    },
+    "7135": {
+      "name": "Dark Leather Pants",
+      "learned": false
+    },
+    "7147": {
+      "name": "Guardian Pants",
+      "learned": false
+    },
+    "7149": {
+      "name": "Barbaric Leggings",
+      "learned": true
+    },
+    "7151": {
+      "name": "Barbaric Shoulders",
+      "learned": true
+    },
+    "7153": {
+      "name": "Guardian Cloak",
+      "learned": false
+    },
+    "7156": {
+      "name": "Guardian Gloves",
+      "learned": true
+    },
+    "7953": {
+      "name": "Deviate Scale Cloak",
+      "learned": false
+    },
+    "7954": {
+      "name": "Deviate Scale Gloves",
+      "learned": false
+    },
+    "7955": {
+      "name": "Deviate Scale Belt",
+      "learned": true
+    },
+    "8322": {
+      "name": "Moonglow Vest",
+      "learned": false
+    },
+    "9058": {
+      "name": "Handstitched Leather Cloak",
+      "learned": true
+    },
+    "9059": {
+      "name": "Handstitched Leather Bracers",
+      "learned": true
+    },
+    "9060": {
+      "name": "Light Leather Quiver",
+      "learned": false
+    },
+    "9062": {
+      "name": "Small Leather Ammo Pouch",
+      "learned": false
+    },
+    "9064": {
+      "name": "Rugged Leather Pants",
+      "learned": false
+    },
+    "9065": {
+      "name": "Light Leather Bracers",
+      "learned": false
+    },
+    "9068": {
+      "name": "Light Leather Pants",
+      "learned": true
+    },
+    "9070": {
+      "name": "Black Whelp Cloak",
+      "learned": false
+    },
+    "9072": {
+      "name": "Red Whelp Gloves",
+      "learned": false
+    },
+    "9074": {
+      "name": "Nimble Leather Gloves",
+      "learned": false
+    },
+    "9145": {
+      "name": "Fletcher's Gloves",
+      "learned": false
+    },
+    "9146": {
+      "name": "Herbalist's Gloves",
+      "learned": false
+    },
+    "9147": {
+      "name": "Earthen Leather Shoulders",
+      "learned": true
+    },
+    "9148": {
+      "name": "Pilferer's Gloves",
+      "learned": false
+    },
+    "9149": {
+      "name": "Heavy Earthen Gloves",
+      "learned": false
+    },
+    "9193": {
+      "name": "Heavy Quiver",
+      "learned": false
+    },
+    "9194": {
+      "name": "Heavy Leather Ammo Pouch",
+      "learned": false
+    },
+    "9195": {
+      "name": "Dusky Leather Leggings",
+      "learned": false
+    },
+    "9196": {
+      "name": "Dusky Leather Armor",
+      "learned": false
+    },
+    "9197": {
+      "name": "Green Whelp Armor",
+      "learned": false
+    },
+    "9198": {
+      "name": "Frost Leather Cloak",
+      "learned": false
+    },
+    "9201": {
+      "name": "Dusky Bracers",
+      "learned": false
+    },
+    "9202": {
+      "name": "Green Whelp Bracers",
+      "learned": true
+    },
+    "9206": {
+      "name": "Dusky Belt",
+      "learned": false
+    },
+    "9207": {
+      "name": "Dusky Boots",
+      "learned": false
+    },
+    "9208": {
+      "name": "Swift Boots",
+      "learned": false
+    },
+    "10482": {
+      "name": "Cured Thick Hide",
+      "learned": true
+    },
+    "10487": {
+      "name": "Thick Armor Kit",
+      "learned": true
+    },
+    "10490": {
+      "name": "Comfortable Leather Hat",
+      "learned": false
+    },
+    "10499": {
+      "name": "Nightscape Tunic",
+      "learned": true
+    },
+    "10507": {
+      "name": "Nightscape Headband",
+      "learned": true
+    },
+    "10509": {
+      "name": "Turtle Scale Gloves",
+      "learned": true
+    },
+    "10511": {
+      "name": "Turtle Scale Breastplate",
+      "learned": true
+    },
+    "10516": {
+      "name": "Nightscape Shoulders",
+      "learned": false
+    },
+    "10518": {
+      "name": "Turtle Scale Bracers",
+      "learned": true
+    },
+    "10520": {
+      "name": "Big Voodoo Robe",
+      "learned": false
+    },
+    "10525": {
+      "name": "Tough Scorpid Breastplate",
+      "learned": true
+    },
+    "10529": {
+      "name": "Wild Leather Shoulders",
+      "learned": true
+    },
+    "10531": {
+      "name": "Big Voodoo Mask",
+      "learned": false
+    },
+    "10533": {
+      "name": "Tough Scorpid Bracers",
+      "learned": false
+    },
+    "10542": {
+      "name": "Tough Scorpid Gloves",
+      "learned": true
+    },
+    "10544": {
+      "name": "Wild Leather Vest",
+      "learned": true
+    },
+    "10546": {
+      "name": "Wild Leather Helmet",
+      "learned": true
+    },
+    "10548": {
+      "name": "Nightscape Pants",
+      "learned": true
+    },
+    "10550": {
+      "name": "Nightscape Cloak",
+      "learned": false
+    },
+    "10552": {
+      "name": "Turtle Scale Helm",
+      "learned": true
+    },
+    "10554": {
+      "name": "Tough Scorpid Boots",
+      "learned": false
+    },
+    "10556": {
+      "name": "Turtle Scale Leggings",
+      "learned": false
+    },
+    "10558": {
+      "name": "Nightscape Boots",
+      "learned": true
+    },
+    "10560": {
+      "name": "Big Voodoo Pants",
+      "learned": false
+    },
+    "10562": {
+      "name": "Big Voodoo Cloak",
+      "learned": true
+    },
+    "10564": {
+      "name": "Tough Scorpid Shoulders",
+      "learned": false
+    },
+    "10566": {
+      "name": "Wild Leather Boots",
+      "learned": true
+    },
+    "10568": {
+      "name": "Tough Scorpid Leggings",
+      "learned": false
+    },
+    "10570": {
+      "name": "Tough Scorpid Helm",
+      "learned": false
+    },
+    "10572": {
+      "name": "Wild Leather Leggings",
+      "learned": true
+    },
+    "10574": {
+      "name": "Wild Leather Cloak",
+      "learned": true
+    },
+    "10619": {
+      "name": "Dragonscale Gauntlets",
+      "learned": true
+    },
+    "10621": {
+      "name": "Wolfshead Helm",
+      "learned": false
+    },
+    "10630": {
+      "name": "Gauntlets of the Sea",
+      "learned": false
+    },
+    "10632": {
+      "name": "Helm of Fire",
+      "learned": false
+    },
+    "10647": {
+      "name": "Feathered Breastplate",
+      "learned": false
+    },
+    "10650": {
+      "name": "Dragonscale Breastplate",
+      "learned": true
+    },
+    "14930": {
+      "name": "Quickdraw Quiver",
+      "learned": false
+    },
+    "14932": {
+      "name": "Thick Leather Ammo Pouch",
+      "learned": true
+    },
+    "16650": {
+      "name": "Wildthorn Mail",
+      "learned": false
+    },
+    "16661": {
+      "name": "Storm Gauntlets",
+      "learned": false
+    },
+    "16728": {
+      "name": "Helm of the Great Chief",
+      "learned": false
+    },
+    "16746": {
+      "name": "Invulnerable Mail",
+      "learned": false
+    },
+    "19047": {
+      "name": "Cured Rugged Hide",
+      "learned": true
+    },
+    "19048": {
+      "name": "Heavy Scorpid Bracers",
+      "learned": false
+    },
+    "19049": {
+      "name": "Wicked Leather Gauntlets",
+      "learned": true
+    },
+    "19050": {
+      "name": "Green Dragonscale Breastplate",
+      "learned": true
+    },
+    "19051": {
+      "name": "Heavy Scorpid Vest",
+      "learned": true
+    },
+    "19052": {
+      "name": "Wicked Leather Bracers",
+      "learned": true
+    },
+    "19053": {
+      "name": "Chimeric Gloves",
+      "learned": false
+    },
+    "19054": {
+      "name": "Red Dragonscale Breastplate",
+      "learned": true
+    },
+    "19055": {
+      "name": "Runic Leather Gauntlets",
+      "learned": false
+    },
+    "19058": {
+      "name": "Rugged Armor Kit",
+      "learned": true
+    },
+    "19059": {
+      "name": "Volcanic Leggings",
+      "learned": false
+    },
+    "19060": {
+      "name": "Green Dragonscale Leggings",
+      "learned": false
+    },
+    "19061": {
+      "name": "Living Shoulders",
+      "learned": false
+    },
+    "19062": {
+      "name": "Ironfeather Shoulders",
+      "learned": false
+    },
+    "19063": {
+      "name": "Chimeric Boots",
+      "learned": false
+    },
+    "19064": {
+      "name": "Heavy Scorpid Gauntlets",
+      "learned": false
+    },
+    "19065": {
+      "name": "Runic Leather Bracers",
+      "learned": false
+    },
+    "19066": {
+      "name": "Frostsaber Boots",
+      "learned": false
+    },
+    "19067": {
+      "name": "Stormshroud Pants",
+      "learned": false
+    },
+    "19068": {
+      "name": "Warbear Harness",
+      "learned": false
+    },
+    "19070": {
+      "name": "Heavy Scorpid Belt",
+      "learned": true
+    },
+    "19071": {
+      "name": "Wicked Leather Headband",
+      "learned": false
+    },
+    "19072": {
+      "name": "Runic Leather Belt",
+      "learned": false
+    },
+    "19073": {
+      "name": "Chimeric Leggings",
+      "learned": false
+    },
+    "19074": {
+      "name": "Frostsaber Leggings",
+      "learned": false
+    },
+    "19075": {
+      "name": "Heavy Scorpid Leggings",
+      "learned": true
+    },
+    "19076": {
+      "name": "Volcanic Breastplate",
+      "learned": false
+    },
+    "19077": {
+      "name": "Blue Dragonscale Breastplate",
+      "learned": true
+    },
+    "19078": {
+      "name": "Living Leggings",
+      "learned": false
+    },
+    "19079": {
+      "name": "Stormshroud Armor",
+      "learned": false
+    },
+    "19080": {
+      "name": "Warbear Woolies",
+      "learned": false
+    },
+    "19081": {
+      "name": "Chimeric Vest",
+      "learned": false
+    },
+    "19082": {
+      "name": "Runic Leather Headband",
+      "learned": true
+    },
+    "19083": {
+      "name": "Wicked Leather Pants",
+      "learned": false
+    },
+    "19084": {
+      "name": "Devilsaur Gauntlets",
+      "learned": false
+    },
+    "19085": {
+      "name": "Black Dragonscale Breastplate",
+      "learned": true
+    },
+    "19086": {
+      "name": "Ironfeather Breastplate",
+      "learned": false
+    },
+    "19087": {
+      "name": "Frostsaber Gloves",
+      "learned": false
+    },
+    "19088": {
+      "name": "Heavy Scorpid Helm",
+      "learned": false
+    },
+    "19089": {
+      "name": "Blue Dragonscale Shoulders",
+      "learned": true
+    },
+    "19090": {
+      "name": "Stormshroud Shoulders",
+      "learned": false
+    },
+    "19091": {
+      "name": "Runic Leather Pants",
+      "learned": false
+    },
+    "19092": {
+      "name": "Wicked Leather Belt",
+      "learned": false
+    },
+    "19093": {
+      "name": "Onyxia Scale Cloak",
+      "learned": false
+    },
+    "19094": {
+      "name": "Black Dragonscale Shoulders",
+      "learned": true
+    },
+    "19095": {
+      "name": "Living Breastplate",
+      "learned": false
+    },
+    "19097": {
+      "name": "Devilsaur Leggings",
+      "learned": false
+    },
+    "19098": {
+      "name": "Wicked Leather Armor",
+      "learned": false
+    },
+    "19100": {
+      "name": "Heavy Scorpid Shoulders",
+      "learned": false
+    },
+    "19101": {
+      "name": "Volcanic Shoulders",
+      "learned": false
+    },
+    "19102": {
+      "name": "Runic Leather Armor",
+      "learned": false
+    },
+    "19103": {
+      "name": "Runic Leather Shoulders",
+      "learned": false
+    },
+    "19104": {
+      "name": "Frostsaber Tunic",
+      "learned": false
+    },
+    "19106": {
+      "name": "Onyxia Scale Breastplate",
+      "learned": false
+    },
+    "19107": {
+      "name": "Black Dragonscale Leggings",
+      "learned": true
+    },
+    "20648": {
+      "name": "Medium Leather",
+      "learned": true
+    },
+    "20649": {
+      "name": "Heavy Leather",
+      "learned": true
+    },
+    "20650": {
+      "name": "Thick Leather",
+      "learned": true
+    },
+    "20853": {
+      "name": "Corehound Boots",
+      "learned": false
+    },
+    "20854": {
+      "name": "Molten Helm",
+      "learned": false
+    },
+    "20855": {
+      "name": "Black Dragonscale Boots",
+      "learned": false
+    },
+    "21943": {
+      "name": "Gloves of the Greatfather",
+      "learned": true
+    },
+    "22331": {
+      "name": "Rugged Leather",
+      "learned": true
+    },
+    "22711": {
+      "name": "Shadowskin Gloves",
+      "learned": false
+    },
+    "22727": {
+      "name": "Core Armor Kit",
+      "learned": false
+    },
+    "22815": {
+      "name": "Gordok Ogre Suit",
+      "learned": false
+    },
+    "22921": {
+      "name": "Girdle of Insight",
+      "learned": false
+    },
+    "22922": {
+      "name": "Mongoose Boots",
+      "learned": false
+    },
+    "22923": {
+      "name": "Swift Flight Bracers",
+      "learned": false
+    },
+    "22926": {
+      "name": "Chromatic Cloak",
+      "learned": false
+    },
+    "22927": {
+      "name": "Hide of the Wild",
+      "learned": false
+    },
+    "22928": {
+      "name": "Shifting Cloak",
+      "learned": false
+    },
+    "23190": {
+      "name": "Heavy Leather Ball",
+      "learned": true
+    },
+    "23399": {
+      "name": "Barbaric Bracers",
+      "learned": false
+    },
+    "23628": {
+      "name": "Heavy Timbermaw Belt",
+      "learned": false
+    },
+    "23629": {
+      "name": "Heavy Timbermaw Boots",
+      "learned": false
+    },
+    "23703": {
+      "name": "Might of the Timbermaw",
+      "learned": false
+    },
+    "23704": {
+      "name": "Timbermaw Brawlers",
+      "learned": false
+    },
+    "23705": {
+      "name": "Dawn Treaders",
+      "learned": false
+    },
+    "23706": {
+      "name": "Golden Mantle of the Dawn",
+      "learned": false
+    },
+    "23707": {
+      "name": "Lava Belt",
+      "learned": false
+    },
+    "23708": {
+      "name": "Chromatic Gauntlets",
+      "learned": false
+    },
+    "23709": {
+      "name": "Corehound Belt",
+      "learned": false
+    },
+    "23710": {
+      "name": "Molten Belt",
+      "learned": false
+    },
+    "24121": {
+      "name": "Primal Batskin Jerkin",
+      "learned": false
+    },
+    "24122": {
+      "name": "Primal Batskin Gloves",
+      "learned": false
+    },
+    "24123": {
+      "name": "Primal Batskin Bracers",
+      "learned": false
+    },
+    "24124": {
+      "name": "Blood Tiger Breastplate",
+      "learned": false
+    },
+    "24125": {
+      "name": "Blood Tiger Shoulders",
+      "learned": false
+    },
+    "24654": {
+      "name": "Blue Dragonscale Leggings",
+      "learned": true
+    },
+    "24655": {
+      "name": "Green Dragonscale Gauntlets",
+      "learned": true
+    },
+    "24703": {
+      "name": "Dreamscale Breastplate",
+      "learned": false
+    },
+    "24846": {
+      "name": "Spitfire Bracers",
+      "learned": false
+    },
+    "24847": {
+      "name": "Spitfire Gauntlets",
+      "learned": false
+    },
+    "24848": {
+      "name": "Spitfire Breastplate",
+      "learned": false
+    },
+    "24849": {
+      "name": "Sandstalker Bracers",
+      "learned": false
+    },
+    "24850": {
+      "name": "Sandstalker Gauntlets",
+      "learned": false
+    },
+    "24851": {
+      "name": "Sandstalker Breastplate",
+      "learned": false
+    },
+    "24940": {
+      "name": "Black Whelp Tunic",
+      "learned": false
+    },
+    "26279": {
+      "name": "Stormshroud Gloves",
+      "learned": false
+    },
+    "28219": {
+      "name": "Polar Tunic",
+      "learned": false
+    },
+    "28220": {
+      "name": "Polar Gloves",
+      "learned": false
+    },
+    "28221": {
+      "name": "Polar Bracers",
+      "learned": false
+    },
+    "28222": {
+      "name": "Icy Scale Breastplate",
+      "learned": false
+    },
+    "28223": {
+      "name": "Icy Scale Gauntlets",
+      "learned": false
+    },
+    "28224": {
+      "name": "Icy Scale Bracers",
+      "learned": false
+    },
+    "28472": {
+      "name": "Bramblewood Helm",
+      "learned": false
+    },
+    "28473": {
+      "name": "Bramblewood Boots",
+      "learned": false
+    },
+    "28474": {
+      "name": "Bramblewood Belt",
+      "learned": false
+    },
+    "44953": {
+      "name": "Winter Boots",
+      "learned": false
+    },
+    "429354": {
+      "name": "Void-Touched Leather Gloves",
+      "learned": false
+    },
+    "429869": {
+      "name": "Void-Touched Leather Gauntlets",
+      "learned": false
+    },
+    "435819": {
+      "name": "Faintly Glowing Leather",
+      "learned": false
+    },
+    "435904": {
+      "name": "Glowing Gneuro-Linked Cowl",
+      "learned": false
+    },
+    "435949": {
+      "name": "Glowing Hyperconductive Scale Coif",
+      "learned": false
+    },
+    "435951": {
+      "name": "Gneuro-Conductive Channeler's Hood",
+      "learned": false
+    },
+    "435953": {
+      "name": "Rad-Resistant Scale Hood",
+      "learned": false
+    },
+    "439105": {
+      "name": "Big Voodoo Mask",
+      "learned": false
+    },
+    "439108": {
+      "name": "Big Voodoo Robe",
+      "learned": false
+    },
+    "439110": {
+      "name": "Guardian Leather Bracers",
+      "learned": false
+    },
+    "439112": {
+      "name": "Guardian Belt",
+      "learned": false
+    },
+    "439114": {
+      "name": "Guardian Pants",
+      "learned": false
+    },
+    "439116": {
+      "name": "Turtle Scale Breastplate",
+      "learned": false
+    },
+    "439118": {
+      "name": "Turtle Scale Gloves",
+      "learned": false
+    },
+    "446183": {
+      "name": "Paranoia Mantle",
+      "learned": false
+    },
+    "446185": {
+      "name": "Shrieking Spaulders",
+      "learned": false
+    },
+    "446186": {
+      "name": "Cacophonous Chain Shoulderguards",
+      "learned": false
+    },
+    "446189": {
+      "name": "Shoulderpads of Obsession",
+      "learned": false
+    },
+    "446190": {
+      "name": "Wailing Chain Mantle",
+      "learned": false
+    },
+    "446192": {
+      "name": "Membrane of Dark Neurosis",
+      "learned": false
+    },
+    "451706": {
+      "name": "Screaming Chain Pauldrons",
+      "learned": false
+    },
+    "461645": {
+      "name": "Honed Blue Dragonscale Shoulders",
+      "learned": false
+    },
+    "461649": {
+      "name": "Living Green Dragonscale Leggings",
+      "learned": false
+    },
+    "461653": {
+      "name": "Brilliant Chromatic Cloak",
+      "learned": false
+    },
+    "461655": {
+      "name": "Hardened Black Dragonscale Breastplate",
+      "learned": false
+    },
+    "461657": {
+      "name": "Hardened Black Dragonscale Leggings",
+      "learned": false
+    },
+    "461659": {
+      "name": "Hardened Black Dragonscale Shoulders",
+      "learned": false
+    },
+    "461661": {
+      "name": "Masterwork Volcanic Breastplate",
+      "learned": false
+    },
+    "461663": {
+      "name": "Masterwork Volcanic Shoulders",
+      "learned": false
+    },
+    "461665": {
+      "name": "Masterwork Volcanic Leggings",
+      "learned": false
+    },
+    "461673": {
+      "name": "Honed Blue Dragonscale Breastplate",
+      "learned": false
+    },
+    "461677": {
+      "name": "Living Green Dragonscale Gauntlets",
+      "learned": false
+    },
+    "461690": {
+      "name": "Mastercrafted Shifting Cloak",
+      "learned": false
+    },
+    "461692": {
+      "name": "Synthetic Gordok Ogre Suit",
+      "learned": false
+    },
+    "461706": {
+      "name": "Swift Flight Vambraces",
+      "learned": false
+    },
+    "461720": {
+      "name": "Living Green Dragonscale Breastplate",
+      "learned": false
+    },
+    "461722": {
+      "name": "Devilcore Gauntlets",
+      "learned": false
+    },
+    "461724": {
+      "name": "Devilcore Leggings",
+      "learned": false
+    },
+    "461754": {
+      "name": "Girdle of Arcane Insight",
+      "learned": false
+    },
+    "462227": {
+      "name": "Honed Blue Dragonscale Leggings",
+      "learned": false
+    },
+    "1213513": {
+      "name": "Glowing Chitin Armor Kit",
+      "learned": false
+    },
+    "1213519": {
+      "name": "Sharpened Chitin Armor Kit",
+      "learned": false
+    },
+    "1213521": {
+      "name": "Razorbramble Cowl",
+      "learned": false
+    },
+    "1213523": {
+      "name": "Razorbramble Shoulderpads",
+      "learned": false
+    },
+    "1213525": {
+      "name": "Razorbramble Leathers",
+      "learned": false
+    },
+    "1213717": {
+      "name": "Sandstalker Bracers",
+      "learned": false
+    },
+    "1213720": {
+      "name": "Sandstalker Gauntlets",
+      "learned": false
+    },
+    "1213723": {
+      "name": "Sandstalker Breastplate",
+      "learned": false
+    },
+    "1213726": {
+      "name": "Spitfire Bracers",
+      "learned": false
+    },
+    "1213728": {
+      "name": "Spitfire Gauntlets",
+      "learned": false
+    },
+    "1213731": {
+      "name": "Spitfire Breastplate",
+      "learned": false
+    },
+    "1213734": {
+      "name": "Bramblewood Belt",
+      "learned": false
+    },
+    "1213736": {
+      "name": "Bramblewood Boots",
+      "learned": false
+    },
+    "1213738": {
+      "name": "Bramblewood Helm",
+      "learned": false
+    },
+    "1213751": {
+      "name": "Dreamscale Breastplate",
+      "learned": false
+    },
+    "1214303": {
+      "name": "Dreamscale Kilt",
+      "learned": false
+    },
+    "1223774": {
+      "name": "Icy Scale Breastplate",
+      "learned": false
+    },
+    "1223776": {
+      "name": "Icy Scale Gauntlets",
+      "learned": false
+    },
+    "1223778": {
+      "name": "Icy Scale Bracers",
+      "learned": false
+    },
+    "1223780": {
+      "name": "Polar Tunic",
+      "learned": false
+    },
+    "1223782": {
+      "name": "Polar Gloves",
+      "learned": false
+    },
+    "1223784": {
+      "name": "Polar Bracers",
+      "learned": false
+    },
+    "1224615": {
+      "name": "Scarlet Infiltrator's Bandana",
+      "learned": false
+    },
+    "1224616": {
+      "name": "Scarlet Infiltrator's Shoulderpads",
+      "learned": false
+    },
+    "1224617": {
+      "name": "Scarlet Infiltrator's Vest",
+      "learned": false
+    },
+    "1224618": {
+      "name": "Scarlet Infiltrator's Bracers",
+      "learned": false
+    },
+    "1224619": {
+      "name": "Scarlet Infiltrator's Gloves",
+      "learned": false
+    },
+    "1224620": {
+      "name": "Scarlet Infiltrator's Belt",
+      "learned": false
+    },
+    "1224621": {
+      "name": "Scarlet Infiltrator's Trousers",
+      "learned": false
+    },
+    "1224622": {
+      "name": "Scarlet Infiltrator's Shoes",
+      "learned": false
+    },
+    "1224623": {
+      "name": "Scarlet Huntsman's Coif",
+      "learned": false
+    },
+    "1224624": {
+      "name": "Scarlet Huntsman's Pauldrons",
+      "learned": false
+    },
+    "1224625": {
+      "name": "Scarlet Huntsman's Chain",
+      "learned": false
+    },
+    "1224626": {
+      "name": "Scarlet Huntsman's Wristguards",
+      "learned": false
+    },
+    "1224627": {
+      "name": "Scarlet Huntsman's Handguards",
+      "learned": false
+    },
+    "1224628": {
+      "name": "Scarlet Huntsman's Clasp",
+      "learned": false
+    },
+    "1224629": {
+      "name": "Scarlet Huntsman's Legguards",
+      "learned": false
+    },
+    "1224630": {
+      "name": "Scarlet Huntsman's Boots",
+      "learned": false
+    },
+    "1226689": {
+      "name": "Scarlet Quiver",
+      "learned": false
+    },
+    "1226690": {
+      "name": "Scarlet Ammo Pouch",
+      "learned": false
+    },
+    "1229432": {
+      "name": "Camp Tent",
+      "learned": true
+    },
+    "1254965": {
+      "name": "Forceful Rugged Armor Kit",
+      "learned": false
+    },
+    "1254966": {
+      "name": "Mystic Rugged Armor Kit",
+      "learned": false
+    },
+    "1254967": {
+      "name": "Pristine Scorpid Leggings",
+      "learned": false
+    },
+    "1254968": {
+      "name": "Black Dragonscale Helm",
+      "learned": true
+    },
+    "1254969": {
+      "name": "Blue Dragonscale Helm",
+      "learned": true
+    },
+    "1254970": {
+      "name": "Red Dragonscale Leggings",
+      "learned": true
+    },
+    "1254971": {
+      "name": "Charged Scorpid Boots",
+      "learned": false
+    },
+    "1254972": {
+      "name": "Supple Scorpid Sabatons",
+      "learned": true
+    },
+    "1254973": {
+      "name": "Charged Scorpid Leggings",
+      "learned": false
+    },
+    "1254974": {
+      "name": "Supple Scorpid Vest",
+      "learned": false
+    },
+    "1254975": {
+      "name": "Charged Scorpid Vest",
+      "learned": false
+    },
+    "1254976": {
+      "name": "Supple Scorpid Helm",
+      "learned": false
+    },
+    "1254977": {
+      "name": "Charged Scorpid Gauntlets",
+      "learned": false
+    },
+    "1254978": {
+      "name": "Supple Scorpid Belt",
+      "learned": false
+    },
+    "1254979": {
+      "name": "Heavy Scorpid Boots",
+      "learned": false
+    },
+    "1254980": {
+      "name": "Charged Scorpid Bracers",
+      "learned": false
+    },
+    "1254981": {
+      "name": "Supple Scorpid Shoulders",
+      "learned": false
+    },
+    "1254982": {
+      "name": "Mender's Mail Belt",
+      "learned": false
+    },
+    "1254983": {
+      "name": "Skirmisher's Mail Belt",
+      "learned": false
+    },
+    "1254984": {
+      "name": "Skycaller's Mail Belt",
+      "learned": false
+    },
+    "1254985": {
+      "name": "Stalker's Mail Belt",
+      "learned": false
+    },
+    "1254986": {
+      "name": "Mender's Mail Gauntlets",
+      "learned": true
+    },
+    "1254987": {
+      "name": "Skirmisher's Mail Gauntlets",
+      "learned": false
+    },
+    "1254988": {
+      "name": "Skycaller's Mail Gauntlets",
+      "learned": true
+    },
+    "1254989": {
+      "name": "Stalker's Mail Gauntlets",
+      "learned": true
+    },
+    "1254990": {
+      "name": "Charged Scorpid Shoulders",
+      "learned": false
+    },
+    "1254991": {
+      "name": "Supple Scorpid Bracers",
+      "learned": false
+    },
+    "1254992": {
+      "name": "Charged Scorpid Helm",
+      "learned": false
+    },
+    "1254993": {
+      "name": "Supple Scorpid Leggings",
+      "learned": true
+    },
+    "1254994": {
+      "name": "Mender's Mail Sabatons",
+      "learned": false
+    },
+    "1254995": {
+      "name": "Skirmisher's Mail Sabatons",
+      "learned": false
+    },
+    "1254996": {
+      "name": "Skycaller's Mail Sabatons",
+      "learned": false
+    },
+    "1254997": {
+      "name": "Stalker's Mail Sabatons",
+      "learned": false
+    },
+    "1254998": {
+      "name": "Charged Scorpid Belt",
+      "learned": false
+    },
+    "1254999": {
+      "name": "Supple Scorpid Boots",
+      "learned": false
+    },
+    "1255000": {
+      "name": "Mender's Mail Bracers",
+      "learned": false
+    },
+    "1255001": {
+      "name": "Skirmisher's Mail Bracers",
+      "learned": false
+    },
+    "1255002": {
+      "name": "Skycaller's Mail Bracers",
+      "learned": false
+    },
+    "1255003": {
+      "name": "Stalker's Mail Bracers",
+      "learned": false
+    },
+    "1255004": {
+      "name": "Mender's Mail Shoulders",
+      "learned": false
+    },
+    "1255005": {
+      "name": "Skirmisher's Mail Shoulders",
+      "learned": false
+    },
+    "1255006": {
+      "name": "Skycaller's Mail Shoulders",
+      "learned": false
+    },
+    "1255007": {
+      "name": "Stalker's Mail Shoulders",
+      "learned": false
+    },
+    "1255008": {
+      "name": "Mender's Mail Boots",
+      "learned": false
+    },
+    "1255009": {
+      "name": "Skirmisher's Mail Boots",
+      "learned": false
+    },
+    "1255010": {
+      "name": "Skycaller's Mail Boots",
+      "learned": false
+    },
+    "1255011": {
+      "name": "Stalker's Mail Boots",
+      "learned": true
+    },
+    "1255012": {
+      "name": "Ironfeather Leggings",
+      "learned": true
+    },
+    "1255013": {
+      "name": "Warbear Helm",
+      "learned": false
+    },
+    "1255014": {
+      "name": "Timbermaw Tunic",
+      "learned": false
+    },
+    "1255015": {
+      "name": "Dawn Armor",
+      "learned": false
+    },
+    "1255016": {
+      "name": "Living Crown",
+      "learned": false
+    },
+    "1255017": {
+      "name": "Blue Suede Hat",
+      "learned": true
+    },
+    "1255018": {
+      "name": "Tooled Leather Pants",
+      "learned": false
+    },
+    "1255019": {
+      "name": "Blue Suede Bracers",
+      "learned": false
+    },
+    "1255020": {
+      "name": "Tooled Leather Epaulets",
+      "learned": false
+    },
+    "1255021": {
+      "name": "Blue Suede Belt",
+      "learned": false
+    },
+    "1255022": {
+      "name": "Tooled Leather Bracers",
+      "learned": false
+    },
+    "1255023": {
+      "name": "Wicked Leather Shoulders",
+      "learned": false
+    },
+    "1255024": {
+      "name": "Blue Suede Armor",
+      "learned": false
+    },
+    "1255025": {
+      "name": "Tooled Leather Crown",
+      "learned": true
+    },
+    "1255026": {
+      "name": "Blue Suede Shoulders",
+      "learned": true
+    },
+    "1255027": {
+      "name": "Tooled Leather Gauntlets",
+      "learned": false
+    },
+    "1255028": {
+      "name": "Wicked Leather Boots",
+      "learned": false
+    },
+    "1255029": {
+      "name": "Blue Suede Pants",
+      "learned": false
+    },
+    "1255030": {
+      "name": "Tooled Leather Armor",
+      "learned": false
+    },
+    "1255031": {
+      "name": "Mender's Leather Waistguard",
+      "learned": false
+    },
+    "1255032": {
+      "name": "Skycaller's Leather Waistguard",
+      "learned": false
+    },
+    "1255033": {
+      "name": "Warden's Leather Waistguard",
+      "learned": false
+    },
+    "1255034": {
+      "name": "Skulker's Leather Waistguard",
+      "learned": false
+    },
+    "1255035": {
+      "name": "Prowler's Leather Waistguard",
+      "learned": false
+    },
+    "1255036": {
+      "name": "Mender's Leather Gauntlets",
+      "learned": false
+    },
+    "1255037": {
+      "name": "Skycaller's Leather Gauntlets",
+      "learned": false
+    },
+    "1255038": {
+      "name": "Warden's Leather Gauntlets",
+      "learned": true
+    },
+    "1255039": {
+      "name": "Skulker's Leather Gauntlets",
+      "learned": true
+    },
+    "1255040": {
+      "name": "Prowler's Leather Gauntlets",
+      "learned": false
+    },
+    "1255041": {
+      "name": "Blue Suede Gloves",
+      "learned": false
+    },
+    "1255042": {
+      "name": "Tooled Leather Boots",
+      "learned": true
+    },
+    "1255043": {
+      "name": "Mender's Leather Boots",
+      "learned": false
+    },
+    "1255044": {
+      "name": "Skycaller's Leather Boots",
+      "learned": false
+    },
+    "1255045": {
+      "name": "Warden's Leather Boots",
+      "learned": false
+    },
+    "1255046": {
+      "name": "Skulker's Leather Boots",
+      "learned": false
+    },
+    "1255047": {
+      "name": "Prowler's Leather Boots",
+      "learned": false
+    },
+    "1255048": {
+      "name": "Blue Suede Shoes",
+      "learned": true
+    },
+    "1255049": {
+      "name": "Tooled Leather Belt",
+      "learned": false
+    },
+    "1255050": {
+      "name": "Mender's Leather Bracers",
+      "learned": false
+    },
+    "1255051": {
+      "name": "Skycaller's Leather Bracers",
+      "learned": false
+    },
+    "1255052": {
+      "name": "Warden's Leather Bracers",
+      "learned": false
+    },
+    "1255053": {
+      "name": "Skulker's Leather Bracers",
+      "learned": false
+    },
+    "1255054": {
+      "name": "Prowler's Leather Bracers",
+      "learned": false
+    },
+    "1255055": {
+      "name": "Mender's Leather Shoulders",
+      "learned": false
+    },
+    "1255056": {
+      "name": "Skycaller's Leather Shoulders",
+      "learned": false
+    },
+    "1255057": {
+      "name": "Warden's Leather Shoulders",
+      "learned": false
+    },
+    "1255058": {
+      "name": "Skulker's Leather Shoulders",
+      "learned": false
+    },
+    "1255059": {
+      "name": "Prowler's Leather Shoulders",
+      "learned": false
+    },
+    "1255060": {
+      "name": "Mender's Leather Shoes",
+      "learned": false
+    },
+    "1255061": {
+      "name": "Skycaller's Leather Shoes",
+      "learned": true
+    },
+    "1255062": {
+      "name": "Warden's Leather Shoes",
+      "learned": true
+    },
+    "1255063": {
+      "name": "Skulker's Leather Shoes",
+      "learned": false
+    },
+    "1255064": {
+      "name": "Prowler's Leather Shoes",
+      "learned": false
+    },
+    "1255065": {
+      "name": "Mender's Leather Gloves",
+      "learned": false
+    },
+    "1255066": {
+      "name": "Skycaller's Leather Gloves",
+      "learned": false
+    },
+    "1255067": {
+      "name": "Skirmisher's Leather Gloves",
+      "learned": false
+    },
+    "1255068": {
+      "name": "Warden's Leather Gloves",
+      "learned": false
+    },
+    "1255069": {
+      "name": "Stalker's Leather Gloves",
+      "learned": false
+    },
+    "1255070": {
+      "name": "Skulker's Leather Gloves",
+      "learned": false
+    },
+    "1255071": {
+      "name": "Prowler's Leather Gloves",
+      "learned": false
+    },
+    "1255073": {
+      "name": "Forceful Thick Armor Kit",
+      "learned": false
+    },
+    "1255074": {
+      "name": "Mystic Thick Armor Kit",
+      "learned": false
+    },
+    "1255075": {
+      "name": "Mender's Leather Belt",
+      "learned": false
+    },
+    "1255076": {
+      "name": "Skycaller's Leather Belt",
+      "learned": false
+    },
+    "1255077": {
+      "name": "Skirmisher's Leather Belt",
+      "learned": false
+    },
+    "1255078": {
+      "name": "Warden's Leather Belt",
+      "learned": false
+    },
+    "1255079": {
+      "name": "Stalker's Leather Belt",
+      "learned": false
+    },
+    "1255080": {
+      "name": "Skulker's Leather Belt",
+      "learned": false
+    },
+    "1255081": {
+      "name": "Prowler's Leather Belt",
+      "learned": true
+    },
+    "1255082": {
+      "name": "Wisdom's Leather Leggings",
+      "learned": false
+    },
+    "1255083": {
+      "name": "Stormrider's Leather Kilt",
+      "learned": false
+    },
+    "1255084": {
+      "name": "Totemic Leather Leggings",
+      "learned": false
+    },
+    "1255085": {
+      "name": "Defender's Leather Kilt",
+      "learned": false
+    },
+    "1255086": {
+      "name": "Trapper's Leather Legguards",
+      "learned": false
+    },
+    "1255087": {
+      "name": "Brawler's Leather Legguards",
+      "learned": false
+    },
+    "1255088": {
+      "name": "Wisdom's Leather Helm",
+      "learned": false
+    },
+    "1255089": {
+      "name": "Stormrider's Leather Helm",
+      "learned": false
+    },
+    "1255090": {
+      "name": "Totemic Leather Helm",
+      "learned": false
+    },
+    "1255091": {
+      "name": "Defender's Leather Helm",
+      "learned": false
+    },
+    "1255092": {
+      "name": "Trapper's Leather Helm",
+      "learned": false
+    },
+    "1255093": {
+      "name": "Brawler's Leather Helm",
+      "learned": true
+    },
+    "1255095": {
+      "name": "Forceful Heavy Armor Kit",
+      "learned": false
+    },
+    "1255096": {
+      "name": "Mystic Heavy Armor Kit",
+      "learned": false
+    },
+    "1255097": {
+      "name": "Wisdom's Leather Tunic",
+      "learned": false
+    },
+    "1255098": {
+      "name": "Stormrider's Leather Tunic",
+      "learned": false
+    },
+    "1255099": {
+      "name": "Totemic Leather Tunic",
+      "learned": false
+    },
+    "1255100": {
+      "name": "Defender's Leather Tunic",
+      "learned": false
+    },
+    "1255101": {
+      "name": "Trapper's Leather Tunic",
+      "learned": false
+    },
+    "1255102": {
+      "name": "Brawler's Leather Tunic",
+      "learned": false
+    },
+    "1255103": {
+      "name": "Hillman's Leather Boots",
+      "learned": false
+    },
+    "1255104": {
+      "name": "Wisdom's Leather Hood",
+      "learned": false
+    },
+    "1255105": {
+      "name": "Stormrider's Leather Hood",
+      "learned": false
+    },
+    "1255106": {
+      "name": "Totemic Leather Hood",
+      "learned": false
+    },
+    "1255107": {
+      "name": "Defender's Leather Hood",
+      "learned": false
+    },
+    "1255108": {
+      "name": "Trapper's Leather Hood",
+      "learned": false
+    },
+    "1255109": {
+      "name": "Brawler's Leather Hood",
+      "learned": false
+    },
+    "1255110": {
+      "name": "Wisdom's Leather Pants",
+      "learned": false
+    },
+    "1255111": {
+      "name": "Stormrider's Leather Pants",
+      "learned": false
+    },
+    "1255112": {
+      "name": "Totemic Leather Pants",
+      "learned": false
+    },
+    "1255113": {
+      "name": "Defender's Leather Pants",
+      "learned": true
+    },
+    "1255114": {
+      "name": "Trapper's Leather Pants",
+      "learned": false
+    },
+    "1255115": {
+      "name": "Brawler's Leather Pants",
+      "learned": true
+    },
+    "1255116": {
+      "name": "Wisdom's Leather Boots",
+      "learned": false
+    },
+    "1255117": {
+      "name": "Stormrider's Leather Boots",
+      "learned": false
+    },
+    "1255118": {
+      "name": "Totemic Leather Boots",
+      "learned": false
+    },
+    "1255119": {
+      "name": "Defender's Leather Boots",
+      "learned": false
+    },
+    "1255120": {
+      "name": "Trapper's Leather Boots",
+      "learned": false
+    },
+    "1255121": {
+      "name": "Brawler's Leather Boots",
+      "learned": false
+    },
+    "1255123": {
+      "name": "Forceful Medium Armor Kit",
+      "learned": true
+    },
+    "1255124": {
+      "name": "Mystic Medium Armor Kit",
+      "learned": true
+    },
+    "1255125": {
+      "name": "Wisdom's Leather Gloves",
+      "learned": false
+    },
+    "1255126": {
+      "name": "Stormrider's Leather Gloves",
+      "learned": false
+    },
+    "1255127": {
+      "name": "Totemic Leather Gloves",
+      "learned": false
+    },
+    "1255128": {
+      "name": "Defender's Leather Gloves",
+      "learned": false
+    },
+    "1255129": {
+      "name": "Trapper's Leather Gloves",
+      "learned": false
+    },
+    "1255130": {
+      "name": "Brawler's Leather Gloves",
+      "learned": false
+    },
+    "1255131": {
+      "name": "Wisdom's Leather Armor",
+      "learned": false
+    },
+    "1255132": {
+      "name": "Stormrider's Leather Armor",
+      "learned": false
+    },
+    "1255133": {
+      "name": "Totemic Leather Armor",
+      "learned": false
+    },
+    "1255134": {
+      "name": "Defender's Leather Armor",
+      "learned": false
+    },
+    "1255135": {
+      "name": "Trapper's Leather Armor",
+      "learned": false
+    },
+    "1255136": {
+      "name": "Brawler's Leather Armor",
+      "learned": false
+    },
+    "1255137": {
+      "name": "Wisdom's Leather Belt",
+      "learned": false
+    },
+    "1255138": {
+      "name": "Stormrider's Leather Belt",
+      "learned": false
+    },
+    "1255139": {
+      "name": "Totemic Leather Belt",
+      "learned": false
+    },
+    "1255140": {
+      "name": "Defender's Leather Belt",
+      "learned": false
+    },
+    "1255141": {
+      "name": "Trapper's Leather Belt",
+      "learned": false
+    },
+    "1255142": {
+      "name": "Brawler's Leather Belt",
+      "learned": false
+    },
+    "1255143": {
+      "name": "Moonglow Boots",
+      "learned": false
+    },
+    "1255144": {
+      "name": "Murloc Scale Shoes",
+      "learned": false
+    },
+    "1255145": {
+      "name": "Dark Leather Boots",
+      "learned": true
+    },
+    "1255146": {
+      "name": "Black Whelp Slippers",
+      "learned": false
+    },
+    "1263031": {
+      "name": "Tanning Rack",
+      "learned": true
+    },
+    "1263079": {
+      "name": "Sewing Machine",
+      "learned": false
+    },
+    "1277783": {
+      "name": "Drums of Glory",
+      "learned": false
+    },
+    "1292920": {
+      "name": "Grovekeeper Trousers",
+      "learned": false
+    },
+    "1292921": {
+      "name": "Grovekeeper Grips",
+      "learned": false
+    },
+    "1292923": {
+      "name": "Grovekeeper Shoulderpads",
+      "learned": false
+    },
+    "1292924": {
+      "name": "Grovekeeper Stompers",
+      "learned": false
+    },
+    "1292925": {
+      "name": "Grovekeeper Kilt",
+      "learned": false
+    },
+    "1292926": {
+      "name": "Grovekeeper Mitts",
+      "learned": false
+    },
+    "1292927": {
+      "name": "Grovekeeper Mantle",
+      "learned": false
+    },
+    "1292928": {
+      "name": "Grovekeeper Sandals",
+      "learned": false
+    },
+    "1292929": {
+      "name": "Grovekeeper Legguards",
+      "learned": false
+    },
+    "1292930": {
+      "name": "Grovekeeper Handguards",
+      "learned": false
+    },
+    "1292931": {
+      "name": "Grovekeeper Pauldrons",
+      "learned": false
+    },
+    "1292932": {
+      "name": "Grovekeeper Boots",
+      "learned": false
+    },
+    "1292933": {
+      "name": "Grovekeeper Leggings",
+      "learned": false
+    },
+    "1292934": {
+      "name": "Grovekeeper Gauntlets",
+      "learned": false
+    },
+    "1292935": {
+      "name": "Grovekeeper Spaulders",
+      "learned": false
+    },
+    "1292936": {
+      "name": "Grovekeeper Treads",
+      "learned": false
+    },
+    "1292937": {
+      "name": "Wildstalker's Legguards",
+      "learned": false
+    },
+    "1292938": {
+      "name": "Wildstalker's Gauntlets",
+      "learned": false
+    },
+    "1292939": {
+      "name": "Wildstalker's Spaulders",
+      "learned": false
+    },
+    "1292940": {
+      "name": "Wildstalker's Greaves",
+      "learned": false
+    },
+    "1292965": {
+      "name": "Grimstitch Pants",
+      "learned": false
+    },
+    "1292966": {
+      "name": "Grimstitch Gloves",
+      "learned": false
+    },
+    "1292967": {
+      "name": "Grimstitch Spaulders",
+      "learned": false
+    },
+    "1292968": {
+      "name": "Grimstitch Boots",
+      "learned": false
+    },
+    "1292969": {
+      "name": "Spiritcaller Leggings",
+      "learned": false
+    },
+    "1292970": {
+      "name": "Spiritcaller Grips",
+      "learned": false
+    },
+    "1292971": {
+      "name": "Spiritcaller Spaulders",
+      "learned": false
+    },
+    "1292972": {
+      "name": "Spiritcaller Treads",
+      "learned": false
+    },
+    "1292973": {
+      "name": "Spiritcaller Pants",
+      "learned": false
+    },
+    "1292974": {
+      "name": "Spiritcaller Gauntlets",
+      "learned": false
+    },
+    "1292975": {
+      "name": "Spiritcaller Epaulets",
+      "learned": false
+    },
+    "1292976": {
+      "name": "Spiritcaller Greaves",
+      "learned": false
+    },
+    "1294289": {
+      "name": "Centaur Hoofwarmers",
+      "learned": false
+    },
+    "1297126": {
+      "name": "Bileblister Claws",
+      "learned": false
+    },
+    "1297127": {
+      "name": "Bileblister Girdle",
+      "learned": false
+    },
+    "1297128": {
+      "name": "Bileblister Boots",
+      "learned": false
+    },
+    "1297129": {
+      "name": "Hivethrasher's Claws",
+      "learned": false
+    },
+    "1297130": {
+      "name": "Hivethrasher's Girdle",
+      "learned": false
+    },
+    "1297131": {
+      "name": "Hivethrasher's Boots",
+      "learned": false
+    },
+    "1297132": {
+      "name": "Scalegut Clenchers",
+      "learned": false
+    },
+    "1297133": {
+      "name": "Scalegut Belt",
+      "learned": false
+    },
+    "1297134": {
+      "name": "Scalegut Treaders",
+      "learned": false
+    },
+    "1297135": {
+      "name": "Broodwatcher's Clenchers",
+      "learned": false
+    },
+    "1297136": {
+      "name": "Broodwatcher's Belt",
+      "learned": false
+    },
+    "1297137": {
+      "name": "Broodwatcher's Treaders",
+      "learned": false
+    },
+    "1299914": {
+      "name": "Spiritcaller Kilt",
+      "learned": false
+    },
+    "1299915": {
+      "name": "Spiritcaller Gloves",
+      "learned": false
+    },
+    "1299916": {
+      "name": "Spiritcaller Mantle",
+      "learned": false
+    },
+    "1299917": {
+      "name": "Spiritcaller Boots",
+      "learned": false
+    },
+    "1301427": {
+      "name": "Cloudy Gustwoven Harness",
+      "learned": false
+    },
+    "1301428": {
+      "name": "Cloudy Gustwoven Bracers",
+      "learned": false
+    },
+    "1301429": {
+      "name": "Cloudy Gustwoven Gloves",
+      "learned": false
+    },
+    "1301430": {
+      "name": "Cloudy Gustwoven Belt",
+      "learned": false
+    },
+    "1301431": {
+      "name": "Cloudy Gustwoven Trousers",
+      "learned": false
+    },
+    "1301432": {
+      "name": "Cloudy Gustwoven Boots",
+      "learned": false
+    },
+    "1301433": {
+      "name": "Cloudy Windraveled Jerkin",
+      "learned": false
+    },
+    "1301434": {
+      "name": "Cloudy Windraveled Armguards",
+      "learned": false
+    },
+    "1301435": {
+      "name": "Cloudy Windraveled Mitts",
+      "learned": false
+    },
+    "1301436": {
+      "name": "Cloudy Windraveled Strap",
+      "learned": false
+    },
+    "1301437": {
+      "name": "Cloudy Windraveled Pants",
+      "learned": false
+    },
+    "1301438": {
+      "name": "Cloudy Windraveled Footwraps",
+      "learned": false
+    },
+    "1301451": {
+      "name": "Azure Gustwoven Harness",
+      "learned": false
+    },
+    "1301452": {
+      "name": "Azure Gustwoven Bracers",
+      "learned": false
+    },
+    "1301453": {
+      "name": "Azure Gustwoven Gloves",
+      "learned": false
+    },
+    "1301454": {
+      "name": "Azure Gustwoven Belt",
+      "learned": false
+    },
+    "1301455": {
+      "name": "Azure Gustwoven Trousers",
+      "learned": false
+    },
+    "1301456": {
+      "name": "Azure Gustwoven Boots",
+      "learned": false
+    },
+    "1301457": {
+      "name": "Azure Windraveled Jerkin",
+      "learned": false
+    },
+    "1301458": {
+      "name": "Azure Windraveled Armguards",
+      "learned": false
+    },
+    "1301459": {
+      "name": "Azure Windraveled Mitts",
+      "learned": false
+    },
+    "1301460": {
+      "name": "Azure Windraveled Strap",
+      "learned": false
+    },
+    "1301461": {
+      "name": "Azure Windraveled Pants",
+      "learned": false
+    },
+    "1301462": {
+      "name": "Azure Windraveled Footwraps",
+      "learned": false
+    },
+    "1301528": {
+      "name": "Cloudy Gustwoven Hood",
+      "learned": false
+    },
+    "1301529": {
+      "name": "Cloudy Gustwoven Spaulders",
+      "learned": false
+    },
+    "1301530": {
+      "name": "Cloudy Windraveled Cover",
+      "learned": false
+    },
+    "1301531": {
+      "name": "Cloudy Windraveled Drapes",
+      "learned": false
+    },
+    "1301536": {
+      "name": "Azure Gustwoven Hood",
+      "learned": false
+    },
+    "1301537": {
+      "name": "Azure Gustwoven Spaulders",
+      "learned": false
+    },
+    "1301538": {
+      "name": "Azure Windraveled Cover",
+      "learned": false
+    },
+    "1301539": {
+      "name": "Azure Windraveled Drapes",
+      "learned": false
+    },
+    "1302604": {
+      "name": "Light Leather Reagent Bag",
+      "learned": true
+    },
+    "1306526": {
+      "name": "Elderwild Waistcord",
+      "learned": false
+    },
+    "1306527": {
+      "name": "Outlaw's Collar",
+      "learned": false
+    },
+    "1306528": {
+      "name": "Elderwild Pants",
+      "learned": false
+    },
+    "1306529": {
+      "name": "Eternity Pauldrons",
+      "learned": false
+    },
+    "1306530": {
+      "name": "Tranquil Wristguards",
+      "learned": false
+    },
+    "1306531": {
+      "name": "Mourning Handguards",
+      "learned": false
+    },
+    "1306532": {
+      "name": "Wild Leather Armor Kit",
+      "learned": false
+    }
+  },
+  "trainer": {},
+  "recipesCaptured": "2026-12-21",
+  "trainerCaptured": null,
+  "learned": [
+    "2149",
+    "2152",
+    "2163",
+    "2165",
+    "2168",
+    "2881",
+    "3756",
+    "3762",
+    "3763",
+    "3764",
+    "3766",
+    "3767",
+    "3772",
+    "3816",
+    "3817",
+    "3818",
+    "5244",
+    "6661",
+    "6703",
+    "6704",
+    "7126",
+    "7149",
+    "7151",
+    "7156",
+    "7955",
+    "9058",
+    "9059",
+    "9068",
+    "9147",
+    "9202",
+    "10482",
+    "10487",
+    "10499",
+    "10507",
+    "10509",
+    "10511",
+    "10518",
+    "10525",
+    "10529",
+    "10542",
+    "10544",
+    "10546",
+    "10548",
+    "10552",
+    "10558",
+    "10562",
+    "10566",
+    "10572",
+    "10574",
+    "10619",
+    "10650",
+    "14932",
+    "19047",
+    "19049",
+    "19050",
+    "19051",
+    "19052",
+    "19054",
+    "19058",
+    "19070",
+    "19075",
+    "19077",
+    "19082",
+    "19085",
+    "19089",
+    "19094",
+    "19107",
+    "20648",
+    "20649",
+    "20650",
+    "21943",
+    "22331",
+    "23190",
+    "24654",
+    "24655",
+    "1229432",
+    "1254968",
+    "1254969",
+    "1254970",
+    "1254972",
+    "1254986",
+    "1254988",
+    "1254989",
+    "1254993",
+    "1255011",
+    "1255012",
+    "1255017",
+    "1255025",
+    "1255026",
+    "1255038",
+    "1255039",
+    "1255042",
+    "1255048",
+    "1255061",
+    "1255062",
+    "1255081",
+    "1255093",
+    "1255113",
+    "1255115",
+    "1255123",
+    "1255124",
+    "1255145",
+    "1263031",
+    "1302604"
+  ],
+  "taught": {
+    "2153": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 45
+    },
+    "2159": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 225
+    },
+    "2160": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 90
+    },
+    "2161": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 90
+    },
+    "2162": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 90
+    },
+    "2166": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 405
+    },
+    "2167": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 315
+    },
+    "3753": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 67
+    },
+    "3759": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 180
+    },
+    "3760": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 540
+    },
+    "3761": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 315
+    },
+    "3768": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "3770": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "3774": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 900
+    },
+    "3776": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 1080
+    },
+    "3780": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 675
+    },
+    "7135": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 360
+    },
+    "9060": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 90
+    },
+    "9062": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 90
+    },
+    "9065": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn",
+        "5811 Kamari"
+      ],
+      "seenCost": 135
+    },
+    "9074": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "9145": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "9193": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "9194": {
+      "trainers": [
+        "11098 Hahrana Ironhide",
+        "1385 Brawn"
+      ],
+      "seenCost": 450
+    },
+    "9196": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 1350
+    },
+    "9198": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 1800
+    },
+    "9201": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 1800
+    },
+    "9206": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 2250
+    },
+    "10556": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 4050
+    },
+    "14930": {
+      "trainers": [
+        "11098 Hahrana Ironhide"
+      ],
+      "seenCost": 3240
+    },
+    "24654": {
+      "trainers": [
+        "7867 Thorkaf Dragoneye"
+      ],
+      "seenCost": 45000
+    }
+  }
+}
