@@ -71,7 +71,7 @@ git status && git log --oneline -1
 
 ## Data Pipeline Commands
 
-The pipeline is driven per client bucket (`vanilla`, `tbc`, `wotlk`, `sod`; `make list-buckets`
+The pipeline is driven per client bucket (`vanilla`, `tbc`, `wotlk`, `sod`, `forever`; `make list-buckets`
 shows them with their pinned builds). Every target reads the bucket registry in
 `scripts/buckets.py`.
 
@@ -79,6 +79,7 @@ shows them with their pinned builds). Every target reads the bucket registry in
 |---------|--------------|
 | `make fetch-data [BUCKET=<b>]` | Fetch the pinned DB2 build(s) into `vendor/db2-parser/artifacts/` |
 | `make <bucket>-fetch` | Fetch one bucket's pinned DB2 build |
+| `make forever-check` | WoW Forever: is there a newer game build or an edited wiki page? Seconds, changes no tracked file; see [below](#keeping-the-wow-forever-data-current) |
 | `make <bucket>-all [PROFESSION=<name>]` | Full pipeline (network): extract, enrich, gates and audit, then generate; rewrites `Data/Sources` and `Data/` in place and stops at the first failing step |
 | `make <bucket>-generate OUT=<dir>` | Offline: regenerate the bucket's Lua from the tracked sources into `<dir>`; `OUT` is required, `OUT=Data` rewrites the shipped files deliberately |
 | `make vendor-prices OUT=<dir> [BUCKET=<b>]` | Offline: regenerate `VendorPrices.lua` (same `OUT` rule) |
@@ -89,6 +90,24 @@ shows them with their pinned builds). Every target reads the bucket registry in
 `ARGS="--steps assert-no-pending,generate"`). `<bucket>-all` and `<bucket>-fetch` reject `OUT`;
 to run `-all` against other directories pass `ARGS="--sources-dir <dir> --output-dir <dir>"`, where the
 sources directory is a full copy of `Data/Sources` (it needs the removed-recipes, keep-trainer and parent-bucket files).
+
+### Keeping the WoW Forever data current
+
+WoW Forever still gets new builds, sometimes every two days; most change few recipes. Run
+`make forever-check` about once a month and after a game patch. Its last line is the verdict:
+
+| Verdict | Meaning | Do |
+|---|---|---|
+| `Nothing new.` | No newer build, no edited wiki recipe page | Nothing |
+| `No recipe we ship changed. Nothing to do.` | A newer build, without a change that matters | Nothing |
+| `No recipe we ship changed in the game.` | The same, but the wiki did not answer | Nothing, or run it again for the wiki |
+| `The game changed no recipe we ship; the wiki may know more sources now.` | Wiki pages were edited; they are named above | Optional: read those pages again |
+| `Worth updating: the game changed recipes.` | They are listed above by profession | Move to the new build |
+| `... try again later` (exit 2) | wago.tools did not answer: not known, not "nothing new" | Run it another day |
+
+How to move to a new build, and how to read an edited wiki page again, is in the
+[README](../../README.md#wow-forever-bucket-maintainers). Wowhead's guide pages are not part of
+the check: they do not tell when they changed.
 
 ### Exit codes
 
