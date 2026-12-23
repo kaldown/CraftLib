@@ -24,7 +24,7 @@ class CanaryError(RuntimeError):
     pass
 
 
-# Union of what extract_db2_sources.py and generate_recipes.py read. Tables the
+# Union of what extract_db2_sources.py, generate_recipes.py and generate_cooldowns.py read. Tables the
 # DB2 dump keys by ID list it explicitly; the others are read by their join column.
 # Not every bucket reads every table (see bucket_tables): ItemXItemEffect and SkillLine
 # only for the "xitem" teaching join, SpellTotems/TotemCategory only for has_tools buckets,
@@ -35,12 +35,14 @@ REQUIRED_COLUMNS: dict[str, tuple[str, ...]] = {
                       *(f"Reagent_{i}" for i in range(8)),
                       *(f"ReagentCount_{i}" for i in range(8))),
     "SpellEffect": ("SpellID", "Effect", "EffectItemType"),
-    "ItemEffect": ("SpellID", "ParentItemID"),
+    # The two cooldowns (ms) are the item's own, e.g. the Salt Shaker's (generate_cooldowns.py).
+    "ItemEffect": ("SpellID", "ParentItemID", "CoolDownMSec", "CategoryCoolDownMSec"),
     "ItemXItemEffect": ("ItemEffectID", "ItemID"),
     # RequiredAbility: the spell a character must know to use the item; on a teaching
     # item, the profession specialization it needs (generate_recipes.recipe_specialization).
     "ItemSparse": ("ID", "Display_lang", "BuyPrice", "SellPrice", "MinFactionID",
                    "MinReputation", "VendorStackCount", "RequiredAbility"),
+    "SpellCooldowns": ("SpellID", "RecoveryTime", "CategoryRecoveryTime"),
     "SpellName": ("ID", "Name_lang"),
     "Faction": ("ID", "Name_lang"),
     "SkillLine": ("ID", "ParentSkillLineID"),
@@ -51,7 +53,7 @@ REQUIRED_COLUMNS: dict[str, tuple[str, ...]] = {
 }
 
 _BASE_TABLES = ("SkillLineAbility", "SpellReagents", "SpellEffect", "ItemEffect",
-                "ItemSparse", "SpellName", "Faction")
+                "ItemSparse", "SpellName", "Faction", "SpellCooldowns")
 
 
 def bucket_tables(bucket) -> tuple[str, ...]:

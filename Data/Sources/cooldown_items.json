@@ -1,0 +1,30 @@
+{
+  "_comment": "Materials that only a recipe or tool with a long cooldown makes, reviewed by hand: the game tables do not say what creatures drop, so 'nothing else gives it' cannot be derived. Each entry names either 'spell' (the spell that makes it) or 'via' (another item of this list it is made from). The cooldown itself always comes from the client build (scripts/generate_cooldowns.py), and an entry whose maker has no long cooldown in a build is left out of that client's table. Deliberately not listed, because the transmutes that make them are not their only source: the elemental essences, Gold Bar, Truesilver Bar.",
+  "cooldownItems": {
+    "14342": {
+      "name": "Mooncloth",
+      "spell": 18560,
+      "reason": "Made only by the Tailoring recipe Mooncloth."
+    },
+    "12360": {
+      "name": "Arcanite Bar",
+      "spell": 17187,
+      "reason": "Made only by the Alchemy recipe Transmute: Arcanite."
+    },
+    "251290": {
+      "name": "Legionite Bar",
+      "spell": 1317279,
+      "reason": "WoW Forever only; made only by its Alchemy transmute."
+    },
+    "15409": {
+      "name": "Refined Deeprock Salt",
+      "spell": 19566,
+      "reason": "Made only with the Salt Shaker (item 15846), whose use spell this is; it is not a profession recipe."
+    },
+    "15407": {
+      "name": "Cured Rugged Hide",
+      "via": 15409,
+      "reason": "Every craft takes one Refined Deeprock Salt."
+    }
+  }
+}

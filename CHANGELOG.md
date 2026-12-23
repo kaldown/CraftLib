@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Recipe cooldowns per client, from the game data: `CraftLib:GetRecipeCooldown(spellId)` gives the seconds for recipes with a cooldown of one hour or more (Mooncloth, transmutes and the like), and `CraftLib:GetCooldownItem(itemId)` names the materials only such a craft makes (Mooncloth, Arcanite Bar, Legionite Bar, Refined Deeprock Salt, and Cured Rugged Hide through the salt). See SCHEMA.md, "Cooldowns".
+
 ## [0.13.1] - 2026-12-03
 
 ### Added

@@ -117,7 +117,7 @@ def test_forever_entry_values():
     assert not f.verify_trainers and not f.audit_hard and f.removed_recipes is None
     assert (f.canary_floor_reagents, f.canary_floor_teaching) == (0.95, 0.60)
     assert dict(f.column_overrides) == {
-        "ItemEffect": ("ID", "SpellID"),
+        "ItemEffect": ("ID", "SpellID", "CoolDownMSec", "CategoryCoolDownMSec"),
         "ItemSparse": ("ID", "Display_lang", "BuyPrice", "SellPrice", "MinFactionID",
                        "MinReputation", "VendorStackCount", "RequiredSkillRank",
                        "RequiredSkill", "RequiredAbility"),

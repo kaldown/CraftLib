@@ -71,9 +71,10 @@ def test_generate_with_out_passes_output_dir(tmp_path):
     assert f"--output-dir {tmp_path}" in r.stdout
 
 
-def test_vendor_prices_without_out_refuses():
+@pytest.mark.parametrize("target", ["vendor-prices", "cooldowns"])
+def test_one_table_without_out_refuses(target):
     # make -n: prints recipes instead of running them, so nothing can be written.
-    r = _make("-n", "vendor-prices")
+    r = _make("-n", target)
     assert r.returncode != 0
     assert "OUT=<dir>" in r.stderr, r.stderr
 

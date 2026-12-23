@@ -15,12 +15,17 @@ Core/Constants.lua
 Core/Init.lua
 
 # Vendor prices (per-unit vendor BUY for confirmed vendor-stocked reagents; flavor-guarded like Recipes.lua).
-# MUST load after Core/Init.lua (RegisterVendorPrices reads CraftLib.activeFlavor).
+# MUST load after Core/Init.lua (RegisterVendorPrices and RegisterCooldowns read the client profile).
 Data/TBC/VendorPrices.lua
 Data/SoD/VendorPrices.lua
 Data/Vanilla/VendorPrices.lua
 Data/WotLK/VendorPrices.lua
 Data/Forever/VendorPrices.lua
+Data/TBC/Cooldowns.lua
+Data/SoD/Cooldowns.lua
+Data/Vanilla/Cooldowns.lua
+Data/WotLK/Cooldowns.lua
+Data/Forever/Cooldowns.lua
 
 # Data - TBC
 Data/TBC/FirstAid/Recipes.lua

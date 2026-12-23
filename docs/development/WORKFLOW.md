@@ -82,8 +82,9 @@ shows them with their pinned builds). Every target reads the bucket registry in
 | `make <bucket>-all [PROFESSION=<name>]` | Full pipeline (network): extract, enrich, gates and audit, then generate; rewrites `Data/Sources` and `Data/` in place and stops at the first failing step |
 | `make <bucket>-generate OUT=<dir>` | Offline: regenerate the bucket's Lua from the tracked sources into `<dir>`; `OUT` is required, `OUT=Data` rewrites the shipped files deliberately |
 | `make vendor-prices OUT=<dir> [BUCKET=<b>]` | Offline: regenerate `VendorPrices.lua` (same `OUT` rule) |
+| `make cooldowns OUT=<dir> [BUCKET=<b>]` | Offline: regenerate `Cooldowns.lua` from the DB2 cache and `Data/Sources/cooldown_items.json` (same `OUT` rule) |
 | `make audit` | Audit the tracked source classifications |
-| `make test` | pytest, both Lua tests and the `luac5.1 -p` lint |
+| `make test` | pytest, the Lua tests and the `luac5.1 -p` lint |
 
 `ARGS="..."` passes extra flags to `scripts/pipeline.py` (for example
 `ARGS="--steps assert-no-pending,generate"`). `<bucket>-all` and `<bucket>-fetch` reject `OUT`;
