@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - WoW Forever: every recipe source now says what proves it: `source.certainty`, with `typeFrom` and `classic` where they apply. 217 recipes are proven in play (a character knows them or a trainer offered them). A source marked `classic`, or with certainty `CROSS`, rests on the Classic record and not on WoW Forever itself. See SCHEMA.md, "Evidence".
 - WoW Forever: 14 more recipes (1,975 in all). Leatherworking: Guardian Pants, Turtle Scale Breastplate, Centaur Hoofwarmers. Tailoring: Long Silken Cloak, Earthen Vest, Crimson Silk Belt, Black Mageweave Vest, Black Mageweave Leggings. Blacksmithing: Moonsteel Broadsword, Golden Scale Coif, Shoulders, Leggings, Cuirass and Boots.
-- Maintainer tooling: a stopped fetch continues where it was and cools down after an error answer; `import_saved.py` (saved game data as in-game captures), `compare_builds.py` (what a new build changed, reports in `Data/Sources/Forever/changes/`), `import_leads.py`.
+- Maintainer tooling: a stopped fetch continues where it was and cools down after an error answer; `import_saved.py` (saved game data as in-game captures), `compare_builds.py` (what a new build changed, reports in `Data/Sources/Forever/changes/`), `import_leads.py`, and `make forever-check` (is there a newer game build or wiki edit, before fetching anything).
 
 ### Changed
 - WoW Forever: the data now follows game build 1.60.1.71542 (was 1.60.1.71037). 175 shipped recipes need different amounts of a reagent: Tailoring 64, Leatherworking 29, Blacksmithing 29, Alchemy 26, Enchanting 18, Engineering 7, Cooking 2.

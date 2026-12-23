@@ -31,7 +31,7 @@ require_out = $(if $(strip $(OUT)),,$(error $@: $(OUT_REQUIRED_MSG)))
 OUT_IGNORED_MSG = OUT is not used by the networked targets (-all rewrites Data/Sources and Data/ in place; -fetch writes only the DB2 cache); for <bucket>-all pass ARGS="--sources-dir <copy of Data/Sources> --output-dir <dir>" instead
 reject_out = $(if $(strip $(OUT)),$(error $@: $(OUT_IGNORED_MSG)))
 
-.PHONY: help clean fetch-data vendor-prices audit list-buckets test test-python test-lua lint-lua \
+.PHONY: help clean forever-check fetch-data vendor-prices audit list-buckets test test-python test-lua lint-lua \
 	$(addsuffix -all,$(BUCKETS)) $(addsuffix -fetch,$(BUCKETS)) $(addsuffix -generate,$(BUCKETS))
 
 help:
@@ -43,6 +43,7 @@ help:
 	@echo "  OUT is required by the offline targets; OUT=Data rewrites the shipped files deliberately."
 	@echo "  -all and -fetch reject OUT (-all rewrites Data/ in place, -fetch only the DB2 cache; use ARGS for other dirs)."
 	@echo "  forever-all also takes OFFLINE=1 (disk only), FORCE=1 (refetch cached pages), PAGES=<dir> (pages saved from a browser)."
+	@echo "  forever-check            is there a newer game build or wiki edit? (seconds; changes nothing)"
 	@echo "Other:"
 	@echo "  fetch-data [BUCKET=b]    fetch DB2 builds (all buckets by default)"
 	@echo "  vendor-prices OUT=<dir> [BUCKET=b]"
@@ -57,6 +58,10 @@ $(addsuffix -fetch,$(BUCKETS)): %-fetch:
 
 $(addsuffix -generate,$(BUCKETS)): %-generate:
 	$(require_out)@$(PIPELINE) generate --bucket $* $(PROF_ARG) $(OUT_ARG) $(ARGS)
+
+# Only WoW Forever: its data follows a client that still gets new builds.
+forever-check:
+	@$(PYTHON) scripts/check_updates.py --bucket forever
 
 fetch-data:
 	@$(PIPELINE) fetch $(if $(BUCKET),--bucket $(BUCKET),--all)
