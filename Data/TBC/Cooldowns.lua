@@ -41,5 +41,11 @@ CraftLib:RegisterCooldowns({
     items = {
         [15407] = { seconds = 255600, via = 15409 },  -- Cured Rugged Hide (71 h)
         [15409] = { seconds = 255600 },  -- Refined Deeprock Salt (71 h)
+        [21845] = { seconds = 331200 },  -- Primal Mooncloth (92 h)
+        [23571] = { seconds = 72000 },  -- Primal Might (20 h)
+        [24271] = { seconds = 331200 },  -- Spellcloth (92 h)
+        [24272] = { seconds = 331200 },  -- Shadowcloth (92 h)
+        [25867] = { seconds = 72000 },  -- Earthstorm Diamond (20 h)
+        [25868] = { seconds = 72000 },  -- Skyfire Diamond (20 h)
     },
 })

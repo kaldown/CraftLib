@@ -73,7 +73,8 @@ are listed, so `nil` means "none, or a short one".
 
 `CraftLib:GetCooldownItem(itemId)` returns `{ seconds = n, via = itemId }` for a material that only
 such a spell makes, or `nil`. `via` is set when the material has no cooldown of its own but is made
-from another listed one (Cured Rugged Hide, via Refined Deeprock Salt). Treat the table as read-only.
+from another listed one (Cured Rugged Hide, via Refined Deeprock Salt); one that takes several of it has that many times
+the seconds (Arcanite Rod, three Arcanite Bars). Treat the table as read-only.
 
 How the tables are built (build-time, not shipped):
 

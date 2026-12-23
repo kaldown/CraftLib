@@ -51,6 +51,10 @@ check("Forever: item Legionite Bar", seconds(forever, 251290), 169200)
 check("Forever: item Refined Deeprock Salt", seconds(forever, 15409), 255600)
 check("Forever: item Cured Rugged Hide", seconds(forever, 15407), 255600)
 check("Forever: Cured Rugged Hide via the salt", forever:GetCooldownItem(15407).via, 15409)
+check("Forever: item Delicate Arcanite Converter", seconds(forever, 16006), 169200)
+check("Forever: the converter via Arcanite Bar", forever:GetCooldownItem(16006).via, 12360)
+check("Forever: item Arcanite Rod takes three bars", seconds(forever, 16206), 507600)
+check("Forever: item Dimensional Transporter takes two Legionite Bars", seconds(forever, 260823), 338400)
 check("Forever: Essence of Fire is not listed", forever:GetCooldownItem(7078), nil)
 check("Forever: Essence of Earth is not listed", forever:GetCooldownItem(7076), nil)
 check("Forever: Gold Bar is not listed", forever:GetCooldownItem(3577), nil)
@@ -59,17 +63,26 @@ for name, lib in pairs({ Vanilla = loadCraftLib(11508), SoD = loadCraftLib(11508
     check(name .. ": Mooncloth", lib:GetRecipeCooldown(18560), 345600)
     check(name .. ": Transmute Iron to Gold", lib:GetRecipeCooldown(11479), 86400)
     check(name .. ": item Refined Deeprock Salt", seconds(lib, 15409), 259200)
+    check(name .. ": item Arcanite Bar", seconds(lib, 12360), 172800)
+    check(name .. ": item Delicate Arcanite Converter", seconds(lib, 16006), 172800)
+    check(name .. ": Cured Rugged Hide via the salt", lib:GetCooldownItem(15407).via, 15409)
     check(name .. ": Forever's Legionite Bar is absent", lib:GetCooldownItem(251290), nil)
 end
 
 local wotlk = loadCraftLib(30403)
-for _, itemId in ipairs({ 14342, 12360, 15409, 15407 }) do
+for _, itemId in ipairs({ 14342, 12360, 15409, 15407, 16006, 16206, 21845, 24271, 24272, 23571, 25867, 25868 }) do
     check("WotLK: item " .. itemId .. " has no cooldown", wotlk:GetCooldownItem(itemId), nil)
 end
 check("WotLK: Transmute Iron to Gold", wotlk:GetRecipeCooldown(11479), 72000)
 
 local tbc = loadCraftLib(20505)
 check("TBC: item Cured Rugged Hide", seconds(tbc, 15407), 255600)
+check("TBC: Cured Rugged Hide via the salt", tbc:GetCooldownItem(15407).via, 15409)
+for name, want in pairs({ ["21845 Primal Mooncloth"] = 331200, ["24271 Spellcloth"] = 331200, ["24272 Shadowcloth"] = 331200,
+                          ["23571 Primal Might"] = 72000, ["25867 Earthstorm Diamond"] = 72000, ["25868 Skyfire Diamond"] = 72000 }) do
+    check("TBC: item " .. name, seconds(tbc, tonumber(name:match("%d+"))), want)
+end
+check("TBC: Arcanite has none, so the converter is absent", tbc:GetCooldownItem(16006), nil)
 check("TBC: Mooncloth has no cooldown", tbc:GetRecipeCooldown(18560), nil)
 
 local guard = loadCraftLib(16001, nil, true)

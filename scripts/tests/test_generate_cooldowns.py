@@ -44,6 +44,11 @@ def test_long_starts_at_one_hour():
     assert recipes == {2: 3600}
 
 
+def test_a_cell_that_is_no_number_is_bad_input():
+    with pytest.raises(gc.CooldownError, match="not a number"):
+        gc.compute_cooldowns({1}, [_cd(1, "soon")], [], {})
+
+
 def test_spell_that_is_not_shipped_is_left_out():
     recipes, _ = gc.compute_cooldowns({1}, [_cd(1, 3600000), _cd(9, 3600000)], [], {})
     assert recipes == {1: 3600}
@@ -76,7 +81,15 @@ def test_via_takes_the_other_items_seconds_and_goes_with_it():
     assert items == {}
 
 
+def test_via_with_a_count_waits_once_for_each():
+    reviewed = {"100": _entry(via=101, count=3), "101": _entry(spell=1)}
+    _, items = gc.compute_cooldowns(set(), [_cd(1, 7200000)], [], reviewed)
+    assert items[100] == {"seconds": 21600, "via": 101}
+
+
 @pytest.mark.parametrize("reviewed", [
+    {"100": _entry(spell=1, count=2)},                    # a count without 'via'
+    {"100": _entry(via=101, count=0), "101": _entry(spell=1)},
     {"100": _entry()},                                    # neither
     {"100": _entry(spell=1, via=101), "101": _entry(spell=1)},  # both
     {"100": _entry(via=999)},                             # not listed
@@ -90,7 +103,26 @@ def test_bad_entry_raises_and_names_the_item(reviewed):
 def test_reviewed_list_is_well_shaped():
     reviewed = gc.load_reviewed(REVIEWED)
     assert {k: v.get("spell") or v.get("via") for k, v in reviewed.items()} == {
-        "14342": 18560, "12360": 17187, "251290": 1317279, "15409": 19566, "15407": 15409}
+        "14342": 18560, "12360": 17187, "251290": 1317279, "15409": 19566, "15407": 15409,
+        "16006": 12360, "16206": 12360, "260823": 251290,
+        "21845": 26751, "24271": 31373, "24272": 36686, "23571": 29688, "25867": 32765, "25868": 32766}
+
+
+@pytest.mark.parametrize("bucket", SHIPPED, ids=lambda b: b.key)
+def test_via_and_count_are_what_the_shipped_recipe_takes(bucket):
+    """An item made from a listed one: every shipped recipe for it takes `count` of it."""
+    lua = "".join(p.read_text(encoding="utf-8") for p in gc.recipe_files(bucket, gc.SHIPPED_DIR))
+    for item, entry in gc.load_reviewed(REVIEWED).items():
+        if "via" not in entry:
+            continue
+        for block in re.findall(r"^    \{\n(.*?)^    \},?$", lua, re.M | re.S):
+            if re.search(rf"^ {{8}}itemId = {item},$", block, re.M):
+                row = next(r for r in block.splitlines() if f"itemId = {entry['via']}," in r)
+                assert f"count = {entry.get('count', 1)}" in row, (item, row)
+
+
+def test_reviewed_list_gives_reasons():
+    reviewed = gc.load_reviewed(REVIEWED)
     for item, entry in reviewed.items():
         assert entry["name"] and entry["reason"], item
 

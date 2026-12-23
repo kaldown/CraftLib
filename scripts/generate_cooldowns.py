@@ -7,7 +7,8 @@ while. Two tables per client, seconds as the pinned DB2 build has them:
            the transmutes share a category and mostly use the second)
   items    materials only such a spell makes, from the hand-reviewed list
            Data/Sources/cooldown_items.json. An entry names its maker ("spell") or another
-           listed item it is made from ("via"). A maker may be the use spell of a tool (Salt
+           listed item it is made from ("via"; one that takes several of it, "count", waits
+           that many times as long). A maker may be the use spell of a tool (Salt
            Shaker): on that item the cooldown is in ItemEffect, so both tables are read.
 Long = one hour or more. What is shorter, or has no cooldown in this build, is left out.
 
@@ -49,8 +50,11 @@ def _longest(rows: Iterable[dict], *columns: str) -> dict[int, int]:
     """spell id -> its largest value (ms) over the columns and rows (-1 = none in DB2)."""
     out: dict[int, int] = {}
     for row in rows:
-        spell = int(row["SpellID"])
-        out[spell] = max(out.get(spell, 0), *(int(row[c]) for c in columns))
+        try:
+            spell, values = int(row["SpellID"]), [int(row[c]) for c in columns]
+        except ValueError as e:
+            raise CooldownError(f"a cooldown row is not a number: {e} in {row}") from e
+        out[spell] = max(out.get(spell, 0), *values)
     return out
 
 
@@ -68,14 +72,16 @@ def compute_cooldowns(shipped_spells: set[int], spell_cooldowns: Iterable[dict],
         where = f"cooldown item {item} ({entry.get('name')})"
         if ("spell" in entry) == ("via" in entry):
             raise CooldownError(f"{where}: needs exactly one of 'spell' and 'via'")
-        via = entry.get("via")
+        via, count = entry.get("via"), entry.get("count", 1)
+        if count < 1 or ("count" in entry and via is None):
+            raise CooldownError(f"{where}: 'count' goes with 'via' and is 1 or more")
         maker = entry if via is None else reviewed.get(str(via))
         # One step only: every 'via' so far names an item with a maker of its own.
         if maker is None or "spell" not in maker:
             raise CooldownError(f"{where}: 'via' {via} is not a listed item with a 'spell'")
         ms = max(by_spell.get(maker["spell"], 0), by_use.get(maker["spell"], 0))
         if ms >= LONG_COOLDOWN_MS:
-            items[int(item)] = {"seconds": ms // 1000}
+            items[int(item)] = {"seconds": ms // 1000 * count}
             if via is not None:
                 items[int(item)]["via"] = via
     return recipes, items

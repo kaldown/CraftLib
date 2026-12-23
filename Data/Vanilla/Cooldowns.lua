@@ -26,5 +26,7 @@ CraftLib:RegisterCooldowns({
         [14342] = { seconds = 345600 },  -- Mooncloth (96 h)
         [15407] = { seconds = 259200, via = 15409 },  -- Cured Rugged Hide (72 h)
         [15409] = { seconds = 259200 },  -- Refined Deeprock Salt (72 h)
+        [16006] = { seconds = 172800, via = 12360 },  -- Delicate Arcanite Converter (48 h)
+        [16206] = { seconds = 518400, via = 12360 },  -- Arcanite Rod (144 h)
     },
 })

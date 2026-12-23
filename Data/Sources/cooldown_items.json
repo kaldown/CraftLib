@@ -1,5 +1,5 @@
 {
-  "_comment": "Materials that only a recipe or tool with a long cooldown makes, reviewed by hand: the game tables do not say what creatures drop, so 'nothing else gives it' cannot be derived. Each entry names either 'spell' (the spell that makes it) or 'via' (another item of this list it is made from). The cooldown itself always comes from the client build (scripts/generate_cooldowns.py), and an entry whose maker has no long cooldown in a build is left out of that client's table. Deliberately not listed, because the transmutes that make them are not their only source: the elemental essences, Gold Bar, Truesilver Bar.",
+  "_comment": "Materials that only a recipe or tool with a long cooldown makes, reviewed by hand: the game tables do not say what creatures drop, so 'nothing else gives it' cannot be derived. Each entry names either 'spell' (the spell that makes it) or 'via' (another item of this list it is made from; 'count' = how many of it one takes, 1 when absent). The cooldown itself always comes from the client build (scripts/generate_cooldowns.py), and an entry whose maker has no long cooldown in a build is left out of that client's table. Deliberately not listed, because the transmutes that make them are not their only source: the elemental essences, Gold Bar, Truesilver Bar.",
   "cooldownItems": {
     "14342": {
       "name": "Mooncloth",
@@ -25,6 +25,53 @@
       "name": "Cured Rugged Hide",
       "via": 15409,
       "reason": "Every craft takes one Refined Deeprock Salt."
+    },
+    "16006": {
+      "name": "Delicate Arcanite Converter",
+      "via": 12360,
+      "reason": "Every craft takes one Arcanite Bar."
+    },
+    "16206": {
+      "name": "Arcanite Rod",
+      "via": 12360,
+      "count": 3,
+      "reason": "Every craft takes three Arcanite Bars."
+    },
+    "260823": {
+      "name": "Dimensional Transporter - Mt. Hyjal",
+      "via": 251290,
+      "count": 2,
+      "reason": "WoW Forever only; every craft takes two Legionite Bars."
+    },
+    "21845": {
+      "name": "Primal Mooncloth",
+      "spell": 26751,
+      "reason": "Made only by the Tailoring recipe Primal Mooncloth."
+    },
+    "24271": {
+      "name": "Spellcloth",
+      "spell": 31373,
+      "reason": "Made only by the Tailoring recipe Spellcloth."
+    },
+    "24272": {
+      "name": "Shadowcloth",
+      "spell": 36686,
+      "reason": "Made only by the Tailoring recipe Shadowcloth."
+    },
+    "23571": {
+      "name": "Primal Might",
+      "spell": 29688,
+      "reason": "Made only by the Alchemy recipe Transmute: Primal Might."
+    },
+    "25867": {
+      "name": "Earthstorm Diamond",
+      "spell": 32765,
+      "reason": "Made only by the Alchemy recipe Transmute: Earthstorm Diamond."
+    },
+    "25868": {
+      "name": "Skyfire Diamond",
+      "spell": 32766,
+      "reason": "Made only by the Alchemy recipe Transmute: Skyfire Diamond."
     }
   }
 }

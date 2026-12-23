@@ -27,6 +27,9 @@ CraftLib:RegisterCooldowns({
         [14342] = { seconds = 342000 },  -- Mooncloth (95 h)
         [15407] = { seconds = 255600, via = 15409 },  -- Cured Rugged Hide (71 h)
         [15409] = { seconds = 255600 },  -- Refined Deeprock Salt (71 h)
+        [16006] = { seconds = 169200, via = 12360 },  -- Delicate Arcanite Converter (47 h)
+        [16206] = { seconds = 507600, via = 12360 },  -- Arcanite Rod (141 h)
         [251290] = { seconds = 169200 },  -- Legionite Bar (47 h)
+        [260823] = { seconds = 338400, via = 251290 },  -- Dimensional Transporter - Mt. Hyjal (94 h)
     },
 })
