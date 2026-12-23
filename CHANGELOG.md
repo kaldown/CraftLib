@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.14.0] - 2026-12-23
+
 ### Added
 - Recipe cooldowns per client, from the game data: `CraftLib:GetRecipeCooldown(spellId)` gives the seconds for recipes with a cooldown of one hour or more (Mooncloth, transmutes and the like), and `CraftLib:GetCooldownItem(itemId)` names the materials only such a craft makes (Mooncloth, Arcanite Bar, Legionite Bar, Refined Deeprock Salt; in TBC Primal Mooncloth, Spellcloth, Shadowcloth, Primal Might and the Earthstorm and Skyfire Diamonds) or that are made from one of them (Cured Rugged Hide, Delicate Arcanite Converter, Arcanite Rod). See SCHEMA.md, "Cooldowns".
 
