@@ -8,7 +8,7 @@ first non-zero exit stops everything and is returned as the exit code.
 Step order for `all`: fetch; [guides] (once, for a bucket naming Wowhead guide pages);
 then per profession extract, [reconcile], enrich, [verify-trainers], assert-no-pending,
 assert-no-unaligned; then the audit; then generate for every profession; then
-vendor-prices. --offline (wiki-enriched buckets) drops the DB2 download and makes the
+vendor-prices and cooldowns. --offline (wiki-enriched buckets) drops the DB2 download and makes the
 guides and enrich steps read only what is already on disk. No Lua file is rewritten until
 the per-profession gates and the audit have passed for the whole bucket. The
 generator's own checks still run one profession at a time, so a generator failure
@@ -45,11 +45,12 @@ DB2_DIR = REPO_ROOT / "vendor" / "db2-parser"
 
 # Execution order of `all` (see the module docstring for why the audit precedes generate).
 STEP_NAMES = ("fetch", "guides", "extract", "reconcile", "enrich", "verify-trainers",
-              "assert-no-pending", "assert-no-unaligned", "audit", "generate", "vendor-prices")
+              "assert-no-pending", "assert-no-unaligned", "audit", "generate", "vendor-prices",
+              "cooldowns")
 
 # Steps that hit Wowhead (or the wiki): only these need the politeness delay between professions.
 _NETWORK_STEPS = ("enrich", "verify-trainers")
-_OFFLINE_GENERATE = frozenset({"generate", "vendor-prices"})
+_OFFLINE_GENERATE = frozenset({"generate", "vendor-prices", "cooldowns"})
 
 
 class Step(NamedTuple):
@@ -130,6 +131,8 @@ def plan_all(bucket: Bucket, professions: list, opts: Options) -> list:
         steps.append(Step("generate", _script("generate_recipes", bucket, p) + gen, p.folder))
     steps.append(Step("vendor-prices",
                       _script("generate_recipes", bucket) + ["--vendor-prices-only"] + gen, None))
+    # Last: it lists cooldowns of the recipes the generate steps just wrote.
+    steps.append(Step("cooldowns", _script("generate_cooldowns", bucket) + gen, None))
     if opts.steps is not None:
         steps = [s for s in steps if s.name in opts.steps]
     return steps
@@ -206,7 +209,7 @@ def _dispatch(a) -> int:
     if a.cmd == "fetch":
         builds = list(dict.fromkeys(b.build for b in _buckets_for(a)))  # vanilla+sod share one
         return _execute([fetch_step(v) for v in builds], a.dry_run)
-    if a.cmd == "vendor-prices":
+    if a.cmd in ("vendor-prices", "cooldowns"):
         if a.all and a.version:
             # One build number cannot be right for every bucket (each pins its own).
             print("--version cannot be combined with --all: each bucket uses its own pinned "
@@ -214,7 +217,7 @@ def _dispatch(a) -> int:
             return 2
         steps = []
         for b in _buckets_for(a):
-            steps += plan_all(b, [], _opts(b, a, frozenset({"vendor-prices"})))
+            steps += plan_all(b, [], _opts(b, a, frozenset({a.cmd})))
         return _execute(steps, a.dry_run)
 
     bucket = get_bucket(a.bucket)
@@ -271,12 +274,13 @@ def main(argv: list | None = None) -> int:
     ge.add_argument("--dry-run", action="store_true")
     _add_dirs(ge)
 
-    vp = sub.add_parser("vendor-prices")
-    g2 = vp.add_mutually_exclusive_group(required=True)
-    g2.add_argument("--bucket", choices=list(BUCKETS))
-    g2.add_argument("--all", action="store_true")
-    vp.add_argument("--dry-run", action="store_true")
-    _add_dirs(vp)
+    for name in ("vendor-prices", "cooldowns"):
+        one = sub.add_parser(name)
+        g2 = one.add_mutually_exclusive_group(required=True)
+        g2.add_argument("--bucket", choices=list(BUCKETS))
+        g2.add_argument("--all", action="store_true")
+        one.add_argument("--dry-run", action="store_true")
+        _add_dirs(one)
 
     a = ap.parse_args(argv)
     try:

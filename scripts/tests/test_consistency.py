@@ -66,6 +66,7 @@ def test_toc_lists_exactly_the_registry_data_files():
     expected = set()
     for b in _shipped():
         expected.add(f"Data/{b.folder}/VendorPrices.lua")
+        expected.add(f"Data/{b.folder}/Cooldowns.lua")
         expected |= {f"Data/{b.folder}/{p}/Recipes.lua" for p in _written(b)}
     assert len(data) == len(set(data)), f"duplicate TOC data lines: {sorted(d for d in set(data) if data.count(d) > 1)}"
     assert set(data) == expected, f"TOC only: {sorted(set(data) - expected)}; registry only: {sorted(expected - set(data))}"
@@ -96,7 +97,7 @@ def test_shipped_files_carry_profile_and_milestones():
         profile_tag = f'profile = "{b.profile}"'
         # Legacy tag accepted for sod only: remove when SoD is regenerated (Phase 2).
         accepted = [profile_tag] + ([f'flavor = "{b.profile}"'] if b.key == "sod" else [])
-        files = [ROOT / "Data" / b.folder / "VendorPrices.lua"]
+        files = [ROOT / "Data" / b.folder / f for f in ("VendorPrices.lua", "Cooldowns.lua")]
         files += [ROOT / "Data" / b.folder / p / "Recipes.lua" for p in _written(b)]
         for f in files:
             text = f.read_text(encoding="utf-8")

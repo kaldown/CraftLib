@@ -11,7 +11,7 @@ $(error bucket registry unreadable: '$(PYTHON) scripts/buckets.py keys' printed 
 endif
 
 # Knobs: PROFESSION=Tailoring, ARGS="..." (extra pipeline flags, e.g. --steps a,b),
-# OUT=<dir> (output directory of the offline <bucket>-generate and vendor-prices
+# OUT=<dir> (output directory of the offline <bucket>-generate, vendor-prices and cooldowns
 # targets, where it is REQUIRED; OUT=Data rewrites the shipped files).
 PROF_ARG = $(if $(PROFESSION),--profession "$(PROFESSION)")
 OUT_ARG = $(if $(OUT),--output-dir $(OUT))
@@ -31,14 +31,14 @@ require_out = $(if $(strip $(OUT)),,$(error $@: $(OUT_REQUIRED_MSG)))
 OUT_IGNORED_MSG = OUT is not used by the networked targets (-all rewrites Data/Sources and Data/ in place; -fetch writes only the DB2 cache); for <bucket>-all pass ARGS="--sources-dir <copy of Data/Sources> --output-dir <dir>" instead
 reject_out = $(if $(strip $(OUT)),$(error $@: $(OUT_IGNORED_MSG)))
 
-.PHONY: help clean forever-check fetch-data vendor-prices audit list-buckets test test-python test-lua lint-lua \
+.PHONY: help clean forever-check fetch-data vendor-prices cooldowns audit list-buckets test test-python test-lua lint-lua \
 	$(addsuffix -all,$(BUCKETS)) $(addsuffix -fetch,$(BUCKETS)) $(addsuffix -generate,$(BUCKETS))
 
 help:
 	@echo "Per bucket ($(BUCKETS)):"
 	@echo "  make <bucket>-all        full pipeline (network): fetch, extract, enrich, gates, audit, generate"
 	@echo "  make <bucket>-fetch      fetch the bucket's pinned DB2 build"
-	@echo "  make <bucket>-generate OUT=<dir>   offline: regenerate Recipes.lua + vendor prices into <dir>"
+	@echo "  make <bucket>-generate OUT=<dir>   offline: regenerate Recipes.lua, vendor prices and cooldowns into <dir>"
 	@echo "  PROFESSION=<name> limits a bucket target to one profession; ARGS=... passes pipeline flags"
 	@echo "  OUT is required by the offline targets; OUT=Data rewrites the shipped files deliberately."
 	@echo "  -all and -fetch reject OUT (-all rewrites Data/ in place, -fetch only the DB2 cache; use ARGS for other dirs)."
@@ -47,6 +47,7 @@ help:
 	@echo "Other:"
 	@echo "  fetch-data [BUCKET=b]    fetch DB2 builds (all buckets by default)"
 	@echo "  vendor-prices OUT=<dir> [BUCKET=b]"
+	@echo "  cooldowns OUT=<dir> [BUCKET=b]"
 	@echo "  audit  list-buckets  test  test-python  test-lua  lint-lua  clean"
 
 # A failing step makes pipeline.py exit non-zero, which stops make: gates are real gates.
@@ -69,6 +70,9 @@ fetch-data:
 vendor-prices:
 	$(require_out)@$(PIPELINE) vendor-prices $(if $(BUCKET),--bucket $(BUCKET),--all) $(OUT_ARG)
 
+cooldowns:
+	$(require_out)@$(PIPELINE) cooldowns $(if $(BUCKET),--bucket $(BUCKET),--all) $(OUT_ARG)
+
 audit:
 	@$(PYTHON) scripts/audit_sources.py
 
@@ -83,6 +87,7 @@ test-python:
 test-lua:
 	@lua5.1 scripts/tests/test_profile.lua
 	@lua5.1 scripts/tests/test_vendor_prices.lua
+	@lua5.1 scripts/tests/test_cooldowns.lua
 
 lint-lua:
 	@luac5.1 -p Core/*.lua $$(find Data -name '*.lua')

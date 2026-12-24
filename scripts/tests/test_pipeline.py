@@ -23,7 +23,7 @@ def test_plan_all_sod_order():
     assert names == [n for n in pipeline.STEP_NAMES if n != "guides"]
     assert names == ["fetch", "extract", "reconcile", "enrich", "verify-trainers",
                      "assert-no-pending", "assert-no-unaligned", "audit", "generate",
-                     "vendor-prices"]
+                     "vendor-prices", "cooldowns"]
 
 
 def test_plan_all_generates_only_after_every_gate_and_the_audit():
@@ -36,7 +36,8 @@ def test_plan_all_generates_only_after_every_gate_and_the_audit():
              "assert-no-pending", "assert-no-unaligned"}
     assert max(i for i, n in enumerate(names) if n in gates) < audit < first_generate
     assert names.count("generate") == len(b.professions)
-    assert names[first_generate:] == ["generate"] * len(b.professions) + ["vendor-prices"]
+    assert names[first_generate:] == (["generate"] * len(b.professions)
+                                     + ["vendor-prices", "cooldowns"])
 
 
 def test_verify_trainers_step_exits_on_persistent_block():
@@ -98,14 +99,16 @@ def test_empty_steps_list_exits_2(capsys, value):
     assert out == "" and "--steps" in err
 
 
-def test_vendor_prices_all_rejects_version(capsys):
-    assert pipeline.main(["vendor-prices", "--all", "--version", "1.15.8.67156", "--dry-run"]) == 2
+@pytest.mark.parametrize("cmd", ["vendor-prices", "cooldowns"])
+def test_one_table_all_rejects_version(capsys, cmd):
+    assert pipeline.main([cmd, "--all", "--version", "1.15.8.67156", "--dry-run"]) == 2
     out, err = capsys.readouterr()
     assert out == "" and "--version" in err and "--all" in err
 
 
-def test_vendor_prices_single_bucket_accepts_version(capsys):
-    assert pipeline.main(["vendor-prices", "--bucket", "tbc", "--version", "2.5.5.65895",
+@pytest.mark.parametrize("cmd", ["vendor-prices", "cooldowns"])
+def test_one_table_single_bucket_accepts_version(capsys, cmd):
+    assert pipeline.main([cmd, "--bucket", "tbc", "--version", "2.5.5.65895",
                           "--dry-run"]) == 0
     assert "--version 2.5.5.65895" in capsys.readouterr().out
 
@@ -135,7 +138,8 @@ def test_every_planned_step_parses_with_its_scripts_own_parser(key):
     bucket = get_bucket(key)
     steps = _python_steps(bucket)
     assert {s.name for s in steps} >= {"extract", "enrich", "assert-no-pending",
-                                       "assert-no-unaligned", "audit", "generate", "vendor-prices"}
+                                       "assert-no-unaligned", "audit", "generate", "vendor-prices",
+                                       "cooldowns"}
     for s in steps:
         module = importlib.import_module(Path(s.argv[1]).stem)
         try:
@@ -148,9 +152,10 @@ def test_every_planned_step_parses_with_its_scripts_own_parser(key):
 def test_generate_subcommand_is_offline(capsys):
     assert pipeline.main(["generate", "--bucket", "tbc", "--dry-run"]) == 0
     out = capsys.readouterr().out.splitlines()
-    assert out and all("generate_recipes.py" in l for l in out)
+    assert out and all("generate_recipes.py" in l for l in out[:-1])
+    assert "generate_cooldowns.py" in out[-1]
     assert sum("--vendor-prices-only" in l for l in out) == 1
-    assert len(out) == len(get_bucket("tbc").professions) + 1
+    assert len(out) == len(get_bucket("tbc").professions) + 2
 
 
 def test_fetch_all_dedupes_and_never_calls_latest(capsys):

@@ -32,6 +32,8 @@ end
 | `CraftLib:GetRecipeByProduct(itemId)` | table/nil | Find all recipes that produce an item |
 | `CraftLib:GetRecipeDifficulty(recipe, level)` | string | "orange"/"yellow"/"green"/"gray" |
 | `CraftLib:GetVendorBuyPrice(itemId)` | number/nil | Per-unit vendor BUY price (copper), or nil |
+| `CraftLib:GetRecipeCooldown(spellId)` | number/nil | Cooldown of a recipe in seconds when it is one hour or more, else nil |
+| `CraftLib:GetCooldownItem(itemId)` | table/nil | `{ seconds, via }` for a material only a long-cooldown spell makes, else nil |
 
 ### Unsupported clients
 
@@ -62,6 +64,29 @@ How the table is built (build-time, not shipped):
   like `RegisterProfession` (the SoD file carries `flavor = "SOD"`; the DEFAULT/TBC file omits
   it). Prices are the undiscounted base values; a consumer with live merchant data (reputation
   or faction discounts) should prefer that over this fallback.
+
+### Cooldowns
+
+`CraftLib:GetRecipeCooldown(spellId)` returns the cooldown in seconds of a recipe that can be
+crafted only once in a while (Mooncloth, transmutes), or `nil`. Only cooldowns of one hour or more
+are listed, so `nil` means "none, or a short one".
+
+`CraftLib:GetCooldownItem(itemId)` returns `{ seconds = n, via = itemId }` for a material that only
+such a spell makes, or `nil`. `via` is set when the material has no cooldown of its own but is made
+from another listed one (Cured Rugged Hide, via Refined Deeprock Salt); one that takes several of it has that many times
+the seconds (Arcanite Rod, three Arcanite Bars). Treat the table as read-only.
+
+How the tables are built (build-time, not shipped):
+
+- Recipes: for every shipped recipe, the larger of `RecoveryTime` and `CategoryRecoveryTime` in the
+  client's own `SpellCooldowns` table. The values differ per client.
+- Materials: membership is a hand-reviewed list, `Data/Sources/cooldown_items.json`, because game
+  data does not say what else drops an item; the seconds come from the maker's `SpellCooldowns`
+  and `ItemEffect` rows. A material whose maker has no long cooldown on a client is absent there
+  (WotLK lists none).
+- The generated table ships as `Data/<Bucket>/Cooldowns.lua` and is registered via the internal
+  `CraftLib:RegisterCooldowns({ profile, recipes, items })`, which registers only on the matching
+  client profile.
 
 ### Profession Keys
 

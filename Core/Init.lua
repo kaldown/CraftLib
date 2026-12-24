@@ -13,6 +13,12 @@ CraftLib.productIndex = {}  -- Reverse lookup: itemId -> recipes that produce it
 -- reagent's price across the hundreds of recipes that use it.
 CraftLib.vendorBuyPrices = {}
 
+-- Long cooldowns (one hour or more, in seconds) of the running client, generated from its
+-- game data (see Data/<Bucket>/Cooldowns.lua): recipe spell id -> seconds, and the
+-- materials only such a spell makes: itemId -> { seconds, via }.
+CraftLib.recipeCooldowns = {}
+CraftLib.cooldownItems = {}
+
 --------------------------------------------------------------------------------
 -- Profile detection (client lineage + expansion tier)
 --------------------------------------------------------------------------------
@@ -185,6 +191,23 @@ function CraftLib:RegisterVendorPrices(data)
     end
 end
 
+--- Register the long cooldowns of one client.
+-- @param data table { profile = "FOREVER", recipes = { [spellId] = seconds },
+--   items = { [itemId] = { seconds = n, via = itemId or nil } } }
+function CraftLib:RegisterCooldowns(data)
+    if self.activeProfile == nil then return end  -- unsupported client: no data
+    -- The clients differ (Mooncloth: 95 h on Forever, 96 h on Era, none on TBC), so only
+    -- the running client's table may register. No untagged = TBC fallback as in
+    -- RegisterProfession: no cooldown file was ever written without a profile.
+    if data.profile ~= self.activeProfile then return end
+    for spellId, seconds in pairs(data.recipes or {}) do
+        self.recipeCooldowns[spellId] = seconds
+    end
+    for itemId, info in pairs(data.items or {}) do
+        self.cooldownItems[itemId] = info
+    end
+end
+
 --------------------------------------------------------------------------------
 -- Query API
 --------------------------------------------------------------------------------
@@ -258,6 +281,22 @@ function CraftLib:GetVendorBuyPrice(itemId)
     -- nil means "not a confirmed vendor reagent - price it some other way" (ADR-004
     -- nil-not-zero contract, mirroring GetRecipeByItemId).
     return self.vendorBuyPrices[itemId]
+end
+
+--- Get the cooldown of a recipe that can be crafted only once in a while.
+-- @param spellId number Recipe spell ID
+-- @return number|nil seconds (3600 or more), or nil when it has no cooldown or a shorter one
+function CraftLib:GetRecipeCooldown(spellId)
+    return self.recipeCooldowns[spellId]
+end
+
+--- Get the cooldown behind a material that only a long-cooldown spell makes.
+-- @param itemId number
+-- @return table|nil { seconds, via }: via is the itemId of the listed material it is made
+--   from (Cured Rugged Hide: Refined Deeprock Salt), nil when its own maker has the
+--   cooldown. Shared data: do not modify.
+function CraftLib:GetCooldownItem(itemId)
+    return self.cooldownItems[itemId]
 end
 
 --- Get all recipes that produce a given item (reverse lookup)

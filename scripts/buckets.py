@@ -258,7 +258,7 @@ BUCKETS: dict[str, Bucket] = {
         # This build's DB2 columns differ from the Classic ones; override by name.
         # RequiredSkillRank/RequiredSkill drive the teaching-item choice (db2.choose_teaching_item).
         column_overrides=MappingProxyType({
-            "ItemEffect": ("ID", "SpellID"),
+            "ItemEffect": ("ID", "SpellID", "CoolDownMSec", "CategoryCoolDownMSec"),
             "ItemSparse": ("ID", "Display_lang", "BuyPrice", "SellPrice", "MinFactionID",
                            "MinReputation", "VendorStackCount", "RequiredSkillRank",
                            "RequiredSkill", "RequiredAbility"),
