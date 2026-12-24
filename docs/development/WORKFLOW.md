@@ -95,20 +95,25 @@ sources directory is a full copy of `Data/Sources` (it needs the removed-recipes
 ### Keeping the WoW Forever data current
 
 WoW Forever still gets new builds, sometimes every two days; most change few recipes. Run
-`make forever-check` about once a month and after a game patch. Its last line is the verdict:
+`make forever-check` about once a month and after a game patch. Its last line is the verdict (after
+an exit code other than 0, make adds a line of its own, `make: *** ... Error 2`):
 
 | Verdict | Meaning | Do |
 |---|---|---|
 | `Nothing new.` | No newer build, no edited wiki recipe page | Nothing |
 | `No recipe we ship changed. Nothing to do.` | A newer build, without a change that matters | Nothing |
-| `No recipe we ship changed in the game.` | The same, but the wiki did not answer | Nothing, or run it again for the wiki |
-| `The game changed no recipe we ship; the wiki may know more sources now.` | Wiki pages were edited; they are named above | Optional: read those pages again |
+| `No recipe we ship changed in the game.` | The game is answered as above, the wiki is not: it did not answer, or not about every page, or there is no record of when we read its pages (a fresh clone) | Nothing, or run it again for the wiki |
+| `The game changed no recipe we ship; the wiki may know more sources now.` | With or without a newer build: wiki pages were edited; they are named above | Optional: read those pages again |
 | `Worth updating: the game changed recipes.` | They are listed above by profession | Move to the new build |
-| `... try again later` (exit 2) | wago.tools did not answer: not known, not "nothing new" | Run it another day |
+| `... try again later.` (exit 2) | wago.tools did not answer, or not with a whole list or table: not known, not "nothing new" | Run it another day |
+| `This machine's network blocks wago.tools ...` (exit 2) | A firewall or proxy refused the request | Allow the host; waiting does not help |
+| `The tables of <build> are not usable ...` (exit 2) | Files on disk are broken or lack recipes | Delete the folder it names, run it again |
+| `The check itself failed ...` (exit 1) | A fault of ours: a broken file, `vendor/db2-parser` not checked out, a bug | Read the lines above it |
 
 How to move to a new build, and how to read an edited wiki page again, is in the
 [README](../../README.md#wow-forever-bucket-maintainers). Wowhead's guide pages are not part of
-the check: they do not tell when they changed.
+the check: they do not tell when they changed. Nor are the price and the binding of a recipe's
+teaching item compared.
 
 ### Exit codes
 
