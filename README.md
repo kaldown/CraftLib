@@ -37,7 +37,7 @@ CraftLib bundles a separate, cumulative recipe set for each Classic-family clien
 | Wrath of the Lich King Classic | 11 (+ Inscription) | 450 |
 | WoW Forever (1.60) | 9 | 300 |
 
-Professions: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking, Tailoring, Cooking, First Aid, Mining - plus Jewelcrafting (TBC and later) and Inscription (WotLK). On the Classic clients every recipe carries Wowhead-verified difficulty thresholds and an acquisition source from the game data or Wowhead. The WoW Forever data is built differently: its thresholds come from the game data, and how and when a recipe is learned comes from the game data where it says so, then from Wowhead's Forever guide tables, the Classic data for recipes that did not change, the Warcraft Wiki and, once imported, in-game captures. 327 of its 1,961 recipes carry the `unknown` source marker because no source could be established yet.
+Professions: Alchemy, Blacksmithing, Enchanting, Engineering, Leatherworking, Tailoring, Cooking, First Aid, Mining - plus Jewelcrafting (TBC and later) and Inscription (WotLK). On the Classic clients every recipe carries Wowhead-verified difficulty thresholds and an acquisition source from the game data or Wowhead. The WoW Forever data is built differently: its thresholds come from the game data, and how and when a recipe is learned comes from the game data where it says so, then from Wowhead's Forever guide tables, the Classic data for recipes that did not change, the Warcraft Wiki and, once imported, in-game captures. 320 of its 1,975 recipes carry the `unknown` source marker because no source could be established yet.
 
 ## Usage
 
